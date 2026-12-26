@@ -1,1 +1,199 @@
-LyoqCiAqIOWIneWni+aVsOaNru+8muS4juWJjeerryBzcmMvc3RvcmUvbGYudHMg55qE5pys5Zyw56eN5a2Q5L+d5oyB5LiA6Ie077yMCiAqIOmmluasoeWQr+WKqOWQjuerr+aXtuWGmeWFpSBTUUxpdGXvvIzkuYvlkI7ku6XmlbDmja7lupPkuLrlh4bjgIIKICovCmltcG9ydCB7IE1BUktFVF9JVEVNUywgTUFSS0VUX1BPU1RTIH0gZnJvbSAnLi9zZWVkLW1hcmtldC5qcycKCmNvbnN0IElNRyA9IHsKICB5amhBbHdheXNIbXY6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL3lqaC1hbHdheXMtaG12LmpwZycsCiAgeWpoQWx3YXlzU2FpdGFtYTogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwveWpoLWFsd2F5cy1zYWl0YW1hLmpwZycsCiAgeWpoRHJlYW1Ub2t5bzogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwveWpoLWRyZWFtLXRva3lvLmpwZycsCiAgeWpoTWluaTEySG12OiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC95amgtbWluaTEyLWhtdi5qcGcnLAogIHlqaE1pbmkxMld2c2pwOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC95amgtbWluaTEyLXd2c2pwLmpwZycsCiAgeWpoVGhpc01hbjogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwveWpoLXRoaXMtbWFuLmpwZycsCiAgeWpoQmlydGhkYXkyMDIzOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC95amgtYmlydGhkYXktMjAyMy5qcGcnLAogIHlqaE1pbmk5V3ZzOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC95amgtbWluaTktd3ZzLmpwZycsCiAgbG1DaHVsaWFuOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9sbS1jaHVsaWFuLmpwZycsCiAgbG1UaWFubW86ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2xtLXRpYW5tby5qcGcnLAogIGxtU2lmdTogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvbG0tc2lmdS5qcGcnLAogIGxtSHVua2E6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2xtLWh1bmthLmpwZycsCiAgbG1CaXllOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9sbS1iaXllLmpwZycsCiAgbG1EYWppYW46ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2xtLWRhamlhbi5qcGcnLAogIGxtTHZwYWk6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2xtLWx2cGFpLmpwZycsCiAgbG1PdjogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvbG0tb3YuanBnJywKICBsbU9rOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9sbS1vay5qcGcnLAogIGxtRGFiYW9jYWk6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2xtLWRhYmFvY2FpLmpwZycsCiAgbG1YaWFvYmFvY2FpOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9sbS14aWFvYmFvY2FpLmpwZycsCiAgbG1EZW5ncGFpOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9sbS1kZW5ncGFpLmpwZycsCiAgbG1Ub3VkZW5nOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9sbS10b3VkZW5nLmpwZycsCiAgbG1YaW9uZ3BhaTogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvbG0teGlvbmdwYWkuanBnJywKICBzdnRCb25nMTogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvc3Z0LWJvbmctMS5qcGcnLAogIHN2dEJvbmcyOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9zdnQtYm9uZy0yLmpwZycsCiAgc3Z0Qm9uZzM6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL3N2dC1ib25nLTMuanBnJywKICBmYW5ZamhBOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9mYW4teWpoLWEuanBnJywKICBmYW5NaW5naGFvOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9mYW4tbWluZ2hhby5qcGcnLAogIGZhbldvbndvbzogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvZmFuLXdvbndvby5qcGcnLAogIGZhblZlcm5vbjogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvZmFuLXZlcm5vbi5qcGcnLAogIGZhbkRrOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9mYW4tZGsuanBnJywKICBmYW5TZXVuZ2t3YW46ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2Zhbi1zZXVuZ2t3YW4uanBnJywKICBmYW5NaW5neXU6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2Zhbi1taW5neXUuanBnJywKICBmYW5Ib3NoaTogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvZmFuLWhvc2hpLmpwZycsCiAgZmFuSm9zaHVhOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9mYW4tam9zaHVhLmpwZycsCiAgY2FyZE1pbmd5dVR1eWE6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2NhcmQtbWluZ3l1LXR1eWEuanBnJywKICBjYXJkTWluZ3l1WmhpdGlhbjogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvY2FyZC1taW5neXUtemhpdGlhbi5qcGcnLAogIGNhcmRNaW5neXVIb3Q6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2NhcmQtbWluZ3l1LWhvdC5qcGcnLAogIGNhcmRTZXVuZ2t3YW5GbTogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvY2FyZC1zZXVuZ2t3YW4tZm0uanBnJywKICBjYXJkU2V1bmdrd2FuTWVtYmVyc2hpcDogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvY2FyZC1zZXVuZ2t3YW4tbWVtYmVyc2hpcC5qcGcnLAogIGNhcmRWZXJub25IZWl5YW46ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2NhcmQtdmVybm9uLWhlaXlhbi5qcGcnLAogIGNhcmRWZXJub25NaW5pOTogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvY2FyZC12ZXJub24tbWluaTkuanBnJywKICBjYXJkSm9zaHVhQXBwbGU6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2NhcmQtam9zaHVhLWFwcGxlLmpwZycsCiAgY2FyZEpvc2h1YUJlcnJ5OiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9jYXJkLWpvc2h1YS1iZXJyeS5qcGcnLAogIGNhcmRNaW5naGFvVjg6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2NhcmQtbWluZ2hhby12OC5qcGcnLAogIGNhcmRNaW5naGFvQWx3YXlzOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9jYXJkLW1pbmdoYW8tYWx3YXlzLmpwZycsCiAgY2FyZFNjb3Vwc0ZhOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9jYXJkLXNjb3Vwcy1mYS5qcGcnLAogIGNhcmRKdW5NaW5pMTI6ICcvc3RhdGljL2ltYWdlcy9sZi9yZWFsL2NhcmQtanVuLW1pbmkxMi5qcGcnLAogIGNhcmRIb3NoaVNreTogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvY2FyZC1ob3NoaS1za3kuanBnJywKICBjYXJkV29ud29vTWluaTEyOiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9jYXJkLXdvbndvby1taW5pMTIuanBnJywKICBjYXJkV29vemlHcmVlbjogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvY2FyZC13b296aS1ncmVlbi5qcGcnLAogIGNhcmREa0RvZ2VhcjogJy9zdGF0aWMvaW1hZ2VzL2xmL3JlYWwvY2FyZC1kay1kb2dlYXIuanBnJywKICBjYXJkRGlub0N1cmx5OiAnL3N0YXRpYy9pbWFnZXMvbGYvcmVhbC9jYXJkLWRpbm8tY3VybHkuanBnJywKICBhdmF0YXJVc2VyOiAnL3N0YXRpYy9pbWFnZXMvbGYvYXZhdGFyLXVzZXIuc3ZnJywKICBhdmF0YXJTZWxsZXI6ICcvc3RhdGljL2ltYWdlcy9sZi9hdmF0YXItc2VsbGVyLnN2ZycsCiAgYXZhdGFyU3VwcG9ydDogJy9zdGF0aWMvaW1hZ2VzL2xmL2F2YXRhci1zdXBwb3J0LnN2ZycsCn0KCmV4cG9ydCBjb25zdCBERU1PX1VTRVIgPSB7CiAgdXNlcm5hbWU6ICdkZW1vJywKICBwYXNzd29yZDogJzEyMzQ1NicsCiAgbmFtZTogJ+iTneeyieWNoeWGjOS4uycsCiAgYmlvOiAn5Li75ouF77ya5bC55YeA5rGJIMK3IOapueephuWPjOS6uiB8IOWPr+aNouS8mOWFiCcsCiAgYXZhdGFyOiBJTUcuYXZhdGFyVXNlciwKICBwaG9uZTogJzEzODAwMDAxMDA0JywKICBlbWFpbDogJ2RlbW9AbC1mYW1pbHkuZXhhbXBsZScsCn0KCmNvbnN0IEJBU0VfSVRFTVMgPSBbCiAgeyBpZDogMSwgdGl0bGU6ICflsLnlh4DmsYkgQUxXQVlTIFlPVVJTIEhNViDmir3pgIkg5bCP5Y2hJywgY2F0OiAn5bCP5Y2hJywgcHJpY2U6IDI4MCwgc3dhcDogdHJ1ZSwgc2hpcHBpbmc6ICfljIXpgq4nLCBzZWxsZXI6ICflsI/ljaHmlLbnurPkuK0nLCBpbWc6IElNRy55amhBbHdheXNIbXYsIHdhbnRlZDogZmFsc2UsIG1pbmU6IGZhbHNlIH0sCiAgeyBpZDogMiwgdGl0bGU6ICfmqbnnqYYg5aSn5YyF6I+c5bqU5o+05Y+R5YWJ54mpIOmrmOS6rueJiCcsIGNhdDogJ+WPkeWFieeJqScsIHByaWNlOiAxODgsIHN3YXA6IHRydWUsIHNoaXBwaW5nOiAn5YyF6YKuJywgc2VsbGVyOiAn5Y+R5YWJ54mp5bCP6ZO6JywgaW1nOiBJTUcubG1EYWJhb2NhaSwgd2FudGVkOiB0cnVlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDMsIHRpdGxlOiAn5bC55YeA5rGJIG1pbmkxMiBITVYg54m55YW45bCP5Y2hJywgY2F0OiAn5bCP5Y2hJywgcHJpY2U6IDEyODAsIHN3YXA6IGZhbHNlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+ezlue9kOWFi+aLiemFsScsIGltZzogSU1HLnlqaE1pbmkxMkhtdiwgd2FudGVkOiB0cnVlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDQsIHRpdGxlOiAn5qm556mGIOWwj+WMheiPnOi/t+S9oOWPkeWFieeJqSDkvr/mkLrmrL4nLCBjYXQ6ICflj5HlhYnniaknLCBwcmljZTogMTI4LCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+S4jeWMhemCriDCpTEyJywgc2VsbGVyOiAn5Y+R5YWJ54mp5bCP6ZO6JywgaW1nOiBJTUcubG1YaWFvYmFvY2FpLCB3YW50ZWQ6IGZhbHNlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDUsIHRpdGxlOiAn5qm556mGIOWIneaBi+earuWwj+WNoSDml6DnkZXlj6/mi43lr7nlhYknLCBjYXQ6ICflsI/ljaEnLCBwcmljZTogMjIwLCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+iTneeyieWNoeWGjOS4uycsIGltZzogSU1HLmxtQ2h1bGlhbiwgd2FudGVkOiBmYWxzZSwgbWluZTogdHJ1ZSB9LAogIHsgaWQ6IDYsIHRpdGxlOiAn5bC55YeA5rGJIOeIseS5i+WKm+Wkp+eOi+aJhyDlrp7nianlm74nLCBjYXQ6ICflpKfnjovmiYcnLCBwcmljZTogMTY4LCBzd2FwOiBmYWxzZSwgc2hpcHBpbmc6ICfkuI3ljIXpgq4gwqUxMicsIHNlbGxlcjogJ+ezlue9kOWFi+aLiemFsScsIGltZzogSU1HLmZhbllqaEEsIHdhbnRlZDogZmFsc2UsIG1pbmU6IGZhbHNlIH0sCiAgeyBpZDogNywgdGl0bGU6ICflsLnlh4DmsYkgQUxXQVlTIFlPVVJTIOeQpueOieWcuumZkCDlsI/ljaEnLCBjYXQ6ICflsI/ljaEnLCBwcmljZTogMzIwLCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+Wwj+WNoeaUtue6s+S4rScsIGltZzogSU1HLnlqaEFsd2F5c1NhaXRhbWEsIHdhbnRlZDogZmFsc2UsIG1pbmU6IGZhbHNlIH0sCiAgeyBpZDogOCwgdGl0bGU6ICflsLnlh4DmsYkgRFJFQU0g5Lic5Lqs5Zy66ZmQIOWwj+WNoScsIGNhdDogJ+Wwj+WNoScsIHByaWNlOiAyMTAsIHN3YXA6IHRydWUsIHNoaXBwaW5nOiAn5YyF6YKuJywgc2VsbGVyOiAn57OW572Q5YWL5ouJ6YWxJywgaW1nOiBJTUcueWpoRHJlYW1Ub2t5bywgd2FudGVkOiB0cnVlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDksIHRpdGxlOiAn5qm556mGIOWpmuWNoSDlj4zkurrljaEnLCBjYXQ6ICflsI/ljaEnLCBwcmljZTogMTYwLCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+iTneeyieWNoeWGjOS4uycsIGltZzogSU1HLmxtSHVua2EsIHdhbnRlZDogZmFsc2UsIG1pbmU6IHRydWUgfSwKICB7IGlkOiAxMCwgdGl0bGU6ICfmqbnnqYYg5bqU5o+054Gv54mMJywgY2F0OiAn5Y+R5YWJ54mpJywgcHJpY2U6IDc1LCBzd2FwOiBmYWxzZSwgc2hpcHBpbmc6ICfkuI3ljIXpgq4gwqUxMicsIHNlbGxlcjogJ+WPkeWFieeJqeWwj+mTuicsIGltZzogSU1HLmxtRGVuZ3BhaSwgd2FudGVkOiBmYWxzZSwgbWluZTogZmFsc2UgfSwKICB7IGlkOiAxMSwgdGl0bGU6ICflvpDmmI7mtakg5pel5beh5aSn546L5omHJywgY2F0OiAn5aSn546L5omHJywgcHJpY2U6IDIxMCwgc3dhcDogdHJ1ZSwgc2hpcHBpbmc6ICfljIXpgq4nLCBzZWxsZXI6ICfns5bnvZDlhYvmi4nphbEnLCBpbWc6IElNRy5mYW5NaW5naGFvLCB3YW50ZWQ6IHRydWUsIG1pbmU6IGZhbHNlIH0sCiAgeyBpZDogMTIsIHRpdGxlOiAnU0VWRU5URUVOIOS4ieS7o+WFi+aLieajkicsIGNhdDogJ+WPkeWFieeJqScsIHByaWNlOiAzMjAsIHN3YXA6IGZhbHNlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+WPkeWFieeJqeWwj+mTuicsIGltZzogSU1HLnN2dEJvbmczLCB3YW50ZWQ6IGZhbHNlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDEzLCB0aXRsZTogJ+WFqOWchuS9kSDlpKfnjovmiYcnLCBjYXQ6ICflpKfnjovmiYcnLCBwcmljZTogMTkwLCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+Wwj+WNoeaUtue6s+S4rScsIGltZzogSU1HLmZhbldvbndvbywgd2FudGVkOiBmYWxzZSwgbWluZTogZmFsc2UgfSwKICB7IGlkOiAxNCwgdGl0bGU6ICfph5Hnj4nlpY4g5YWU54mZ5aWOIOWwj+WNoScsIGNhdDogJ+Wwj+WNoScsIHByaWNlOiA5MCwgc3dhcDogdHJ1ZSwgc2hpcHBpbmc6ICfljIXpgq4nLCBzZWxsZXI6ICfns5bnvZDlhYvmi4nphbEnLCBpbWc6IElNRy5jYXJkTWluZ3l1VHV5YSwgd2FudGVkOiB0cnVlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDE1LCB0aXRsZTogJ+W0lOeAmueOhyDlpKfnjovmiYcnLCBjYXQ6ICflpKfnjovmiYcnLCBwcmljZTogMTIwLCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+Wwj+WNoeaUtue6s+S4rScsIGltZzogSU1HLmZhblZlcm5vbiwgd2FudGVkOiBmYWxzZSwgbWluZTogZmFsc2UgfSwKICB7IGlkOiAxNiwgdGl0bGU6ICfmnY7noZXnj4kg5aSn546L5omHJywgY2F0OiAn5aSn546L5omHJywgcHJpY2U6IDE1MCwgc3dhcDogZmFsc2UsIHNoaXBwaW5nOiAn5LiN5YyF6YKuIMKlMTInLCBzZWxsZXI6ICfns5bnvZDlhYvmi4nphbEnLCBpbWc6IElNRy5mYW5Eaywgd2FudGVkOiBmYWxzZSwgbWluZTogZmFsc2UgfSwKICB7IGlkOiAxNywgdGl0bGU6ICflpKvog5zlrr0g5aSn546L5omHJywgY2F0OiAn5aSn546L5omHJywgcHJpY2U6IDExMCwgc3dhcDogdHJ1ZSwgc2hpcHBpbmc6ICfljIXpgq4nLCBzZWxsZXI6ICflsI/ljaHmlLbnurPkuK0nLCBpbWc6IElNRy5mYW5TZXVuZ2t3YW4sIHdhbnRlZDogdHJ1ZSwgbWluZTogZmFsc2UgfSwKICB7IGlkOiAxOCwgdGl0bGU6ICfph5Hnj4nlpY4g5aSn546L5omHJywgY2F0OiAn5aSn546L5omHJywgcHJpY2U6IDEzMCwgc3dhcDogZmFsc2UsIHNoaXBwaW5nOiAn5YyF6YKuJywgc2VsbGVyOiAn57OW572Q5YWL5ouJ6YWxJywgaW1nOiBJTUcuZmFuTWluZ3l1LCB3YW50ZWQ6IGZhbHNlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDE5LCB0aXRsZTogJ+adg+mhuuiNoyDlpKfnjovmiYcnLCBjYXQ6ICflpKfnjovmiYcnLCBwcmljZTogMTQwLCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+Wwj+WNoeaUtue6s+S4rScsIGltZzogSU1HLmZhbkhvc2hpLCB3YW50ZWQ6IGZhbHNlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDIwLCB0aXRsZTogJ+a0quefpeengCDlpKfnjovmiYcnLCBjYXQ6ICflpKfnjovmiYcnLCBwcmljZTogMTI1LCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+S4jeWMhemCriDCpTEyJywgc2VsbGVyOiAn57OW572Q5YWL5ouJ6YWxJywgaW1nOiBJTUcuZmFuSm9zaHVhLCB3YW50ZWQ6IGZhbHNlLCBtaW5lOiBmYWxzZSB9LAogIHsgaWQ6IDIxLCB0aXRsZTogJ+apueephiDmr5TogLYg5bCP5Y2hJywgY2F0OiAn5bCP5Y2hJywgcHJpY2U6IDEyMCwgc3dhcDogdHJ1ZSwgc2hpcHBpbmc6ICfljIXpgq4nLCBzZWxsZXI6ICfok53nsonljaHlhozkuLsnLCBpbWc6IElNRy5sbUJpeWUsIHdhbnRlZDogZmFsc2UsIG1pbmU6IHRydWUgfSwKICB7IGlkOiAyMiwgdGl0bGU6ICfmqbnnqYYg5pCt6IKpIOWwj+WNoScsIGNhdDogJ+Wwj+WNoScsIHByaWNlOiAxMzAsIHN3YXA6IHRydWUsIHNoaXBwaW5nOiAn5YyF6YKuJywgc2VsbGVyOiAn6JOd57KJ5Y2h5YaM5Li7JywgaW1nOiBJTUcubG1EYWppYW4sIHdhbnRlZDogZmFsc2UsIG1pbmU6IHRydWUgfSwKICB7IGlkOiAyMywgdGl0bGU6ICflsLnlh4DmsYkgVEhJUyBNQU4g5Y2h5YyF5Y2hJywgY2F0OiAn5bCP5Y2hJywgcHJpY2U6IDE1MCwgc3dhcDogZmFsc2UsIHNoaXBwaW5nOiAn5YyF6YKuJywgc2VsbGVyOiAn6JOd57KJ5Y2h5YaM5Li7JywgaW1nOiBJTUcueWpoVGhpc01hbiwgd2FudGVkOiBmYWxzZSwgbWluZTogdHJ1ZSB9LAogIHsgaWQ6IDI0LCB0aXRsZTogJ+a0quefpeengCDoi7nmnpzliLcg5bCP5Y2hJywgY2F0OiAn5bCP5Y2hJywgcHJpY2U6IDgwLCBzd2FwOiB0cnVlLCBzaGlwcGluZzogJ+WMhemCricsIHNlbGxlcjogJ+iTneeyieWNoeWGjOS4uycsIGltZzogSU1HLmNhcmRKb3NodWFBcHBsZSwgd2FudGVkOiBmYWxzZSwgbWluZTogdHJ1ZSB9LAogIHsgaWQ6IDI1LCB0aXRsZTogJ+apueephiDlpKnprZQg5Y+M5Lq65Y2hJywgY2F0OiAn5bCP5Y2hJywgcHJpY2U6IDEwMCwgc3dhcDogdHJ1ZSwgc2hpcHBpbmc6ICfljIXpgq4nLCBzZWxsZXI6ICfok53nsonljaHlhozkuLsnLCBpbWc6IElNRy5sbVRpYW5tbywgd2FudGVkOiBmYWxzZSwgbWluZTogdHJ1ZSB9LAogIHsgaWQ6IDI2LCB0aXRsZTogJ1NFVkVOVEVFTiDkuozku6PlhYvmi4nmo5InLCBjYXQ6ICflj5HlhYnniaknLCBwcmljZTogMjAwLCBzd2FwOiBmYWxzZSwgc2hpcHBpbmc6ICfkuI3ljIXpgq4gwqUxMicsIHNlbGxlcjogJ+iTneeyieWNoeWGjOS4uycsIGltZzogSU1HLnN2dEJvbmcyLCB3YW50ZWQ6IGZhbHNlLCBtaW5lOiB0cnVlIH0sCl0KCmV4cG9ydCBjb25zdCBTRUVEX1NPTERfSVRFTVMgPSBbCiAgeyB0aXRsZTogJ1NFVkVOVEVFTiDkuIDku6PlhYvmi4nmo5InLCBjYXQ6ICflupTmj7Tmo5InLCBwcmljZTogMjI2LCBzZWxsZXI6ICfok53nsonljaHlhozkuLsnLCBpbWc6IElNRy5zdnRCb25nMSB9LAogIHsgdGl0bGU6ICdTRVZFTlRFRU4g5LqM5Luj5YWL5ouJ5qOSJywgY2F0OiAn5bqU5o+05qOSJywgcHJpY2U6IDI2MCwgc2VsbGVyOiAn6JOd57KJ5Y2h5YaM5Li7JywgaW1nOiBJTUcuc3Z0Qm9uZzIgfSwKICB7IHRpdGxlOiAnU0VWRU5URUVOIOS4ieS7o+WFi+aLieajkicsIGNhdDogJ+W6lOaPtOajkicsIHByaWNlOiAzMjAsIHNlbGxlcjogJ+iTneeyieWNoeWGjOS4uycsIGltZzogSU1HLnN2dEJvbmczIH0sCiAgeyB0aXRsZTogJ+apueephiDmvJTllLHkvJrlpLTnga8nLCBjYXQ6ICflj5HlhYnniaknLCBwcmljZTogOTUsIHNlbGxlcjogJ+iTneeyieWNoeWGjOS4uycsIGltZzogSU1HLmxtVG91ZGVuZyB9LAogIHsgdGl0bGU6ICflvpDmmI7mtakg5pel5beh5aSn546L5omHJywgY2F0OiAn5aSn546L5omHJywgcHJpY2U6IDIxMCwgc2VsbGVyOiAn6JOd57KJ5Y2h5YaM5Li7JywgaW1nOiBJTUcuZmFuTWluZ2hhbyB9LAogIHsgdGl0bGU6ICflhajlnIbkvZEg5aSn546L5omHJywgY2F0OiAn5aSn546L5omHJywgcHJpY2U6IDE5MCwgc2VsbGVyOiAn6JOd57KJ5Y2h5YaM5Li7JywgaW1nOiBJTUcuZmFuV29ud29vIH0sCiAgeyB0aXRsZTogJ+apueephiDlupTmj7Tnga/niYwnLCBjYXQ6ICflj5HlhYnniaknLCBwcmljZTogNzUsIHNlbGxlcjogJ+iTneeyieWNoeWGjOS4uycsIGltZzogSU1HLmxtRGVuZ3BhaSB9LAogIHsgdGl0bGU6ICfmqbnnqYYg5bqU5o+06IO454mMJywgY2F0OiAn5Y+R5YWJ54mpJywgcHJpY2U6IDYwLCBzZWxsZXI6ICfok53nsonljaHlhozkuLsnLCBpbWc6IElNRy5sbVhpb25ncGFpIH0sCl0KCmV4cG9ydCB7IENPTExFQ1RJT05fQ0FSRFMgYXMgU0VFRF9BUkNISVZFX0NBUkRTIH0gZnJvbSAnLi9zZWVkLWNvbGxlY3Rpb24uanMnCgpleHBvcnQgY29uc3QgU0VFRF9PUkRFUlMgPSBbCiAgeyBpZDogJ28xJywgdGl0bGU6ICflsLnlh4DmsYkgQUxXQVlTIFlPVVJTIEhNViDmir3pgIkg5bCP5Y2hJywgcHJpY2U6IDI4MCwgc3RhdHVzOiAn5b6F5LuY5qy+Jywgc2VsbGVyOiAn5bCP5Y2h5pS257qz5LitJywgaW1nOiBJTUcueWpoQWx3YXlzSG12LCBhY3Rpb246ICfnq4vljbPku5jmrL4nIH0sCiAgeyBpZDogJ28yJywgdGl0bGU6ICfmqbnnqYYg5Yid5oGL55qu5bCP5Y2hIOaXoOeRleWPr+aLjeWvueWFiScsIHByaWNlOiAyMjAsIHN0YXR1czogJ+W+heWPkei0pycsIHNlbGxlcjogJ+Wwj+WNoeaUtue6s+S4rScsIGltZzogSU1HLmxtQ2h1bGlhbiwgYWN0aW9uOiAn5o+Q6YaS5Y+R6LSnJyB9LAogIHsgaWQ6ICdvMycsIHRpdGxlOiAn5qm556mGIOWkp+WMheiPnOW6lOaPtOWPkeWFieeJqSDpq5jkuq7niYgnLCBwcmljZTogMTg4LCBzdGF0dXM6ICflvoXmlLbotKcnLCBzZWxsZXI6ICflj5HlhYnnianlsI/pk7onLCBpbWc6IElNRy5sbURhYmFvY2FpLCBhY3Rpb246ICfnoa7orqTmlLbotKcnIH0sCiAgeyBpZDogJ280JywgdGl0bGU6ICflsLnlh4DmsYkgRFJFQU0g5Lic5Lqs5Zy66ZmQIOWwj+WNoScsIHByaWNlOiAyMTAsIHN0YXR1czogJ+W+heivhOS7tycsIHNlbGxlcjogJ+ezlue9kOWFi+aLiemFsScsIGltZzogSU1HLnlqaERyZWFtVG9reW8sIGFjdGlvbjogJ+WOu+ivhOS7tycgfSwKICB7IGlkOiAnbzUnLCB0aXRsZTogJ+apueephiDlsI/ljIXoj5zov7fkvaDlj5HlhYnniakg5L6/5pC65qy+JywgcHJpY2U6IDEyOCwgc3RhdHVzOiAn6YCA5qy+5LitJywgc2VsbGVyOiAn5Y+R5YWJ54mp5bCP6ZO6JywgaW1nOiBJTUcubG1YaWFvYmFvY2FpLCBhY3Rpb246ICfmn6XnnIvpgIDmrL7ov5vluqYnIH0sCl0KCmV4cG9ydCBjb25zdCBTRUVEX0FERFJFU1NFUyA9IFsKICB7IGlkOiAnYTEnLCBuYW1lOiAn5p6X5bCP5YeAJywgcGhvbmU6ICcxMzgwMDAwMTAwNCcsIGRldGFpbDogJ+S4iua1t+W4gumdmeWuieWMuuWNl+S6rOilv+i3ryAxMDA0IOWPtycsIHNob3J0OiAn5LiK5rW35biC6Z2Z5a6J5Yy6JywgaXNEZWZhdWx0OiB0cnVlIH0sCiAgeyBpZDogJ2EyJywgbmFtZTogJ+ael+Wwj+WHgCcsIHBob25lOiAnMTM4MDAwMDEwMDQnLCBkZXRhaWw6ICfljJfkuqzluILmnJ3pmLPljLrkuInph4zlsa/ot68gMTkg5Y+3Jywgc2hvcnQ6ICfljJfkuqzluILmnJ3pmLPljLonLCBpc0RlZmF1bHQ6IGZhbHNlIH0sCl0KCmV4cG9ydCBjb25zdCBTRUVEX1RIUkVBRFMgPSBbCiAgeyBzZWxsZXI6ICflsI/ljaHmlLbnurPkuK0nLCBhdmF0YXI6IElNRy5hdmF0YXJTZWxsZXIsIHByZXZpZXc6ICdITVYg5oq96YCJ5bCP5Y2h5a+55YWJ6KeG6aKR5bey5ouN5aW977yM6ZqP5pe25Y+v5Y+RficsIHRpbWU6ICfliJrliJonLCB1bnJlYWQ6IHRydWUsIGl0ZW1JbWc6IElNRy55amhBbHdheXNIbXYgfSwKICB7IHNlbGxlcjogJ+ezlue9kOWFi+aLiemFsScsIGF2YXRhcjogSU1HLmF2YXRhclVzZXIsIHByZXZpZXc6ICdITVYg54m55YW46LWw5bmz5Y+w6aG65Liw5L+d5Lu377yM5b2T5aSp5Y+R5Ye644CCJywgdGltZTogJzEy5YiG6ZKf5YmNJywgdW5yZWFkOiB0cnVlLCBpdGVtSW1nOiBJTUcueWpoTWluaTEySG12IH0sCiAgeyBzZWxsZXI6ICflj5HlhYnnianlsI/pk7onLCBhdmF0YXI6IElNRy5hdmF0YXJTZWxsZXIsIHByZXZpZXc6ICflpKfljIXoj5znlLXmsaDnm5Llt7LmtYvor5XmraPluLjpq5jkuq7jgIInLCB0aW1lOiAn5pio5aSpJywgdW5yZWFkOiB0cnVlLCBpdGVtSW1nOiBJTUcubG1EYWJhb2NhaSB9LApdCgpleHBvcnQgY29uc3QgU0VFRF9DSEFUUyA9IHsKICDlsI/ljaHmlLbnurPkuK06IFsKICAgIHsgZnJvbTogJ3BlZXInLCB0ZXh0OiAn5a6d5a2Q5Zyo55qE77yM5Y2h54mH5peg5o2f77yM5pSv5oyB5bmz5Y+w5ouF5L+d5Lqk5piTficsIHRpbWU6ICfliJrliJonIH0sCiAgXSwKICDns5bnvZDlhYvmi4nphbE6IFsKICAgIHsgZnJvbTogJ3BlZXInLCB0ZXh0OiAnSE1WIOeJueWFuOaYr+WvueWFieWlveeahO+8jOaUr+aMgeW5s+WPsOaLheS/neS6pOaYk34nLCB0aW1lOiAnMTLliIbpkp/liY0nIH0sCiAgXSwKICDlj5HlhYnnianlsI/pk7o6IFsKICAgIHsgZnJvbTogJ3BlZXInLCB0ZXh0OiAn5a6d5a2Q5Zyo55qE77yM5Y2h54mH5peg5o2f77yM5pSv5oyB5bmz5Y+w5ouF5L+d5Lqk5piTficsIHRpbWU6ICfmmKjlpKknIH0sCiAgXSwKICAnTC1GQU1JTFkg5a6Y5pa55a6i5pyNJzogWwogICAgeyBmcm9tOiAncGVlcicsIHRleHQ6ICfmgqjlpb3vvIzov5nph4zmmK8gTC1GQU1JTFkg5a6Y5pa55a6i5pyN77yM6K+36Zeu5pyJ5LuA5LmI5Y+v5Lul5biu5oKo77yfJywgdGltZTogJ+WImuWImicgfSwKICBdLAp9CgpleHBvcnQgY29uc3QgU0VFRF9TVVBQT1JUX1RIUkVBRCA9IHsKICBzZWxsZXI6ICdMLUZBTUlMWSDlrpjmlrnlrqLmnI0nLAogIGF2YXRhcjogSU1HLmF2YXRhclN1cHBvcnQsCiAgcHJldmlldzogJ+aCqOWlve+8jOi/memHjOaYryBMLUZBTUlMWSDlrpjmlrnlrqLmnI3vvIzor7fpl67mnInku4DkuYjlj6/ku6XluK7mgqjvvJ8nLAogIHRpbWU6ICfliJrliJonLAogIHVucmVhZDogZmFsc2UsCiAgaXRlbUltZzogSU1HLmF2YXRhclN1cHBvcnQsCn0KCmV4cG9ydCBjb25zdCBTRUVEX1NFQVJDSF9ISVNUT1JZID0gWyfnu7/mi40nLCAn5Yid5oGL55quJywgJ21pbmkxMiBITVYnLCAn5paH5L+K6L6JIOetvuWUruWNoSddCgpleHBvcnQgY29uc3QgU0VFRF9CUk9XU0VfSElTVE9SWSA9IFsxLCAzLCAyLCA1XQoKY29uc3QgQkFTRV9QT1NUUyA9IFsKICB7CiAgICB0ZXh0OiAn5LuK5aSp5oqK5pS26JeP6YO95pW055CG6L+b5Y2h5YaM5ZWm77yM6JOd57KJ6YWN6Imy55yf55qE5aSq5rK75oSI5LqGIPCfkpnwn6m3JywKICAgIGltYWdlczogW0lNRy5sbVRpYW5tbywgSU1HLmxtQ2h1bGlhbl0sCiAgICB0aW1lOiAnMiDlsI/ml7bliY0nLAogICAgbGlrZXM6IDMyLAogICAgY29tbWVudHM6IDYsCiAgICBsaWtlZDogZmFsc2UsCiAgfSwKICB7CiAgICB0ZXh0OiAn5paw5pS255qEIG1pbmkxMiBITVYg54m55YW477yM5Y2h5Ya15a6M576O77yM5oSf6LCi5Ye654mp5aeQ5aa5772eJywKICAgIGltYWdlczogW0lNRy55amhNaW5pMTJIbXZdLAogICAgdGltZTogJ+aYqOWkqSAyMTowOCcsCiAgICBsaWtlczogMTgsCiAgICBjb21tZW50czogMywKICAgIGxpa2VkOiBmYWxzZSwKICB9LAogIHsKICAgIHRleHQ6ICflhYvmi4nmo5Llrrbml4/pm4blkIjvvIHkuIDku6PliLDkuInku6Ppg73pvZDkuobvvIzlpKrmnInku6rlvI/mhJ/kuobjgIInLAogICAgaW1hZ2VzOiBbSU1HLnN2dEJvbmcxLCBJTUcuc3Z0Qm9uZzIsIElNRy5zdnRCb25nM10sCiAgICB0aW1lOiAnMTItMjAnLAogICAgbGlrZXM6IDQ1LAogICAgY29tbWVudHM6IDksCiAgICBsaWtlZDogdHJ1ZSwKICB9LApdCgpleHBvcnQgY29uc3QgU0VFRF9SRVZJRVdTID0gWwogIHsgcmF0aW5nOiA1LCB0ZXh0OiAn5Y2h5Ya15ZKM5o+P6L+w5LiA6Ie077yM5YyF6KOF5b6I55So5b+D77yM5Y+R6LSn5Lmf5b+r77yBJywgdGltZTogJzEyLTE4JywgaXRlbTogJ+WIneaBi+earuWwj+WNoScgfSwKICB7IHJhdGluZzogNSwgdGV4dDogJ+WNluWutuWnkOWmueS6uuW+iOWlve+8jOi/mOmAgeS6huWwj+ekvOeJqe+8jOS8muWbnui0re+9nicsIHRpbWU6ICcxMi0xMicsIGl0ZW06ICdtaW5pMTIgSE1WIOeJueWFuCcgfSwKICB7IHJhdGluZzogNCwgdGV4dDogJ+aVtOS9k+S4jemUme+8jOeJqea1geeojeW+ruaFouS6huS4gOeCueOAgicsIHRpbWU6ICcxMi0wMicsIGl0ZW06ICflpKfljIXoj5zlj5HlhYnniaknIH0sCl0KCi8vIOaUtuiXj+Wbvua0vueUn+eahOWVhuWTgSAvIOWKqOaAgeaOkuWcqOacgOWJjemdogpleHBvcnQgY29uc3QgU0VFRF9JVEVNUyA9IFsuLi5NQVJLRVRfSVRFTVMsIC4uLkJBU0VfSVRFTVNdCmV4cG9ydCBjb25zdCBTRUVEX1BPU1RTID0gWy4uLk1BUktFVF9QT1NUUywgLi4uQkFTRV9QT1NUU10K
+/**
+ * 初始数据：与前端 src/store/lf.ts 的本地种子保持一致，
+ * 首次启动后端时写入 SQLite，之后以数据库为准。
+ */
+import { MARKET_ITEMS, MARKET_POSTS } from './seed-market.js'
+
+const IMG = {
+  yjhAlwaysHmv: '/static/images/lf/real/yjh-always-hmv.jpg',
+  yjhAlwaysSaitama: '/static/images/lf/real/yjh-always-saitama.jpg',
+  yjhDreamTokyo: '/static/images/lf/real/yjh-dream-tokyo.jpg',
+  yjhMini12Hmv: '/static/images/lf/real/yjh-mini12-hmv.jpg',
+  yjhMini12Wvsjp: '/static/images/lf/real/yjh-mini12-wvsjp.jpg',
+  yjhThisMan: '/static/images/lf/real/yjh-this-man.jpg',
+  yjhBirthday2023: '/static/images/lf/real/yjh-birthday-2023.jpg',
+  yjhMini9Wvs: '/static/images/lf/real/yjh-mini9-wvs.jpg',
+  lmChulian: '/static/images/lf/real/lm-chulian.jpg',
+  lmTianmo: '/static/images/lf/real/lm-tianmo.jpg',
+  lmSifu: '/static/images/lf/real/lm-sifu.jpg',
+  lmHunka: '/static/images/lf/real/lm-hunka.jpg',
+  lmBiye: '/static/images/lf/real/lm-biye.jpg',
+  lmDajian: '/static/images/lf/real/lm-dajian.jpg',
+  lmLvpai: '/static/images/lf/real/lm-lvpai.jpg',
+  lmOv: '/static/images/lf/real/lm-ov.jpg',
+  lmOk: '/static/images/lf/real/lm-ok.jpg',
+  lmDabaocai: '/static/images/lf/real/lm-dabaocai.jpg',
+  lmXiaobaocai: '/static/images/lf/real/lm-xiaobaocai.jpg',
+  lmDengpai: '/static/images/lf/real/lm-dengpai.jpg',
+  lmToudeng: '/static/images/lf/real/lm-toudeng.jpg',
+  lmXiongpai: '/static/images/lf/real/lm-xiongpai.jpg',
+  svtBong1: '/static/images/lf/real/svt-bong-1.jpg',
+  svtBong2: '/static/images/lf/real/svt-bong-2.jpg',
+  svtBong3: '/static/images/lf/real/svt-bong-3.jpg',
+  fanYjhA: '/static/images/lf/real/fan-yjh-a.jpg',
+  fanMinghao: '/static/images/lf/real/fan-minghao.jpg',
+  fanWonwoo: '/static/images/lf/real/fan-wonwoo.jpg',
+  fanVernon: '/static/images/lf/real/fan-vernon.jpg',
+  fanDk: '/static/images/lf/real/fan-dk.jpg',
+  fanSeungkwan: '/static/images/lf/real/fan-seungkwan.jpg',
+  fanMingyu: '/static/images/lf/real/fan-mingyu.jpg',
+  fanHoshi: '/static/images/lf/real/fan-hoshi.jpg',
+  fanJoshua: '/static/images/lf/real/fan-joshua.jpg',
+  cardMingyuTuya: '/static/images/lf/real/card-mingyu-tuya.jpg',
+  cardMingyuZhitian: '/static/images/lf/real/card-mingyu-zhitian.jpg',
+  cardMingyuHot: '/static/images/lf/real/card-mingyu-hot.jpg',
+  cardSeungkwanFm: '/static/images/lf/real/card-seungkwan-fm.jpg',
+  cardSeungkwanMembership: '/static/images/lf/real/card-seungkwan-membership.jpg',
+  cardVernonHeiyan: '/static/images/lf/real/card-vernon-heiyan.jpg',
+  cardVernonMini9: '/static/images/lf/real/card-vernon-mini9.jpg',
+  cardJoshuaApple: '/static/images/lf/real/card-joshua-apple.jpg',
+  cardJoshuaBerry: '/static/images/lf/real/card-joshua-berry.jpg',
+  cardMinghaoV8: '/static/images/lf/real/card-minghao-v8.jpg',
+  cardMinghaoAlways: '/static/images/lf/real/card-minghao-always.jpg',
+  cardScoupsFa: '/static/images/lf/real/card-scoups-fa.jpg',
+  cardJunMini12: '/static/images/lf/real/card-jun-mini12.jpg',
+  cardHoshiSky: '/static/images/lf/real/card-hoshi-sky.jpg',
+  cardWonwooMini12: '/static/images/lf/real/card-wonwoo-mini12.jpg',
+  cardWooziGreen: '/static/images/lf/real/card-woozi-green.jpg',
+  cardDkDogear: '/static/images/lf/real/card-dk-dogear.jpg',
+  cardDinoCurly: '/static/images/lf/real/card-dino-curly.jpg',
+  avatarUser: '/static/images/lf/avatar-user.svg',
+  avatarSeller: '/static/images/lf/avatar-seller.svg',
+  avatarSupport: '/static/images/lf/avatar-support.svg',
+}
+
+export const DEMO_USER = {
+  username: 'demo',
+  password: '123456',
+  name: '蓝粉卡册主',
+  bio: '主担：尹净汉 · 橹穆双人 | 可换优先',
+  avatar: IMG.avatarUser,
+  phone: '13800001004',
+  email: 'demo@l-family.example',
+}
+
+const BASE_ITEMS = [
+  { id: 1, title: '尹净汉 ALWAYS YOURS HMV 抽选 小卡', cat: '小卡', price: 280, swap: true, shipping: '包邮', seller: '小卡收纳中', img: IMG.yjhAlwaysHmv, wanted: false, mine: false },
+  { id: 2, title: '橹穆 大包菜应援发光物 高亮版', cat: '发光物', price: 188, swap: true, shipping: '包邮', seller: '发光物小铺', img: IMG.lmDabaocai, wanted: true, mine: false },
+  { id: 3, title: '尹净汉 mini12 HMV 特典小卡', cat: '小卡', price: 1280, swap: false, shipping: '包邮', seller: '糖罐克拉酱', img: IMG.yjhMini12Hmv, wanted: true, mine: false },
+  { id: 4, title: '橹穆 小包菜迷你发光物 便携款', cat: '发光物', price: 128, swap: true, shipping: '不包邮 ¥12', seller: '发光物小铺', img: IMG.lmXiaobaocai, wanted: false, mine: false },
+  { id: 5, title: '橹穆 初恋皮小卡 无瑕可拍对光', cat: '小卡', price: 220, swap: true, shipping: '包邮', seller: '蓝粉卡册主', img: IMG.lmChulian, wanted: false, mine: true },
+  { id: 6, title: '尹净汉 爱之力大王扇 实物图', cat: '大王扇', price: 168, swap: false, shipping: '不包邮 ¥12', seller: '糖罐克拉酱', img: IMG.fanYjhA, wanted: false, mine: false },
+  { id: 7, title: '尹净汉 ALWAYS YOURS 琦玉场限 小卡', cat: '小卡', price: 320, swap: true, shipping: '包邮', seller: '小卡收纳中', img: IMG.yjhAlwaysSaitama, wanted: false, mine: false },
+  { id: 8, title: '尹净汉 DREAM 东京场限 小卡', cat: '小卡', price: 210, swap: true, shipping: '包邮', seller: '糖罐克拉酱', img: IMG.yjhDreamTokyo, wanted: true, mine: false },
+  { id: 9, title: '橹穆 婚卡 双人卡', cat: '小卡', price: 160, swap: true, shipping: '包邮', seller: '蓝粉卡册主', img: IMG.lmHunka, wanted: false, mine: true },
+  { id: 10, title: '橹穆 应援灯牌', cat: '发光物', price: 75, swap: false, shipping: '不包邮 ¥12', seller: '发光物小铺', img: IMG.lmDengpai, wanted: false, mine: false },
+  { id: 11, title: '徐明浩 日巡大王扇', cat: '大王扇', price: 210, swap: true, shipping: '包邮', seller: '糖罐克拉酱', img: IMG.fanMinghao, wanted: true, mine: false },
+  { id: 12, title: 'SEVENTEEN 三代克拉棒', cat: '发光物', price: 320, swap: false, shipping: '包邮', seller: '发光物小铺', img: IMG.svtBong3, wanted: false, mine: false },
+  { id: 13, title: '全圆佑 大王扇', cat: '大王扇', price: 190, swap: true, shipping: '包邮', seller: '小卡收纳中', img: IMG.fanWonwoo, wanted: false, mine: false },
+  { id: 14, title: '金珉奎 兔牙奎 小卡', cat: '小卡', price: 90, swap: true, shipping: '包邮', seller: '糖罐克拉酱', img: IMG.cardMingyuTuya, wanted: true, mine: false },
+  { id: 15, title: '崔瀚率 大王扇', cat: '大王扇', price: 120, swap: true, shipping: '包邮', seller: '小卡收纳中', img: IMG.fanVernon, wanted: false, mine: false },
+  { id: 16, title: '李硕珉 大王扇', cat: '大王扇', price: 150, swap: false, shipping: '不包邮 ¥12', seller: '糖罐克拉酱', img: IMG.fanDk, wanted: false, mine: false },
+  { id: 17, title: '夫胜宽 大王扇', cat: '大王扇', price: 110, swap: true, shipping: '包邮', seller: '小卡收纳中', img: IMG.fanSeungkwan, wanted: true, mine: false },
+  { id: 18, title: '金珉奎 大王扇', cat: '大王扇', price: 130, swap: false, shipping: '包邮', seller: '糖罐克拉酱', img: IMG.fanMingyu, wanted: false, mine: false },
+  { id: 19, title: '权顺荣 大王扇', cat: '大王扇', price: 140, swap: true, shipping: '包邮', seller: '小卡收纳中', img: IMG.fanHoshi, wanted: false, mine: false },
+  { id: 20, title: '洪知秀 大王扇', cat: '大王扇', price: 125, swap: true, shipping: '不包邮 ¥12', seller: '糖罐克拉酱', img: IMG.fanJoshua, wanted: false, mine: false },
+  { id: 21, title: '橹穆 比耶 小卡', cat: '小卡', price: 120, swap: true, shipping: '包邮', seller: '蓝粉卡册主', img: IMG.lmBiye, wanted: false, mine: true },
+  { id: 22, title: '橹穆 搭肩 小卡', cat: '小卡', price: 130, swap: true, shipping: '包邮', seller: '蓝粉卡册主', img: IMG.lmDajian, wanted: false, mine: true },
+  { id: 23, title: '尹净汉 THIS MAN 卡包卡', cat: '小卡', price: 150, swap: false, shipping: '包邮', seller: '蓝粉卡册主', img: IMG.yjhThisMan, wanted: false, mine: true },
+  { id: 24, title: '洪知秀 苹果刷 小卡', cat: '小卡', price: 80, swap: true, shipping: '包邮', seller: '蓝粉卡册主', img: IMG.cardJoshuaApple, wanted: false, mine: true },
+  { id: 25, title: '橹穆 天魔 双人卡', cat: '小卡', price: 100, swap: true, shipping: '包邮', seller: '蓝粉卡册主', img: IMG.lmTianmo, wanted: false, mine: true },
+  { id: 26, title: 'SEVENTEEN 二代克拉棒', cat: '发光物', price: 200, swap: false, shipping: '不包邮 ¥12', seller: '蓝粉卡册主', img: IMG.svtBong2, wanted: false, mine: true },
+]
+
+export const SEED_SOLD_ITEMS = [
+  { title: 'SEVENTEEN 一代克拉棒', cat: '应援棒', price: 226, seller: '蓝粉卡册主', img: IMG.svtBong1 },
+  { title: 'SEVENTEEN 二代克拉棒', cat: '应援棒', price: 260, seller: '蓝粉卡册主', img: IMG.svtBong2 },
+  { title: 'SEVENTEEN 三代克拉棒', cat: '应援棒', price: 320, seller: '蓝粉卡册主', img: IMG.svtBong3 },
+  { title: '橹穆 演唱会头灯', cat: '发光物', price: 95, seller: '蓝粉卡册主', img: IMG.lmToudeng },
+  { title: '徐明浩 日巡大王扇', cat: '大王扇', price: 210, seller: '蓝粉卡册主', img: IMG.fanMinghao },
+  { title: '全圆佑 大王扇', cat: '大王扇', price: 190, seller: '蓝粉卡册主', img: IMG.fanWonwoo },
+  { title: '橹穆 应援灯牌', cat: '发光物', price: 75, seller: '蓝粉卡册主', img: IMG.lmDengpai },
+  { title: '橹穆 应援胸牌', cat: '发光物', price: 60, seller: '蓝粉卡册主', img: IMG.lmXiongpai },
+]
+
+export { COLLECTION_CARDS as SEED_ARCHIVE_CARDS } from './seed-collection.js'
+
+export const SEED_ORDERS = [
+  { id: 'o1', title: '尹净汉 ALWAYS YOURS HMV 抽选 小卡', price: 280, status: '待付款', seller: '小卡收纳中', img: IMG.yjhAlwaysHmv, action: '立即付款' },
+  { id: 'o2', title: '橹穆 初恋皮小卡 无瑕可拍对光', price: 220, status: '待发货', seller: '小卡收纳中', img: IMG.lmChulian, action: '提醒发货' },
+  { id: 'o3', title: '橹穆 大包菜应援发光物 高亮版', price: 188, status: '待收货', seller: '发光物小铺', img: IMG.lmDabaocai, action: '确认收货' },
+  { id: 'o4', title: '尹净汉 DREAM 东京场限 小卡', price: 210, status: '待评价', seller: '糖罐克拉酱', img: IMG.yjhDreamTokyo, action: '去评价' },
+  { id: 'o5', title: '橹穆 小包菜迷你发光物 便携款', price: 128, status: '退款中', seller: '发光物小铺', img: IMG.lmXiaobaocai, action: '查看退款进度' },
+]
+
+export const SEED_ADDRESSES = [
+  { id: 'a1', name: '林小净', phone: '13800001004', detail: '上海市静安区南京西路 1004 号', short: '上海市静安区', isDefault: true },
+  { id: 'a2', name: '林小净', phone: '13800001004', detail: '北京市朝阳区三里屯路 19 号', short: '北京市朝阳区', isDefault: false },
+]
+
+export const SEED_THREADS = [
+  { seller: '小卡收纳中', avatar: IMG.avatarSeller, preview: 'HMV 抽选小卡对光视频已拍好，随时可发~', time: '刚刚', unread: true, itemImg: IMG.yjhAlwaysHmv },
+  { seller: '糖罐克拉酱', avatar: IMG.avatarUser, preview: 'HMV 特典走平台顺丰保价，当天发出。', time: '12分钟前', unread: true, itemImg: IMG.yjhMini12Hmv },
+  { seller: '发光物小铺', avatar: IMG.avatarSeller, preview: '大包菜电池盒已测试正常高亮。', time: '昨天', unread: true, itemImg: IMG.lmDabaocai },
+]
+
+export const SEED_CHATS = {
+  小卡收纳中: [
+    { from: 'peer', text: '宝子在的，卡片无损，支持平台担保交易~', time: '刚刚' },
+  ],
+  糖罐克拉酱: [
+    { from: 'peer', text: 'HMV 特典是对光好的，支持平台担保交易~', time: '12分钟前' },
+  ],
+  发光物小铺: [
+    { from: 'peer', text: '宝子在的，卡片无损，支持平台担保交易~', time: '昨天' },
+  ],
+  'L-FAMILY 官方客服': [
+    { from: 'peer', text: '您好，这里是 L-FAMILY 官方客服，请问有什么可以帮您？', time: '刚刚' },
+  ],
+}
+
+export const SEED_SUPPORT_THREAD = {
+  seller: 'L-FAMILY 官方客服',
+  avatar: IMG.avatarSupport,
+  preview: '您好，这里是 L-FAMILY 官方客服，请问有什么可以帮您？',
+  time: '刚刚',
+  unread: false,
+  itemImg: IMG.avatarSupport,
+}
+
+export const SEED_SEARCH_HISTORY = ['绿拍', '初恋皮', 'mini12 HMV', '文俊辉 签售卡']
+
+export const SEED_BROWSE_HISTORY = [1, 3, 2, 5]
+
+const BASE_POSTS = [
+  {
+    text: '今天把收藏都整理进卡册啦，蓝粉配色真的太治愈了 💙🩷',
+    images: [IMG.lmTianmo, IMG.lmChulian],
+    time: '2 小时前',
+    likes: 32,
+    comments: 6,
+    liked: false,
+  },
+  {
+    text: '新收的 mini12 HMV 特典，卡况完美，感谢出物姐妹～',
+    images: [IMG.yjhMini12Hmv],
+    time: '昨天 21:08',
+    likes: 18,
+    comments: 3,
+    liked: false,
+  },
+  {
+    text: '克拉棒家族集合！一代到三代都齐了，太有仪式感了。',
+    images: [IMG.svtBong1, IMG.svtBong2, IMG.svtBong3],
+    time: '12-20',
+    likes: 45,
+    comments: 9,
+    liked: true,
+  },
+]
+
+export const SEED_REVIEWS = [
+  { rating: 5, text: '卡况和描述一致，包装很用心，发货也快！', time: '12-18', item: '初恋皮小卡' },
+  { rating: 5, text: '卖家姐妹人很好，还送了小礼物，会回购～', time: '12-12', item: 'mini12 HMV 特典' },
+  { rating: 4, text: '整体不错，物流稍微慢了一点。', time: '12-02', item: '大包菜发光物' },
+]
+
+// 收藏图派生的商品 / 动态排在最前面
+export const SEED_ITEMS = [...MARKET_ITEMS, ...BASE_ITEMS]
+export const SEED_POSTS = [...MARKET_POSTS, ...BASE_POSTS]

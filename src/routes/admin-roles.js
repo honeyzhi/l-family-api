@@ -1,1 +1,337 @@
-aW1wb3J0IHsgcmVxdWlyZUFkbWluLCBTVVBFUl9ST0xFX0NPREUgfSBmcm9tICcuLi9hZG1pbi9hdXRoLmpzJwppbXBvcnQgeyBjb2xsZWN0QW5jZXN0b3JJZHMsIGxpc3RBbGxNZW51cyB9IGZyb20gJy4uL2FkbWluL21lbnVzLmpzJwppbXBvcnQgeyBmb3JtYXREYXRlVGltZSB9IGZyb20gJy4uL2FkbWluL3NlY3VyaXR5LmpzJwppbXBvcnQgeyBhbGwsIGdldCwgcnVuLCB0cmFuc2FjdGlvbiB9IGZyb20gJy4uL2RiLmpzJwppbXBvcnQgeyBCYWRSZXF1ZXN0RXJyb3IsIGZhaWwsIG9rLCByZWFkSnNvbiB9IGZyb20gJy4uL3Jlc3BvbnNlLmpzJwoKY29uc3QgUk9MRV9DT0RFX1JFID0gL15bQS1aYS16XVtBLVphLXowLTlfXXsxLDI5fSQvCgpmdW5jdGlvbiBwYXJzZUlkKHZhbHVlKSB7CiAgY29uc3QgaWQgPSBOdW1iZXIodmFsdWUpCiAgaWYgKCFOdW1iZXIuaXNJbnRlZ2VyKGlkKSB8fCBpZCA8PSAwKSB7CiAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCflj4LmlbAgaWQg5LiN5q2j56GuJykKICB9CiAgcmV0dXJuIGlkCn0KCmZ1bmN0aW9uIHRvUm9sZVJlY29yZChyb3csIHVzZXJDb3VudCkgewogIHJldHVybiB7CiAgICByb2xlSWQ6IE51bWJlcihyb3cuaWQpLAogICAgcm9sZU5hbWU6IHJvdy5yb2xlX25hbWUsCiAgICByb2xlQ29kZTogcm93LnJvbGVfY29kZSwKICAgIGRlc2NyaXB0aW9uOiByb3cuZGVzY3JpcHRpb24gfHwgJycsCiAgICBlbmFibGVkOiBOdW1iZXIocm93LmVuYWJsZWQpID09PSAxLAogICAgaXNTeXN0ZW06IE51bWJlcihyb3cuaXNfc3lzdGVtKSA9PT0gMSwKICAgIHVzZXJDb3VudDogTnVtYmVyKHVzZXJDb3VudCB8fCAwKSwKICAgIGNyZWF0ZVRpbWU6IGZvcm1hdERhdGVUaW1lKHJvdy5jcmVhdGVkX2F0KSwKICAgIHVwZGF0ZVRpbWU6IGZvcm1hdERhdGVUaW1lKHJvdy51cGRhdGVkX2F0KSwKICB9Cn0KCmZ1bmN0aW9uIHBhcnNlRW5hYmxlZCh2YWx1ZSwgZmFsbGJhY2sgPSAxKSB7CiAgaWYgKHZhbHVlID09PSB1bmRlZmluZWQgfHwgdmFsdWUgPT09IG51bGwgfHwgdmFsdWUgPT09ICcnKSB7CiAgICByZXR1cm4gZmFsbGJhY2sKICB9CiAgcmV0dXJuIHZhbHVlID09PSB0cnVlIHx8IHZhbHVlID09PSAxIHx8IHZhbHVlID09PSAnMScgfHwgdmFsdWUgPT09ICd0cnVlJyA/IDEgOiAwCn0KCmZ1bmN0aW9uIG5vcm1hbGl6ZVJvbGVGaWVsZHMoYm9keSkgewogIGNvbnN0IHJvbGVOYW1lID0gU3RyaW5nKGJvZHkucm9sZU5hbWUgPz8gJycpLnRyaW0oKQogIGNvbnN0IHJvbGVDb2RlID0gU3RyaW5nKGJvZHkucm9sZUNvZGUgPz8gJycpLnRyaW0oKQogIGNvbnN0IGRlc2NyaXB0aW9uID0gU3RyaW5nKGJvZHkuZGVzY3JpcHRpb24gPz8gJycpLnRyaW0oKQoKICBpZiAoIXJvbGVOYW1lKSB7CiAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfor7floavlhpnop5LoibLlkI3np7AnKQogIH0KICBpZiAocm9sZU5hbWUubGVuZ3RoID4gMzApIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+inkuiJsuWQjeensOacgOWkmiAzMCDkuKrlrZcnKQogIH0KICBpZiAoIVJPTEVfQ09ERV9SRS50ZXN0KHJvbGVDb2RlKSkgewogICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6KeS6Imy5qCH6K+G6ZyA5Lul5a2X5q+N5byA5aS077yM55SxIDItMzAg5L2N5a2X5q+N44CB5pWw5a2X5oiW5LiL5YiS57q/57uE5oiQJykKICB9CiAgaWYgKGRlc2NyaXB0aW9uLmxlbmd0aCA+IDIwMCkgewogICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6KeS6Imy5o+P6L+w5pyA5aSaIDIwMCDkuKrlrZcnKQogIH0KICByZXR1cm4geyByb2xlTmFtZSwgcm9sZUNvZGUsIGRlc2NyaXB0aW9uIH0KfQoKYXN5bmMgZnVuY3Rpb24gZ2V0Um9sZVJlY29yZChpZCkgewogIGNvbnN0IHJvdyA9IGF3YWl0IGdldCgKICAgIGBTRUxFQ1Qgci4qLCAoU0VMRUNUIENPVU5UKCopIEZST00gYWRtaW5fdXNlcl9yb2xlcyB1ciBXSEVSRSB1ci5yb2xlX2lkID0gci5pZCkgQVMgdXNlcl9jb3VudAogICAgIEZST00gYWRtaW5fcm9sZXMgciBXSEVSRSByLmlkID0gP2AsCiAgICBpZCwKICApCiAgcmV0dXJuIHJvdyA/IHRvUm9sZVJlY29yZChyb3csIHJvdy51c2VyX2NvdW50KSA6IG51bGwKfQoKLyoqCiAqIOiuoeeul+afkOinkuiJsuW3suaOiOadg+eahOiPnOWNleOAggogKiBtZW51SWRzIOS4uuWFqOmDqOW3suaOiOadg+iKgueCue+8iOWQq+iHquWKqOihpem9kOeahOelluWFiO+8ie+8jGNoZWNrZWRJZHMg5Li65p2D6ZmQ5qCR6ZyA6KaB5Yu+6YCJ55qE6IqC54K544CCCiAqIOWJjeerr+adg+mZkOagkeS9v+eUqCBjaGVjay1zdHJpY3RseSDmqKHlvI/vvIjniLblrZDni6znq4vli77pgInvvInvvIzlm6DmraTkuKTogIXkuIDoh7TjgIIKICovCmFzeW5jIGZ1bmN0aW9uIGdldFJvbGVQZXJtaXNzaW9uU3RhdGUocm9sZUlkKSB7CiAgY29uc3Qgcm93cyA9IGF3YWl0IGxpc3RBbGxNZW51cygpCiAgY29uc3QgZ3JhbnRlZFJvd3MgPSBhd2FpdCBhbGwoJ1NFTEVDVCBtZW51X2lkIEZST00gYWRtaW5fcm9sZV9tZW51cyBXSEVSRSByb2xlX2lkID0gPycsIHJvbGVJZCkKICBjb25zdCBncmFudGVkID0gbmV3IFNldChncmFudGVkUm93cy5tYXAocm93ID0+IE51bWJlcihyb3cubWVudV9pZCkpKQogIGNvbnN0IG1lbnVJZHMgPSByb3dzLm1hcChyb3cgPT4gTnVtYmVyKHJvdy5pZCkpLmZpbHRlcihpZCA9PiBncmFudGVkLmhhcyhpZCkpLnNvcnQoKGEsIGIpID0+IGEgLSBiKQogIHJldHVybiB7IG1lbnVJZHMsIGNoZWNrZWRJZHM6IFsuLi5tZW51SWRzXSB9Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWdpc3RlckFkbWluUm9sZVJvdXRlcyhyb3V0ZXIpIHsKICAvLyDop5LoibLliJfooajvvIjliIbpobUgKyDmnaHku7bnrZvpgInvvIkKICByb3V0ZXIuZ2V0KCcvYXBpL2FkbWluL3JvbGVzJywgYXN5bmMgKHJlcSwgcmVzLCB7IHVybCB9KSA9PiB7CiAgICBjb25zdCBhdXRoID0gYXdhaXQgcmVxdWlyZUFkbWluKHJlcSwgcmVzLCB7IHBhZ2U6ICdSb2xlJyB9KQogICAgaWYgKCFhdXRoKSB7CiAgICAgIHJldHVybgogICAgfQoKICAgIGNvbnN0IGN1cnJlbnQgPSBNYXRoLm1heCgxLCBOdW1iZXIucGFyc2VJbnQodXJsLnNlYXJjaFBhcmFtcy5nZXQoJ2N1cnJlbnQnKSB8fCAnMScsIDEwKSB8fCAxKQogICAgY29uc3Qgc2l6ZSA9IE1hdGgubWluKDEwMCwgTWF0aC5tYXgoMSwgTnVtYmVyLnBhcnNlSW50KHVybC5zZWFyY2hQYXJhbXMuZ2V0KCdzaXplJykgfHwgJzEwJywgMTApIHx8IDEwKSkKICAgIGNvbnN0IHJvbGVOYW1lID0gKHVybC5zZWFyY2hQYXJhbXMuZ2V0KCdyb2xlTmFtZScpIHx8ICcnKS50cmltKCkudG9Mb3dlckNhc2UoKQogICAgY29uc3Qgcm9sZUNvZGUgPSAodXJsLnNlYXJjaFBhcmFtcy5nZXQoJ3JvbGVDb2RlJykgfHwgJycpLnRyaW0oKS50b0xvd2VyQ2FzZSgpCiAgICBjb25zdCBkZXNjcmlwdGlvbiA9ICh1cmwuc2VhcmNoUGFyYW1zLmdldCgnZGVzY3JpcHRpb24nKSB8fCAnJykudHJpbSgpLnRvTG93ZXJDYXNlKCkKICAgIGNvbnN0IGVuYWJsZWRQYXJhbSA9ICh1cmwuc2VhcmNoUGFyYW1zLmdldCgnZW5hYmxlZCcpIHx8ICcnKS50cmltKCkKCiAgICBjb25zdCB3aGVyZSA9IFtdCiAgICBjb25zdCBwYXJhbXMgPSBbXQogICAgaWYgKHJvbGVOYW1lKSB7CiAgICAgIHdoZXJlLnB1c2goJ0xPV0VSKHIucm9sZV9uYW1lKSBMSUtFID8nKQogICAgICBwYXJhbXMucHVzaChgJSR7cm9sZU5hbWV9JWApCiAgICB9CiAgICBpZiAocm9sZUNvZGUpIHsKICAgICAgd2hlcmUucHVzaCgnTE9XRVIoci5yb2xlX2NvZGUpIExJS0UgPycpCiAgICAgIHBhcmFtcy5wdXNoKGAlJHtyb2xlQ29kZX0lYCkKICAgIH0KICAgIGlmIChkZXNjcmlwdGlvbikgewogICAgICB3aGVyZS5wdXNoKCdMT1dFUihyLmRlc2NyaXB0aW9uKSBMSUtFID8nKQogICAgICBwYXJhbXMucHVzaChgJSR7ZGVzY3JpcHRpb259JWApCiAgICB9CiAgICBpZiAoZW5hYmxlZFBhcmFtICE9PSAnJykgewogICAgICB3aGVyZS5wdXNoKCdyLmVuYWJsZWQgPSA/JykKICAgICAgcGFyYW1zLnB1c2gocGFyc2VFbmFibGVkKGVuYWJsZWRQYXJhbSkpCiAgICB9CiAgICBjb25zdCB3aGVyZVNxbCA9IHdoZXJlLmxlbmd0aCA+IDAgPyBgV0hFUkUgJHt3aGVyZS5qb2luKCcgQU5EICcpfWAgOiAnJwoKICAgIGNvbnN0IHRvdGFsUm93ID0gYXdhaXQgZ2V0KGBTRUxFQ1QgQ09VTlQoKikgQVMgY291bnQgRlJPTSBhZG1pbl9yb2xlcyByICR7d2hlcmVTcWx9YCwgLi4ucGFyYW1zKQogICAgY29uc3QgdG90YWwgPSBOdW1iZXIodG90YWxSb3c/LmNvdW50IHx8IDApCiAgICBjb25zdCByb3dzID0gYXdhaXQgYWxsKAogICAgICBgU0VMRUNUIHIuKiwgKFNFTEVDVCBDT1VOVCgqKSBGUk9NIGFkbWluX3VzZXJfcm9sZXMgdXIgV0hFUkUgdXIucm9sZV9pZCA9IHIuaWQpIEFTIHVzZXJfY291bnQKICAgICAgIEZST00gYWRtaW5fcm9sZXMgciAke3doZXJlU3FsfQogICAgICAgT1JERVIgQlkgci5pZCBBU0MgTElNSVQgPyBPRkZTRVQgP2AsCiAgICAgIC4uLnBhcmFtcywKICAgICAgc2l6ZSwKICAgICAgKGN1cnJlbnQgLSAxKSAqIHNpemUsCiAgICApCgogICAgb2socmVzLCB7CiAgICAgIHJlY29yZHM6IHJvd3MubWFwKHJvdyA9PiB0b1JvbGVSZWNvcmQocm93LCByb3cudXNlcl9jb3VudCkpLAogICAgICB0b3RhbCwKICAgICAgY3VycmVudCwKICAgICAgc2l6ZSwKICAgIH0pCiAgfSkKCiAgLy8g6KeS6Imy5LiL5ouJ6YCJ6aG577yI55So5oi3566h55CG5YiG6YWN6KeS6Imy5pe25L2/55So77yJCiAgcm91dGVyLmdldCgnL2FwaS9hZG1pbi9yb2xlcy9vcHRpb25zJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCBhdXRoID0gYXdhaXQgcmVxdWlyZUFkbWluKHJlcSwgcmVzKQogICAgaWYgKCFhdXRoKSB7CiAgICAgIHJldHVybgogICAgfQogICAgY29uc3Qgcm93cyA9IGF3YWl0IGFsbCgnU0VMRUNUICogRlJPTSBhZG1pbl9yb2xlcyBPUkRFUiBCWSBpZCBBU0MnKQogICAgY29uc3Qgb3B0aW9ucyA9IHJvd3MKICAgICAgLmZpbHRlcihyb3cgPT4gYXV0aC5hY2Nlc3MuaXNTdXBlciB8fCByb3cucm9sZV9jb2RlICE9PSBTVVBFUl9ST0xFX0NPREUpCiAgICAgIC5tYXAocm93ID0+ICh7CiAgICAgICAgcm9sZUlkOiBOdW1iZXIocm93LmlkKSwKICAgICAgICByb2xlTmFtZTogcm93LnJvbGVfbmFtZSwKICAgICAgICByb2xlQ29kZTogcm93LnJvbGVfY29kZSwKICAgICAgICBkZXNjcmlwdGlvbjogcm93LmRlc2NyaXB0aW9uIHx8ICcnLAogICAgICAgIGVuYWJsZWQ6IE51bWJlcihyb3cuZW5hYmxlZCkgPT09IDEsCiAgICAgICAgaXNTeXN0ZW06IE51bWJlcihyb3cuaXNfc3lzdGVtKSA9PT0gMSwKICAgICAgfSkpCiAgICBvayhyZXMsIG9wdGlvbnMpCiAgfSkKCiAgLy8g5paw5aKe6KeS6ImyCiAgcm91dGVyLnBvc3QoJy9hcGkvYWRtaW4vcm9sZXMnLCBhc3luYyAocmVxLCByZXMpID0+IHsKICAgIGNvbnN0IGF1dGggPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxLCByZXMsIHsgcGFnZTogJ1JvbGUnLCBidXR0b246IFsnUm9sZScsICdhZGQnXSB9KQogICAgaWYgKCFhdXRoKSB7CiAgICAgIHJldHVybgogICAgfQoKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCBmaWVsZHMgPSBub3JtYWxpemVSb2xlRmllbGRzKGJvZHkpCiAgICBjb25zdCBlbmFibGVkID0gcGFyc2VFbmFibGVkKGJvZHkuZW5hYmxlZCwgMSkKCiAgICBpZiAoYXdhaXQgZ2V0KCdTRUxFQ1QgaWQgRlJPTSBhZG1pbl9yb2xlcyBXSEVSRSBMT1dFUihyb2xlX2NvZGUpID0gTE9XRVIoPyknLCBmaWVsZHMucm9sZUNvZGUpKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA5LCAn6KeS6Imy5qCH6K+G5bey5a2Y5ZyoJykKICAgIH0KICAgIGlmIChhd2FpdCBnZXQoJ1NFTEVDVCBpZCBGUk9NIGFkbWluX3JvbGVzIFdIRVJFIHJvbGVfbmFtZSA9ID8nLCBmaWVsZHMucm9sZU5hbWUpKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA5LCAn6KeS6Imy5ZCN56ew5bey5a2Y5ZyoJykKICAgIH0KCiAgICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkKICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJ1bigKICAgICAgYElOU0VSVCBJTlRPIGFkbWluX3JvbGVzIChyb2xlX25hbWUsIHJvbGVfY29kZSwgZGVzY3JpcHRpb24sIGVuYWJsZWQsIGlzX3N5c3RlbSwgY3JlYXRlZF9hdCwgdXBkYXRlZF9hdCkKICAgICAgIFZBTFVFUyAoPywgPywgPywgPywgMCwgPywgPykgUkVUVVJOSU5HIGlkYCwKICAgICAgZmllbGRzLnJvbGVOYW1lLAogICAgICBmaWVsZHMucm9sZUNvZGUsCiAgICAgIGZpZWxkcy5kZXNjcmlwdGlvbiwKICAgICAgZW5hYmxlZCwKICAgICAgbm93LAogICAgICBub3csCiAgICApCiAgICBvayhyZXMsIGF3YWl0IGdldFJvbGVSZWNvcmQoTnVtYmVyKHJlc3VsdC5sYXN0SW5zZXJ0Um93aWQpKSwgJ+inkuiJsuWIm+W7uuaIkOWKnycpCiAgfSkKCiAgLy8g57yW6L6R6KeS6ImyCiAgcm91dGVyLnB1dCgnL2FwaS9hZG1pbi9yb2xlcy86aWQnLCBhc3luYyAocmVxLCByZXMsIHsgcGFyYW1zIH0pID0+IHsKICAgIGNvbnN0IGF1dGggPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxLCByZXMsIHsgcGFnZTogJ1JvbGUnLCBidXR0b246IFsnUm9sZScsICdlZGl0J10gfSkKICAgIGlmICghYXV0aCkgewogICAgICByZXR1cm4KICAgIH0KCiAgICBjb25zdCBpZCA9IHBhcnNlSWQocGFyYW1zLmlkKQogICAgY29uc3QgdGFyZ2V0ID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIGFkbWluX3JvbGVzIFdIRVJFIGlkID0gPycsIGlkKQogICAgaWYgKCF0YXJnZXQpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDQsICfop5LoibLkuI3lrZjlnKgnKQogICAgfQoKICAgIGNvbnN0IGlzU3lzdGVtUm9sZSA9IE51bWJlcih0YXJnZXQuaXNfc3lzdGVtKSA9PT0gMSB8fCB0YXJnZXQucm9sZV9jb2RlID09PSBTVVBFUl9ST0xFX0NPREUKICAgIGlmIChpc1N5c3RlbVJvbGUgJiYgIWF1dGguYWNjZXNzLmlzU3VwZXIpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDMsICfml6DmnYPkv67mlLnns7vnu5/lhoXnva7op5LoibInKQogICAgfQoKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCBmaWVsZHMgPSBub3JtYWxpemVSb2xlRmllbGRzKGJvZHkpCiAgICBsZXQgZW5hYmxlZCA9IHBhcnNlRW5hYmxlZChib2R5LmVuYWJsZWQsIE51bWJlcih0YXJnZXQuZW5hYmxlZCkpCgogICAgaWYgKGlzU3lzdGVtUm9sZSkgewogICAgICBpZiAoZmllbGRzLnJvbGVDb2RlICE9PSB0YXJnZXQucm9sZV9jb2RlKSB7CiAgICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign57O757uf5YaF572u6KeS6Imy55qE6KeS6Imy5qCH6K+G5LiN5Y+v5L+u5pS5JykKICAgICAgfQogICAgICBpZiAoZW5hYmxlZCAhPT0gMSkgewogICAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+ezu+e7n+WGhee9ruinkuiJsuS4jeWPr+emgeeUqCcpCiAgICAgIH0KICAgICAgZW5hYmxlZCA9IDEKICAgIH0KCiAgICBpZiAoYXdhaXQgZ2V0KCdTRUxFQ1QgaWQgRlJPTSBhZG1pbl9yb2xlcyBXSEVSRSBMT1dFUihyb2xlX2NvZGUpID0gTE9XRVIoPykgQU5EIGlkIDw+ID8nLCBmaWVsZHMucm9sZUNvZGUsIGlkKSkgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwOSwgJ+inkuiJsuagh+ivhuW3suWtmOWcqCcpCiAgICB9CiAgICBpZiAoYXdhaXQgZ2V0KCdTRUxFQ1QgaWQgRlJPTSBhZG1pbl9yb2xlcyBXSEVSRSByb2xlX25hbWUgPSA/IEFORCBpZCA8PiA/JywgZmllbGRzLnJvbGVOYW1lLCBpZCkpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDksICfop5LoibLlkI3np7Dlt7LlrZjlnKgnKQogICAgfQoKICAgIGF3YWl0IHJ1bigKICAgICAgJ1VQREFURSBhZG1pbl9yb2xlcyBTRVQgcm9sZV9uYW1lID0gPywgcm9sZV9jb2RlID0gPywgZGVzY3JpcHRpb24gPSA/LCBlbmFibGVkID0gPywgdXBkYXRlZF9hdCA9ID8gV0hFUkUgaWQgPSA/JywKICAgICAgZmllbGRzLnJvbGVOYW1lLAogICAgICBmaWVsZHMucm9sZUNvZGUsCiAgICAgIGZpZWxkcy5kZXNjcmlwdGlvbiwKICAgICAgZW5hYmxlZCwKICAgICAgbmV3IERhdGUoKS50b0lTT1N0cmluZygpLAogICAgICBpZCwKICAgICkKICAgIG9rKHJlcywgYXdhaXQgZ2V0Um9sZVJlY29yZChpZCksICfop5LoibLmm7TmlrDmiJDlip8nKQogIH0pCgogIC8vIOWIoOmZpOinkuiJsgogIHJvdXRlci5kZWxldGUoJy9hcGkvYWRtaW4vcm9sZXMvOmlkJywgYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCBhdXRoID0gYXdhaXQgcmVxdWlyZUFkbWluKHJlcSwgcmVzLCB7IHBhZ2U6ICdSb2xlJywgYnV0dG9uOiBbJ1JvbGUnLCAnZGVsZXRlJ10gfSkKICAgIGlmICghYXV0aCkgewogICAgICByZXR1cm4KICAgIH0KCiAgICBjb25zdCBpZCA9IHBhcnNlSWQocGFyYW1zLmlkKQogICAgY29uc3QgdGFyZ2V0ID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIGFkbWluX3JvbGVzIFdIRVJFIGlkID0gPycsIGlkKQogICAgaWYgKCF0YXJnZXQpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDQsICfop5LoibLkuI3lrZjlnKgnKQogICAgfQogICAgaWYgKE51bWJlcih0YXJnZXQuaXNfc3lzdGVtKSA9PT0gMSB8fCB0YXJnZXQucm9sZV9jb2RlID09PSBTVVBFUl9ST0xFX0NPREUpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign57O757uf5YaF572u6KeS6Imy5LiN5Y+v5Yig6ZmkJykKICAgIH0KCiAgICBjb25zdCBjb3VudFJvdyA9IGF3YWl0IGdldCgnU0VMRUNUIENPVU5UKCopIEFTIGNvdW50IEZST00gYWRtaW5fdXNlcl9yb2xlcyBXSEVSRSByb2xlX2lkID0gPycsIGlkKQogICAgY29uc3QgdXNlckNvdW50ID0gTnVtYmVyKGNvdW50Um93Py5jb3VudCB8fCAwKQogICAgaWYgKHVzZXJDb3VudCA+IDApIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcihg6K+l6KeS6Imy5LiL6L+Y5pyJICR7dXNlckNvdW50fSDkuKrnlKjmiLfvvIzor7flhYjnp7vpmaTlhbPogZTlkI7lho3liKDpmaRgKQogICAgfQoKICAgIGF3YWl0IHJ1bignREVMRVRFIEZST00gYWRtaW5fcm9sZXMgV0hFUkUgaWQgPSA/JywgaWQpCiAgICBvayhyZXMsIG51bGwsICfop5LoibLliKDpmaTmiJDlip8nKQogIH0pCgogIC8vIOafpeivouinkuiJsuadg+mZkAogIHJvdXRlci5nZXQoJy9hcGkvYWRtaW4vcm9sZXMvOmlkL3Blcm1pc3Npb25zJywgYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCBhdXRoID0gYXdhaXQgcmVxdWlyZUFkbWluKHJlcSwgcmVzLCB7IHBhZ2U6ICdSb2xlJywgYnV0dG9uOiBbJ1JvbGUnLCAncGVybWlzc2lvbiddIH0pCiAgICBpZiAoIWF1dGgpIHsKICAgICAgcmV0dXJuCiAgICB9CgogICAgY29uc3QgaWQgPSBwYXJzZUlkKHBhcmFtcy5pZCkKICAgIGNvbnN0IHRhcmdldCA9IGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSBhZG1pbl9yb2xlcyBXSEVSRSBpZCA9ID8nLCBpZCkKICAgIGlmICghdGFyZ2V0KSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn6KeS6Imy5LiN5a2Y5ZyoJykKICAgIH0KCiAgICBjb25zdCBzdGF0ZSA9IGF3YWl0IGdldFJvbGVQZXJtaXNzaW9uU3RhdGUoaWQpCiAgICBvayhyZXMsIHsgcm9sZUlkOiBpZCwgLi4uc3RhdGUgfSkKICB9KQoKICAvLyDkv53lrZjop5LoibLmnYPpmZDvvIjoh6rliqjooaXpvZDmiYDpgInoioLngrnnmoTnpZblhYjnm67lvZUv6aG16Z2i77yJCiAgcm91dGVyLnB1dCgnL2FwaS9hZG1pbi9yb2xlcy86aWQvcGVybWlzc2lvbnMnLCBhc3luYyAocmVxLCByZXMsIHsgcGFyYW1zIH0pID0+IHsKICAgIGNvbnN0IGF1dGggPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxLCByZXMsIHsgcGFnZTogJ1JvbGUnLCBidXR0b246IFsnUm9sZScsICdwZXJtaXNzaW9uJ10gfSkKICAgIGlmICghYXV0aCkgewogICAgICByZXR1cm4KICAgIH0KCiAgICBjb25zdCBpZCA9IHBhcnNlSWQocGFyYW1zLmlkKQogICAgY29uc3QgdGFyZ2V0ID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIGFkbWluX3JvbGVzIFdIRVJFIGlkID0gPycsIGlkKQogICAgaWYgKCF0YXJnZXQpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDQsICfop5LoibLkuI3lrZjlnKgnKQogICAgfQogICAgaWYgKHRhcmdldC5yb2xlX2NvZGUgPT09IFNVUEVSX1JPTEVfQ09ERSkgewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfotoXnuqfnrqHnkIblkZjpu5jorqTmi6XmnInlhajpg6jmnYPpmZDvvIzml6DpnIDliIbphY0nKQogICAgfQoKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCByYXdJZHMgPSBib2R5Lm1lbnVJZHMgIT09IHVuZGVmaW5lZCA/IGJvZHkubWVudUlkcyA6IGJvZHkuY2hlY2tlZElkcwogICAgaWYgKCFBcnJheS5pc0FycmF5KHJhd0lkcykpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcignbWVudUlkcyDpnIDkuLrmlbDnu4QnKQogICAgfQogICAgY29uc3Qgc2VsZWN0ZWRJZHMgPSBbLi4ubmV3IFNldChyYXdJZHMubWFwKGl0ZW0gPT4gTnVtYmVyKGl0ZW0pKS5maWx0ZXIoaXRlbSA9PiBOdW1iZXIuaXNJbnRlZ2VyKGl0ZW0pICYmIGl0ZW0gPiAwKSldCgogICAgY29uc3Qgcm93cyA9IGF3YWl0IGxpc3RBbGxNZW51cygpCiAgICBjb25zdCBleGlzdGluZ0lkcyA9IG5ldyBTZXQocm93cy5tYXAocm93ID0+IE51bWJlcihyb3cuaWQpKSkKICAgIGNvbnN0IGludmFsaWRJZHMgPSBzZWxlY3RlZElkcy5maWx0ZXIobWVudUlkID0+ICFleGlzdGluZ0lkcy5oYXMobWVudUlkKSkKICAgIGlmIChpbnZhbGlkSWRzLmxlbmd0aCA+IDApIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5YyF5ZCr5LiN5a2Y5Zyo55qE6I+c5Y2V6IqC54K5JykKICAgIH0KCiAgICAvLyDpnZ7otoXnuqfnrqHnkIblkZjlj6rog73mjojkuojoh6rlt7Hlt7Lmi6XmnInnmoTmnYPpmZDvvIzpmLLmraLotormnYPmj5DmnYMKICAgIGlmICghYXV0aC5hY2Nlc3MuaXNTdXBlcikgewogICAgICBjb25zdCBvd25JZHMgPSBuZXcgU2V0KGF1dGguYWNjZXNzLm1lbnVzLm1hcChyb3cgPT4gTnVtYmVyKHJvdy5pZCkpKQogICAgICBpZiAoc2VsZWN0ZWRJZHMuc29tZShtZW51SWQgPT4gIW93bklkcy5oYXMobWVudUlkKSkpIHsKICAgICAgICByZXR1cm4gZmFpbChyZXMsIDQwMywgJ+aXoOadg+aOiOS6iOi2heWHuuiHqui6q+iMg+WbtOeahOadg+mZkCcpCiAgICAgIH0KICAgIH0KCiAgICBjb25zdCBmaW5hbElkcyA9IG5ldyBTZXQoc2VsZWN0ZWRJZHMpCiAgICBmb3IgKGNvbnN0IG1lbnVJZCBvZiBzZWxlY3RlZElkcykgewogICAgICBmb3IgKGNvbnN0IGFuY2VzdG9ySWQgb2YgY29sbGVjdEFuY2VzdG9ySWRzKHJvd3MsIG1lbnVJZCkpIHsKICAgICAgICBmaW5hbElkcy5hZGQoYW5jZXN0b3JJZCkKICAgICAgfQogICAgfQogICAgY29uc3Qgb3JkZXJlZElkcyA9IHJvd3MubWFwKHJvdyA9PiBOdW1iZXIocm93LmlkKSkuZmlsdGVyKG1lbnVJZCA9PiBmaW5hbElkcy5oYXMobWVudUlkKSkKCiAgICBhd2FpdCB0cmFuc2FjdGlvbihhc3luYyAoKSA9PiB7CiAgICAgIGF3YWl0IHJ1bignREVMRVRFIEZST00gYWRtaW5fcm9sZV9tZW51cyBXSEVSRSByb2xlX2lkID0gPycsIGlkKQogICAgICBmb3IgKGNvbnN0IG1lbnVJZCBvZiBvcmRlcmVkSWRzKSB7CiAgICAgICAgYXdhaXQgcnVuKCdJTlNFUlQgSU5UTyBhZG1pbl9yb2xlX21lbnVzIChyb2xlX2lkLCBtZW51X2lkKSBWQUxVRVMgKD8sID8pJywgaWQsIG1lbnVJZCkKICAgICAgfQogICAgICBhd2FpdCBydW4oJ1VQREFURSBhZG1pbl9yb2xlcyBTRVQgdXBkYXRlZF9hdCA9ID8gV0hFUkUgaWQgPSA/JywgbmV3IERhdGUoKS50b0lTT1N0cmluZygpLCBpZCkKICAgIH0pCgogICAgY29uc3Qgc3RhdGUgPSBhd2FpdCBnZXRSb2xlUGVybWlzc2lvblN0YXRlKGlkKQogICAgb2socmVzLCB7IHJvbGVJZDogaWQsIC4uLnN0YXRlIH0sICfmnYPpmZDkv53lrZjmiJDlip8nKQogIH0pCn0K
+import { requireAdmin, SUPER_ROLE_CODE } from '../admin/auth.js'
+import { collectAncestorIds, listAllMenus } from '../admin/menus.js'
+import { formatDateTime } from '../admin/security.js'
+import { all, get, run, transaction } from '../db.js'
+import { BadRequestError, fail, ok, readJson } from '../response.js'
+
+const ROLE_CODE_RE = /^[A-Za-z][A-Za-z0-9_]{1,29}$/
+
+function parseId(value) {
+  const id = Number(value)
+  if (!Number.isInteger(id) || id <= 0) {
+    throw new BadRequestError('参数 id 不正确')
+  }
+  return id
+}
+
+function toRoleRecord(row, userCount) {
+  return {
+    roleId: Number(row.id),
+    roleName: row.role_name,
+    roleCode: row.role_code,
+    description: row.description || '',
+    enabled: Number(row.enabled) === 1,
+    isSystem: Number(row.is_system) === 1,
+    userCount: Number(userCount || 0),
+    createTime: formatDateTime(row.created_at),
+    updateTime: formatDateTime(row.updated_at),
+  }
+}
+
+function parseEnabled(value, fallback = 1) {
+  if (value === undefined || value === null || value === '') {
+    return fallback
+  }
+  return value === true || value === 1 || value === '1' || value === 'true' ? 1 : 0
+}
+
+function normalizeRoleFields(body) {
+  const roleName = String(body.roleName ?? '').trim()
+  const roleCode = String(body.roleCode ?? '').trim()
+  const description = String(body.description ?? '').trim()
+
+  if (!roleName) {
+    throw new BadRequestError('请填写角色名称')
+  }
+  if (roleName.length > 30) {
+    throw new BadRequestError('角色名称最多 30 个字')
+  }
+  if (!ROLE_CODE_RE.test(roleCode)) {
+    throw new BadRequestError('角色标识需以字母开头，由 2-30 位字母、数字或下划线组成')
+  }
+  if (description.length > 200) {
+    throw new BadRequestError('角色描述最多 200 个字')
+  }
+  return { roleName, roleCode, description }
+}
+
+async function getRoleRecord(id) {
+  const row = await get(
+    `SELECT r.*, (SELECT COUNT(*) FROM admin_user_roles ur WHERE ur.role_id = r.id) AS user_count
+     FROM admin_roles r WHERE r.id = ?`,
+    id,
+  )
+  return row ? toRoleRecord(row, row.user_count) : null
+}
+
+/**
+ * 计算某角色已授权的菜单。
+ * menuIds 为全部已授权节点（含自动补齐的祖先），checkedIds 为权限树需要勾选的节点。
+ * 前端权限树使用 check-strictly 模式（父子独立勾选），因此两者一致。
+ */
+async function getRolePermissionState(roleId) {
+  const rows = await listAllMenus()
+  const grantedRows = await all('SELECT menu_id FROM admin_role_menus WHERE role_id = ?', roleId)
+  const granted = new Set(grantedRows.map(row => Number(row.menu_id)))
+  const menuIds = rows.map(row => Number(row.id)).filter(id => granted.has(id)).sort((a, b) => a - b)
+  return { menuIds, checkedIds: [...menuIds] }
+}
+
+export function registerAdminRoleRoutes(router) {
+  // 角色列表（分页 + 条件筛选）
+  router.get('/api/admin/roles', async (req, res, { url }) => {
+    const auth = await requireAdmin(req, res, { page: 'Role' })
+    if (!auth) {
+      return
+    }
+
+    const current = Math.max(1, Number.parseInt(url.searchParams.get('current') || '1', 10) || 1)
+    const size = Math.min(100, Math.max(1, Number.parseInt(url.searchParams.get('size') || '10', 10) || 10))
+    const roleName = (url.searchParams.get('roleName') || '').trim().toLowerCase()
+    const roleCode = (url.searchParams.get('roleCode') || '').trim().toLowerCase()
+    const description = (url.searchParams.get('description') || '').trim().toLowerCase()
+    const enabledParam = (url.searchParams.get('enabled') || '').trim()
+
+    const where = []
+    const params = []
+    if (roleName) {
+      where.push('LOWER(r.role_name) LIKE ?')
+      params.push(`%${roleName}%`)
+    }
+    if (roleCode) {
+      where.push('LOWER(r.role_code) LIKE ?')
+      params.push(`%${roleCode}%`)
+    }
+    if (description) {
+      where.push('LOWER(r.description) LIKE ?')
+      params.push(`%${description}%`)
+    }
+    if (enabledParam !== '') {
+      where.push('r.enabled = ?')
+      params.push(parseEnabled(enabledParam))
+    }
+    const whereSql = where.length > 0 ? `WHERE ${where.join(' AND ')}` : ''
+
+    const totalRow = await get(`SELECT COUNT(*) AS count FROM admin_roles r ${whereSql}`, ...params)
+    const total = Number(totalRow?.count || 0)
+    const rows = await all(
+      `SELECT r.*, (SELECT COUNT(*) FROM admin_user_roles ur WHERE ur.role_id = r.id) AS user_count
+       FROM admin_roles r ${whereSql}
+       ORDER BY r.id ASC LIMIT ? OFFSET ?`,
+      ...params,
+      size,
+      (current - 1) * size,
+    )
+
+    ok(res, {
+      records: rows.map(row => toRoleRecord(row, row.user_count)),
+      total,
+      current,
+      size,
+    })
+  })
+
+  // 角色下拉选项（用户管理分配角色时使用）
+  router.get('/api/admin/roles/options', async (req, res) => {
+    const auth = await requireAdmin(req, res)
+    if (!auth) {
+      return
+    }
+    const rows = await all('SELECT * FROM admin_roles ORDER BY id ASC')
+    const options = rows
+      .filter(row => auth.access.isSuper || row.role_code !== SUPER_ROLE_CODE)
+      .map(row => ({
+        roleId: Number(row.id),
+        roleName: row.role_name,
+        roleCode: row.role_code,
+        description: row.description || '',
+        enabled: Number(row.enabled) === 1,
+        isSystem: Number(row.is_system) === 1,
+      }))
+    ok(res, options)
+  })
+
+  // 新增角色
+  router.post('/api/admin/roles', async (req, res) => {
+    const auth = await requireAdmin(req, res, { page: 'Role', button: ['Role', 'add'] })
+    if (!auth) {
+      return
+    }
+
+    const body = await readJson(req)
+    const fields = normalizeRoleFields(body)
+    const enabled = parseEnabled(body.enabled, 1)
+
+    if (await get('SELECT id FROM admin_roles WHERE LOWER(role_code) = LOWER(?)', fields.roleCode)) {
+      return fail(res, 409, '角色标识已存在')
+    }
+    if (await get('SELECT id FROM admin_roles WHERE role_name = ?', fields.roleName)) {
+      return fail(res, 409, '角色名称已存在')
+    }
+
+    const now = new Date().toISOString()
+    const result = await run(
+      `INSERT INTO admin_roles (role_name, role_code, description, enabled, is_system, created_at, updated_at)
+       VALUES (?, ?, ?, ?, 0, ?, ?) RETURNING id`,
+      fields.roleName,
+      fields.roleCode,
+      fields.description,
+      enabled,
+      now,
+      now,
+    )
+    ok(res, await getRoleRecord(Number(result.lastInsertRowid)), '角色创建成功')
+  })
+
+  // 编辑角色
+  router.put('/api/admin/roles/:id', async (req, res, { params }) => {
+    const auth = await requireAdmin(req, res, { page: 'Role', button: ['Role', 'edit'] })
+    if (!auth) {
+      return
+    }
+
+    const id = parseId(params.id)
+    const target = await get('SELECT * FROM admin_roles WHERE id = ?', id)
+    if (!target) {
+      return fail(res, 404, '角色不存在')
+    }
+
+    const isSystemRole = Number(target.is_system) === 1 || target.role_code === SUPER_ROLE_CODE
+    if (isSystemRole && !auth.access.isSuper) {
+      return fail(res, 403, '无权修改系统内置角色')
+    }
+
+    const body = await readJson(req)
+    const fields = normalizeRoleFields(body)
+    let enabled = parseEnabled(body.enabled, Number(target.enabled))
+
+    if (isSystemRole) {
+      if (fields.roleCode !== target.role_code) {
+        throw new BadRequestError('系统内置角色的角色标识不可修改')
+      }
+      if (enabled !== 1) {
+        throw new BadRequestError('系统内置角色不可禁用')
+      }
+      enabled = 1
+    }
+
+    if (await get('SELECT id FROM admin_roles WHERE LOWER(role_code) = LOWER(?) AND id <> ?', fields.roleCode, id)) {
+      return fail(res, 409, '角色标识已存在')
+    }
+    if (await get('SELECT id FROM admin_roles WHERE role_name = ? AND id <> ?', fields.roleName, id)) {
+      return fail(res, 409, '角色名称已存在')
+    }
+
+    await run(
+      'UPDATE admin_roles SET role_name = ?, role_code = ?, description = ?, enabled = ?, updated_at = ? WHERE id = ?',
+      fields.roleName,
+      fields.roleCode,
+      fields.description,
+      enabled,
+      new Date().toISOString(),
+      id,
+    )
+    ok(res, await getRoleRecord(id), '角色更新成功')
+  })
+
+  // 删除角色
+  router.delete('/api/admin/roles/:id', async (req, res, { params }) => {
+    const auth = await requireAdmin(req, res, { page: 'Role', button: ['Role', 'delete'] })
+    if (!auth) {
+      return
+    }
+
+    const id = parseId(params.id)
+    const target = await get('SELECT * FROM admin_roles WHERE id = ?', id)
+    if (!target) {
+      return fail(res, 404, '角色不存在')
+    }
+    if (Number(target.is_system) === 1 || target.role_code === SUPER_ROLE_CODE) {
+      throw new BadRequestError('系统内置角色不可删除')
+    }
+
+    const countRow = await get('SELECT COUNT(*) AS count FROM admin_user_roles WHERE role_id = ?', id)
+    const userCount = Number(countRow?.count || 0)
+    if (userCount > 0) {
+      throw new BadRequestError(`该角色下还有 ${userCount} 个用户，请先移除关联后再删除`)
+    }
+
+    await run('DELETE FROM admin_roles WHERE id = ?', id)
+    ok(res, null, '角色删除成功')
+  })
+
+  // 查询角色权限
+  router.get('/api/admin/roles/:id/permissions', async (req, res, { params }) => {
+    const auth = await requireAdmin(req, res, { page: 'Role', button: ['Role', 'permission'] })
+    if (!auth) {
+      return
+    }
+
+    const id = parseId(params.id)
+    const target = await get('SELECT * FROM admin_roles WHERE id = ?', id)
+    if (!target) {
+      return fail(res, 404, '角色不存在')
+    }
+
+    const state = await getRolePermissionState(id)
+    ok(res, { roleId: id, ...state })
+  })
+
+  // 保存角色权限（自动补齐所选节点的祖先目录/页面）
+  router.put('/api/admin/roles/:id/permissions', async (req, res, { params }) => {
+    const auth = await requireAdmin(req, res, { page: 'Role', button: ['Role', 'permission'] })
+    if (!auth) {
+      return
+    }
+
+    const id = parseId(params.id)
+    const target = await get('SELECT * FROM admin_roles WHERE id = ?', id)
+    if (!target) {
+      return fail(res, 404, '角色不存在')
+    }
+    if (target.role_code === SUPER_ROLE_CODE) {
+      throw new BadRequestError('超级管理员默认拥有全部权限，无需分配')
+    }
+
+    const body = await readJson(req)
+    const rawIds = body.menuIds !== undefined ? body.menuIds : body.checkedIds
+    if (!Array.isArray(rawIds)) {
+      throw new BadRequestError('menuIds 需为数组')
+    }
+    const selectedIds = [...new Set(rawIds.map(item => Number(item)).filter(item => Number.isInteger(item) && item > 0))]
+
+    const rows = await listAllMenus()
+    const existingIds = new Set(rows.map(row => Number(row.id)))
+    const invalidIds = selectedIds.filter(menuId => !existingIds.has(menuId))
+    if (invalidIds.length > 0) {
+      throw new BadRequestError('包含不存在的菜单节点')
+    }
+
+    // 非超级管理员只能授予自己已拥有的权限，防止越权提权
+    if (!auth.access.isSuper) {
+      const ownIds = new Set(auth.access.menus.map(row => Number(row.id)))
+      if (selectedIds.some(menuId => !ownIds.has(menuId))) {
+        return fail(res, 403, '无权授予超出自身范围的权限')
+      }
+    }
+
+    const finalIds = new Set(selectedIds)
+    for (const menuId of selectedIds) {
+      for (const ancestorId of collectAncestorIds(rows, menuId)) {
+        finalIds.add(ancestorId)
+      }
+    }
+    const orderedIds = rows.map(row => Number(row.id)).filter(menuId => finalIds.has(menuId))
+
+    await transaction(async () => {
+      await run('DELETE FROM admin_role_menus WHERE role_id = ?', id)
+      for (const menuId of orderedIds) {
+        await run('INSERT INTO admin_role_menus (role_id, menu_id) VALUES (?, ?)', id, menuId)
+      }
+      await run('UPDATE admin_roles SET updated_at = ? WHERE id = ?', new Date().toISOString(), id)
+    })
+
+    const state = await getRolePermissionState(id)
+    ok(res, { roleId: id, ...state }, '权限保存成功')
+  })
+}

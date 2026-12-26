@@ -1,1 +1,114 @@
-LyoqCiAqIOeUn+aIkOeZu+W9lemhtSBsb2dvIOS4jue9keermSBmYXZpY29u77yI6JOd57KJ5Y+M5Y2h54mH5Zu+5qCH77yJ77yaCiAqICAgbm9kZSBzY3JpcHRzL2dlbmVyYXRlLWxvZ28uanMKICog6L6T5Ye677yaCiAqICAgZnJvbmRfZW5kL3NyYy9zdGF0aWMvaW1hZ2VzL2xmL2xvZ28tYXV0aC5wbmcKICogICBmcm9uZF9lbmQvZmF2aWNvbi5pY28KICogICBmcm9uZF9lbmQvZmF2aWNvbi5wbmcKICovCmltcG9ydCB7IG1rZGlyU3luYywgd3JpdGVGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICdub2RlOnBhdGgnCmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICdub2RlOnVybCcKaW1wb3J0IHNoYXJwIGZyb20gJ3NoYXJwJwoKY29uc3QgX19kaXJuYW1lID0gZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpCmNvbnN0IEZST05UX0RJUiA9IGpvaW4oX19kaXJuYW1lLCAnLi4nLCAnLi4nLCAnZnJvbmRfZW5kJykKY29uc3QgT1VUID0gam9pbihGUk9OVF9ESVIsICdzcmMnLCAnc3RhdGljJywgJ2ltYWdlcycsICdsZicsICdsb2dvLWF1dGgucG5nJykKCmNvbnN0IHN2ZyA9IGAKPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iMjYwIiB2aWV3Qm94PSIwIDAgNzIwIDI2MCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9IndvcmQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIwIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzdGQThGNSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjQ4JSIgc3RvcC1jb2xvcj0iI0E5QzRGQSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjUyJSIgc3RvcC1jb2xvcj0iI0Y1QjhDOSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNFODhGQUEiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgoKICA8IS0tIOiTneiJsuWNoeeJhyAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MiA1NCkgcm90YXRlKC0xMCA0NiA2NCkiPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjkyIiBoZWlnaHQ9IjEyOCIgcng9IjE0IiBmaWxsPSIjRUFGM0ZGIiBzdHJva2U9IiM3RkE4RjUiIHN0cm9rZS13aWR0aD0iNSIvPgogICAgPHBhdGggZD0iTTQ2IDQ2Yy0xMS0xMy0zMS00LTI2IDExIDMgMTEgMjYgMjYgMjYgMjZzMjMtMTUgMjYtMjZjNS0xNS0xNS0yNC0yNi0xMXoiIGZpbGw9IiM3RkE4RjUiLz4KICA8L2c+CgogIDwhLS0g57KJ6Imy5Y2h54mHIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwOCA3MCkgcm90YXRlKDggNDYgNjQpIj4KICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI5MiIgaGVpZ2h0PSIxMjgiIHJ4PSIxNCIgZmlsbD0iI0ZGRUVGMyIgc3Ryb2tlPSIjRjBBOEJEIiBzdHJva2Utd2lkdGg9IjUiLz4KICAgIDxwYXRoIGQ9Ik00NiA0NmMtMTEtMTMtMzEtNC0yNiAxMSAzIDExIDI2IDI2IDI2IDI2czIzLTE1IDI2LTI2YzUtMTUtMTUtMjQtMjYtMTF6IiBmaWxsPSIjRjBBOEJEIi8+CiAgPC9nPgoKICA8dGV4dCB4PSIyNDIiIHk9IjEzMiIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI3NiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0idXJsKCN3b3JkKSI+TC1GQU1JTFk8L3RleHQ+CiAgPHRleHQgeD0iMjQ2IiB5PSIxNzYiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGxldHRlci1zcGFjaW5nPSI3IiBmaWxsPSIjQjI3MDg2Ij5GQU4gQ09MTEVDVElPTjwvdGV4dD4KPC9zdmc+CmAKCm1rZGlyU3luYyhkaXJuYW1lKE9VVCksIHsgcmVjdXJzaXZlOiB0cnVlIH0pCmF3YWl0IHNoYXJwKEJ1ZmZlci5mcm9tKHN2ZykpLnBuZygpLnRvRmlsZShPVVQpCmNvbnNvbGUubG9nKGBsb2dvIOW3sueUn+aIkO+8miR7T1VUfWApCgovLyDnvZHnq5nlm77moIfvvJrok53nsonmuJDlj5jlnIbop5LlupUgKyDlj4zljaHniYfniLHlv4PvvIzkuI7nmbvlvZXpobUgbG9nbyDlkIzmupAKY29uc3QgaWNvblN2ZyA9IGAKPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNFNkYwRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1MCUiIHN0b3AtY29sb3I9IiNGNUY4RkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRkZFOUYwIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJyaW5nIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM5REJERjgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjNBOUJFIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjI0MCIgcng9IjU4IiBmaWxsPSJ1cmwoI2JnKSIvPgogIDxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSIyNDAiIGhlaWdodD0iMjQwIiByeD0iNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNyaW5nKSIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTcuNSAtNy41KSBzY2FsZSgxLjA4KSI+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MiA1NCkgcm90YXRlKC0xMCA0NiA2NCkiPgogICAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iOTIiIGhlaWdodD0iMTI4IiByeD0iMTQiIGZpbGw9IiNFQUYzRkYiIHN0cm9rZT0iIzdGQThGNSIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgICAgIDxwYXRoIGQ9Ik00NiA0NmMtMTEtMTMtMzEtNC0yNiAxMSAzIDExIDI2IDI2IDI2IDI2czIzLTE1IDI2LTI2YzUtMTUtMTUtMjQtMjYtMTF6IiBmaWxsPSIjN0ZBOEY1Ii8+CiAgICA8L2c+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDggNzApIHJvdGF0ZSg4IDQ2IDY0KSI+CiAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI5MiIgaGVpZ2h0PSIxMjgiIHJ4PSIxNCIgZmlsbD0iI0ZGRUVGMyIgc3Ryb2tlPSIjRjBBOEJEIiBzdHJva2Utd2lkdGg9IjYiLz4KICAgICAgPHBhdGggZD0iTTQ2IDQ2Yy0xMS0xMy0zMS00LTI2IDExIDMgMTEgMjYgMjYgMjYgMjZzMjMtMTUgMjYtMjZjNS0xNS0xNS0yNC0yNi0xMXoiIGZpbGw9IiNGMEE4QkQiLz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPgpgCgovKiog5oqK5aSa5bygIFBORyDmiZPmiJDkuIDkuKrlpJrlsLrlr7ggSUNP77yI546w5Luj5rWP6KeI5Zmo5pSv5oyBIFBORyDluKfvvIkgKi8KZnVuY3Rpb24gYnVpbGRJY28ocG5nRW50cmllcykgewogIGNvbnN0IGhlYWRlciA9IEJ1ZmZlci5hbGxvYyg2KQogIGhlYWRlci53cml0ZVVJbnQxNkxFKDAsIDApCiAgaGVhZGVyLndyaXRlVUludDE2TEUoMSwgMikKICBoZWFkZXIud3JpdGVVSW50MTZMRShwbmdFbnRyaWVzLmxlbmd0aCwgNCkKICBjb25zdCBkaXJlY3RvcnkgPSBCdWZmZXIuYWxsb2MoMTYgKiBwbmdFbnRyaWVzLmxlbmd0aCkKICBsZXQgb2Zmc2V0ID0gNiArIGRpcmVjdG9yeS5sZW5ndGgKICBwbmdFbnRyaWVzLmZvckVhY2goKHsgc2l6ZSwgZGF0YSB9LCBpbmRleCkgPT4gewogICAgY29uc3QgYmFzZSA9IGluZGV4ICogMTYKICAgIGRpcmVjdG9yeS53cml0ZVVJbnQ4KHNpemUgPj0gMjU2ID8gMCA6IHNpemUsIGJhc2UpCiAgICBkaXJlY3Rvcnkud3JpdGVVSW50OChzaXplID49IDI1NiA/IDAgOiBzaXplLCBiYXNlICsgMSkKICAgIGRpcmVjdG9yeS53cml0ZVVJbnQ4KDAsIGJhc2UgKyAyKQogICAgZGlyZWN0b3J5LndyaXRlVUludDgoMCwgYmFzZSArIDMpCiAgICBkaXJlY3Rvcnkud3JpdGVVSW50MTZMRSgxLCBiYXNlICsgNCkKICAgIGRpcmVjdG9yeS53cml0ZVVJbnQxNkxFKDMyLCBiYXNlICsgNikKICAgIGRpcmVjdG9yeS53cml0ZVVJbnQzMkxFKGRhdGEubGVuZ3RoLCBiYXNlICsgOCkKICAgIGRpcmVjdG9yeS53cml0ZVVJbnQzMkxFKG9mZnNldCwgYmFzZSArIDEyKQogICAgb2Zmc2V0ICs9IGRhdGEubGVuZ3RoCiAgfSkKICByZXR1cm4gQnVmZmVyLmNvbmNhdChbaGVhZGVyLCBkaXJlY3RvcnksIC4uLnBuZ0VudHJpZXMubWFwKGVudHJ5ID0+IGVudHJ5LmRhdGEpXSkKfQoKY29uc3QgaWNvbkJ1ZmZlciA9IEJ1ZmZlci5mcm9tKGljb25TdmcpCmNvbnN0IGljb1NpemVzID0gWzE2LCAzMiwgNDgsIDY0XQpjb25zdCBpY29FbnRyaWVzID0gYXdhaXQgUHJvbWlzZS5hbGwoaWNvU2l6ZXMubWFwKGFzeW5jIHNpemUgPT4gKHsKICBzaXplLAogIGRhdGE6IGF3YWl0IHNoYXJwKGljb25CdWZmZXIpLnJlc2l6ZShzaXplLCBzaXplKS5wbmcoKS50b0J1ZmZlcigpLAp9KSkpCmNvbnN0IGljb091dCA9IGpvaW4oRlJPTlRfRElSLCAnZmF2aWNvbi5pY28nKQp3cml0ZUZpbGVTeW5jKGljb091dCwgYnVpbGRJY28oaWNvRW50cmllcykpCmNvbnNvbGUubG9nKGBmYXZpY29uLmljbyDlt7LnlJ/miJDvvJoke2ljb091dH1gKQoKY29uc3QgcG5nT3V0ID0gam9pbihGUk9OVF9ESVIsICdmYXZpY29uLnBuZycpCmF3YWl0IHNoYXJwKGljb25CdWZmZXIpLnJlc2l6ZSg2NCwgNjQpLnBuZygpLnRvRmlsZShwbmdPdXQpCmNvbnNvbGUubG9nKGBmYXZpY29uLnBuZyDlt7LnlJ/miJDvvJoke3BuZ091dH1gKQo=
+/**
+ * 生成登录页 logo 与网站 favicon（蓝粉双卡片图标）：
+ *   node scripts/generate-logo.js
+ * 输出：
+ *   frond_end/src/static/images/lf/logo-auth.png
+ *   frond_end/favicon.ico
+ *   frond_end/favicon.png
+ */
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import sharp from 'sharp'
+
+const __dirname = dirname(fileURLToPath(import.meta.url))
+const FRONT_DIR = join(__dirname, '..', '..', 'frond_end')
+const OUT = join(FRONT_DIR, 'src', 'static', 'images', 'lf', 'logo-auth.png')
+
+const svg = `
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260">
+  <defs>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7FA8F5"/>
+      <stop offset="48%" stop-color="#A9C4FA"/>
+      <stop offset="52%" stop-color="#F5B8C9"/>
+      <stop offset="100%" stop-color="#E88FAA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 蓝色卡片 -->
+  <g transform="translate(52 54) rotate(-10 46 64)">
+    <rect x="0" y="0" width="92" height="128" rx="14" fill="#EAF3FF" stroke="#7FA8F5" stroke-width="5"/>
+    <path d="M46 46c-11-13-31-4-26 11 3 11 26 26 26 26s23-15 26-26c5-15-15-24-26-11z" fill="#7FA8F5"/>
+  </g>
+
+  <!-- 粉色卡片 -->
+  <g transform="translate(108 70) rotate(8 46 64)">
+    <rect x="0" y="0" width="92" height="128" rx="14" fill="#FFEEF3" stroke="#F0A8BD" stroke-width="5"/>
+    <path d="M46 46c-11-13-31-4-26 11 3 11 26 26 26 26s23-15 26-26c5-15-15-24-26-11z" fill="#F0A8BD"/>
+  </g>
+
+  <text x="242" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="url(#word)">L-FAMILY</text>
+  <text x="246" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="22" letter-spacing="7" fill="#B27086">FAN COLLECTION</text>
+</svg>
+`
+
+mkdirSync(dirname(OUT), { recursive: true })
+await sharp(Buffer.from(svg)).png().toFile(OUT)
+console.log(`logo 已生成：${OUT}`)
+
+// 网站图标：蓝粉渐变圆角底 + 双卡片爱心，与登录页 logo 同源
+const iconSvg = `
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6F0FF"/>
+      <stop offset="50%" stop-color="#F5F8FF"/>
+      <stop offset="100%" stop-color="#FFE9F0"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9DBDF8"/>
+      <stop offset="100%" stop-color="#F3A9BE"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="none" stroke="url(#ring)" stroke-width="6"/>
+  <g transform="translate(-7.5 -7.5) scale(1.08)">
+    <g transform="translate(52 54) rotate(-10 46 64)">
+      <rect x="0" y="0" width="92" height="128" rx="14" fill="#EAF3FF" stroke="#7FA8F5" stroke-width="6"/>
+      <path d="M46 46c-11-13-31-4-26 11 3 11 26 26 26 26s23-15 26-26c5-15-15-24-26-11z" fill="#7FA8F5"/>
+    </g>
+    <g transform="translate(108 70) rotate(8 46 64)">
+      <rect x="0" y="0" width="92" height="128" rx="14" fill="#FFEEF3" stroke="#F0A8BD" stroke-width="6"/>
+      <path d="M46 46c-11-13-31-4-26 11 3 11 26 26 26 26s23-15 26-26c5-15-15-24-26-11z" fill="#F0A8BD"/>
+    </g>
+  </g>
+</svg>
+`
+
+/** 把多张 PNG 打成一个多尺寸 ICO（现代浏览器支持 PNG 帧） */
+function buildIco(pngEntries) {
+  const header = Buffer.alloc(6)
+  header.writeUInt16LE(0, 0)
+  header.writeUInt16LE(1, 2)
+  header.writeUInt16LE(pngEntries.length, 4)
+  const directory = Buffer.alloc(16 * pngEntries.length)
+  let offset = 6 + directory.length
+  pngEntries.forEach(({ size, data }, index) => {
+    const base = index * 16
+    directory.writeUInt8(size >= 256 ? 0 : size, base)
+    directory.writeUInt8(size >= 256 ? 0 : size, base + 1)
+    directory.writeUInt8(0, base + 2)
+    directory.writeUInt8(0, base + 3)
+    directory.writeUInt16LE(1, base + 4)
+    directory.writeUInt16LE(32, base + 6)
+    directory.writeUInt32LE(data.length, base + 8)
+    directory.writeUInt32LE(offset, base + 12)
+    offset += data.length
+  })
+  return Buffer.concat([header, directory, ...pngEntries.map(entry => entry.data)])
+}
+
+const iconBuffer = Buffer.from(iconSvg)
+const icoSizes = [16, 32, 48, 64]
+const icoEntries = await Promise.all(icoSizes.map(async size => ({
+  size,
+  data: await sharp(iconBuffer).resize(size, size).png().toBuffer(),
+})))
+const icoOut = join(FRONT_DIR, 'favicon.ico')
+writeFileSync(icoOut, buildIco(icoEntries))
+console.log(`favicon.ico 已生成：${icoOut}`)
+
+const pngOut = join(FRONT_DIR, 'favicon.png')
+await sharp(iconBuffer).resize(64, 64).png().toFile(pngOut)
+console.log(`favicon.png 已生成：${pngOut}`)

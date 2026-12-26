@@ -1,1 +1,178 @@
-LS0gTC1GQU1JTFkg5Yid5aeLIHNjaGVtYe+8iFN1cGFiYXNlIC8gUG9zdGdyZVNRTO+8iQotLSDkuI4gYmFja19lbmRfYXBpIOeahCBTUUxpdGUgc2NoZW1hIOS/neaMgeWQjOS4gOS4muWKoeaooeWei+OAggotLSDorr/pl67mqKHlnovvvJrmiYDmnInooajlvIDlkK8gUkxTIOS4lOS4jeWQkSBhbm9uL2F1dGhlbnRpY2F0ZWQg5byA5pS+562W55Wl77yMCi0tIOS7heWFgeiuuCBzZXJ2aWNlX3JvbGXvvIhiYWNrX2VuZF9hcGkg5pyN5Yqh56uv77yJ6K6/6Zeu44CCCgpjcmVhdGUgZXh0ZW5zaW9uIGlmIG5vdCBleGlzdHMgcGdjcnlwdG87CgotLSDnlKjmiLfvvIjlupTnlKjoh6rmnInotKblj7fkvZPns7vvvIzpnZ4gU3VwYWJhc2UgQXV0aO+8iQpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMudXNlcnMgKAogIGlkIGJpZ2ludCBnZW5lcmF0ZWQgYnkgZGVmYXVsdCBhcyBpZGVudGl0eSBwcmltYXJ5IGtleSwKICB1c2VybmFtZSB0ZXh0IG5vdCBudWxsIHVuaXF1ZSwKICBwYXNzd29yZCB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJzEyMzQ1NicsCiAgbmFtZSB0ZXh0IG5vdCBudWxsLAogIGJpbyB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgYXZhdGFyIHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICBwaG9uZSB0ZXh0LAogIGVtYWlsIHRleHQsCiAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpCik7CgpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMuc2Vzc2lvbnMgKAogIHRva2VuIHRleHQgcHJpbWFyeSBrZXksCiAgdXNlcl9pZCBiaWdpbnQgbm90IG51bGwgcmVmZXJlbmNlcyBwdWJsaWMudXNlcnMgKGlkKSBvbiBkZWxldGUgY2FzY2FkZSwKICBjcmVhdGVkX2F0IHRpbWVzdGFtcHR6IG5vdCBudWxsIGRlZmF1bHQgbm93KCkKKTsKCmNyZWF0ZSB0YWJsZSBpZiBub3QgZXhpc3RzIHB1YmxpYy5pdGVtcyAoCiAgaWQgYmlnaW50IGdlbmVyYXRlZCBieSBkZWZhdWx0IGFzIGlkZW50aXR5IHByaW1hcnkga2V5LAogIG93bmVyX2lkIGJpZ2ludCBub3QgbnVsbCByZWZlcmVuY2VzIHB1YmxpYy51c2VycyAoaWQpIG9uIGRlbGV0ZSBjYXNjYWRlLAogIHRpdGxlIHRleHQgbm90IG51bGwsCiAgY2F0IHRleHQgbm90IG51bGwgY2hlY2sgKGNhdCBpbiAoJ+Wwj+WNoScsICflj5HlhYnniaknLCAn5aSn546L5omHJywgJ+S4k+i+kScpKSwKICBwcmljZSBpbnRlZ2VyIG5vdCBudWxsIGRlZmF1bHQgMCBjaGVjayAocHJpY2UgPj0gMCksCiAgc3dhcCBib29sZWFuIG5vdCBudWxsIGRlZmF1bHQgZmFsc2UsCiAgc2hpcHBpbmcgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICfljIXpgq4nLAogIHNlbGxlciB0ZXh0IG5vdCBudWxsLAogIGltZyB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgd2FudGVkIGJvb2xlYW4gbm90IG51bGwgZGVmYXVsdCBmYWxzZSwKICBtaW5lIGJvb2xlYW4gbm90IG51bGwgZGVmYXVsdCBmYWxzZSwKICBzdGF0dXMgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICdvbnNhbGUnLAogIGNyZWF0ZWRfYXQgdGltZXN0YW1wdHogbm90IG51bGwgZGVmYXVsdCBub3coKQopOwoKY3JlYXRlIHRhYmxlIGlmIG5vdCBleGlzdHMgcHVibGljLnNvbGRfaXRlbXMgKAogIGlkIGJpZ2ludCBnZW5lcmF0ZWQgYnkgZGVmYXVsdCBhcyBpZGVudGl0eSBwcmltYXJ5IGtleSwKICBvd25lcl9pZCBiaWdpbnQgbm90IG51bGwgcmVmZXJlbmNlcyBwdWJsaWMudXNlcnMgKGlkKSBvbiBkZWxldGUgY2FzY2FkZSwKICB0aXRsZSB0ZXh0IG5vdCBudWxsLAogIGNhdCB0ZXh0IG5vdCBudWxsLAogIHByaWNlIGludGVnZXIgbm90IG51bGwgZGVmYXVsdCAwLAogIHNlbGxlciB0ZXh0IG5vdCBudWxsLAogIGltZyB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpCik7CgpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMuYXJjaGl2ZV9jYXJkcyAoCiAgaWQgdGV4dCBwcmltYXJ5IGtleSwKICBvd25lcl9pZCBiaWdpbnQgbm90IG51bGwgcmVmZXJlbmNlcyBwdWJsaWMudXNlcnMgKGlkKSBvbiBkZWxldGUgY2FzY2FkZSwKICBuYW1lIHRleHQgbm90IG51bGwsCiAgbWVtYmVyIHRleHQgbm90IG51bGwsCiAgYWxidW0gdGV4dCBub3QgbnVsbCwKICBtZXRhIHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICBpbWcgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIHN0YXRlIHRleHQgbm90IG51bGwgZGVmYXVsdCAnbm9uZScgY2hlY2sgKHN0YXRlIGluICgnb3duZWQnLCAnd2FudGVkJywgJ25vbmUnKSkKKTsKCmNyZWF0ZSB0YWJsZSBpZiBub3QgZXhpc3RzIHB1YmxpYy5vcmRlcnMgKAogIGlkIHRleHQgcHJpbWFyeSBrZXksCiAgYnV5ZXJfaWQgYmlnaW50IG5vdCBudWxsIHJlZmVyZW5jZXMgcHVibGljLnVzZXJzIChpZCkgb24gZGVsZXRlIGNhc2NhZGUsCiAgaXRlbV9pZCBiaWdpbnQsCiAgdGl0bGUgdGV4dCBub3QgbnVsbCwKICBwcmljZSBpbnRlZ2VyIG5vdCBudWxsIGRlZmF1bHQgMCwKICBzdGF0dXMgdGV4dCBub3QgbnVsbCBjaGVjayAoc3RhdHVzIGluICgn5b6F5LuY5qy+JywgJ+W+heWPkei0pycsICflvoXmlLbotKcnLCAn5b6F6K+E5Lu3JywgJ+mAgOasvuS4rScsICflt7LlrozmiJAnLCAn5bey5Y+W5raIJykpLAogIHNlbGxlciB0ZXh0IG5vdCBudWxsLAogIGltZyB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgYWN0aW9uIHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICByYXRpbmcgaW50ZWdlciBjaGVjayAocmF0aW5nIGJldHdlZW4gMSBhbmQgNSksCiAgcmV2aWV3IHRleHQsCiAgYW5vbnltb3VzIGJvb2xlYW4gbm90IG51bGwgZGVmYXVsdCBmYWxzZSwKICBjcmVhdGVkX2F0IHRpbWVzdGFtcHR6IG5vdCBudWxsIGRlZmF1bHQgbm93KCkKKTsKCmNyZWF0ZSB0YWJsZSBpZiBub3QgZXhpc3RzIHB1YmxpYy5hZGRyZXNzZXMgKAogIGlkIHRleHQgcHJpbWFyeSBrZXksCiAgdXNlcl9pZCBiaWdpbnQgbm90IG51bGwgcmVmZXJlbmNlcyBwdWJsaWMudXNlcnMgKGlkKSBvbiBkZWxldGUgY2FzY2FkZSwKICBuYW1lIHRleHQgbm90IG51bGwsCiAgcGhvbmUgdGV4dCBub3QgbnVsbCwKICBkZXRhaWwgdGV4dCBub3QgbnVsbCwKICBzaG9ydCB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgaXNfZGVmYXVsdCBib29sZWFuIG5vdCBudWxsIGRlZmF1bHQgZmFsc2UsCiAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpCik7CgpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMuY2hhdF90aHJlYWRzICgKICB1c2VyX2lkIGJpZ2ludCBub3QgbnVsbCByZWZlcmVuY2VzIHB1YmxpYy51c2VycyAoaWQpIG9uIGRlbGV0ZSBjYXNjYWRlLAogIHNlbGxlciB0ZXh0IG5vdCBudWxsLAogIGF2YXRhciB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgcHJldmlldyB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgdGltZSB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgdW5yZWFkIGJvb2xlYW4gbm90IG51bGwgZGVmYXVsdCBmYWxzZSwKICBpdGVtX2ltZyB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgcHJpbWFyeSBrZXkgKHVzZXJfaWQsIHNlbGxlcikKKTsKCmNyZWF0ZSB0YWJsZSBpZiBub3QgZXhpc3RzIHB1YmxpYy5jaGF0X21lc3NhZ2VzICgKICBpZCB0ZXh0IHByaW1hcnkga2V5LAogIHVzZXJfaWQgYmlnaW50IG5vdCBudWxsIHJlZmVyZW5jZXMgcHVibGljLnVzZXJzIChpZCkgb24gZGVsZXRlIGNhc2NhZGUsCiAgc2VsbGVyIHRleHQgbm90IG51bGwsCiAgZnJvbV9yb2xlIHRleHQgbm90IG51bGwgY2hlY2sgKGZyb21fcm9sZSBpbiAoJ21lJywgJ3BlZXInKSksCiAgdGV4dCB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgdGltZSB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAga2luZCB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJ3RleHQnIGNoZWNrIChraW5kIGluICgndGV4dCcsICdpbWFnZScsICdpdGVtJywgJ3RyYW5zZmVyJywgJ2xvY2F0aW9uJykpLAogIGltZyB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgaXRlbV9pZCBiaWdpbnQsCiAgYW1vdW50IG51bWVyaWMoMTIsIDIpLAogIGNyZWF0ZWRfYXQgdGltZXN0YW1wdHogbm90IG51bGwgZGVmYXVsdCBub3coKQopOwoKY3JlYXRlIHRhYmxlIGlmIG5vdCBleGlzdHMgcHVibGljLnNlYXJjaF9oaXN0b3J5ICgKICBpZCBiaWdpbnQgZ2VuZXJhdGVkIGJ5IGRlZmF1bHQgYXMgaWRlbnRpdHkgcHJpbWFyeSBrZXksCiAgdXNlcl9pZCBiaWdpbnQgbm90IG51bGwgcmVmZXJlbmNlcyBwdWJsaWMudXNlcnMgKGlkKSBvbiBkZWxldGUgY2FzY2FkZSwKICBrZXl3b3JkIHRleHQgbm90IG51bGwsCiAgY3JlYXRlZF9hdCBiaWdpbnQgbm90IG51bGwsCiAgdW5pcXVlICh1c2VyX2lkLCBrZXl3b3JkKQopOwoKY3JlYXRlIHRhYmxlIGlmIG5vdCBleGlzdHMgcHVibGljLmJyb3dzZV9oaXN0b3J5ICgKICB1c2VyX2lkIGJpZ2ludCBub3QgbnVsbCByZWZlcmVuY2VzIHB1YmxpYy51c2VycyAoaWQpIG9uIGRlbGV0ZSBjYXNjYWRlLAogIGl0ZW1faWQgYmlnaW50IG5vdCBudWxsLAogIHZpZXdlZF9hdCBiaWdpbnQgbm90IG51bGwsCiAgcHJpbWFyeSBrZXkgKHVzZXJfaWQsIGl0ZW1faWQpCik7CgpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMucG9zdHMgKAogIGlkIGJpZ2ludCBnZW5lcmF0ZWQgYnkgZGVmYXVsdCBhcyBpZGVudGl0eSBwcmltYXJ5IGtleSwKICB1c2VyX2lkIGJpZ2ludCBub3QgbnVsbCByZWZlcmVuY2VzIHB1YmxpYy51c2VycyAoaWQpIG9uIGRlbGV0ZSBjYXNjYWRlLAogIHRleHQgdGV4dCBub3QgbnVsbCwKICBpbWFnZXMganNvbmIgbm90IG51bGwgZGVmYXVsdCAnW10nOjpqc29uYiwKICB0aW1lIHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICBsaWtlcyBpbnRlZ2VyIG5vdCBudWxsIGRlZmF1bHQgMCwKICBjb21tZW50cyBpbnRlZ2VyIG5vdCBudWxsIGRlZmF1bHQgMCwKICBsaWtlZCBib29sZWFuIG5vdCBudWxsIGRlZmF1bHQgZmFsc2UsCiAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpCik7CgpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMucmV2aWV3cyAoCiAgaWQgYmlnaW50IGdlbmVyYXRlZCBieSBkZWZhdWx0IGFzIGlkZW50aXR5IHByaW1hcnkga2V5LAogIHVzZXJfaWQgYmlnaW50IG5vdCBudWxsIHJlZmVyZW5jZXMgcHVibGljLnVzZXJzIChpZCkgb24gZGVsZXRlIGNhc2NhZGUsCiAgb3JkZXJfaWQgdGV4dCwKICByYXRpbmcgaW50ZWdlciBub3QgbnVsbCBkZWZhdWx0IDUgY2hlY2sgKHJhdGluZyBiZXR3ZWVuIDEgYW5kIDUpLAogIHRleHQgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIHRpbWUgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGl0ZW0gdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGFub255bW91cyBib29sZWFuIG5vdCBudWxsIGRlZmF1bHQgZmFsc2UsCiAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpCik7CgpjcmVhdGUgaW5kZXggaWYgbm90IGV4aXN0cyBpZHhfaXRlbXNfb3duZXIgb24gcHVibGljLml0ZW1zIChvd25lcl9pZCwgc3RhdHVzKTsKY3JlYXRlIGluZGV4IGlmIG5vdCBleGlzdHMgaWR4X29yZGVyc19idXllciBvbiBwdWJsaWMub3JkZXJzIChidXllcl9pZCwgc3RhdHVzKTsKY3JlYXRlIGluZGV4IGlmIG5vdCBleGlzdHMgaWR4X21lc3NhZ2VzX3RocmVhZCBvbiBwdWJsaWMuY2hhdF9tZXNzYWdlcyAodXNlcl9pZCwgc2VsbGVyLCBjcmVhdGVkX2F0KTsKY3JlYXRlIGluZGV4IGlmIG5vdCBleGlzdHMgaWR4X3Jldmlld3NfdXNlciBvbiBwdWJsaWMucmV2aWV3cyAodXNlcl9pZCk7CgotLSBSTFPvvJrlvIDlkK/kvYbkuI3liJvlu7rlhazlvIDnrZbnlaXvvIzlj6rmnIkgc2VydmljZV9yb2xlIOWPr+S7peiuv+mXruOAggphbHRlciB0YWJsZSBwdWJsaWMudXNlcnMgZW5hYmxlIHJvdyBsZXZlbCBzZWN1cml0eTsKYWx0ZXIgdGFibGUgcHVibGljLnNlc3Npb25zIGVuYWJsZSByb3cgbGV2ZWwgc2VjdXJpdHk7CmFsdGVyIHRhYmxlIHB1YmxpYy5pdGVtcyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwphbHRlciB0YWJsZSBwdWJsaWMuc29sZF9pdGVtcyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwphbHRlciB0YWJsZSBwdWJsaWMuYXJjaGl2ZV9jYXJkcyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwphbHRlciB0YWJsZSBwdWJsaWMub3JkZXJzIGVuYWJsZSByb3cgbGV2ZWwgc2VjdXJpdHk7CmFsdGVyIHRhYmxlIHB1YmxpYy5hZGRyZXNzZXMgZW5hYmxlIHJvdyBsZXZlbCBzZWN1cml0eTsKYWx0ZXIgdGFibGUgcHVibGljLmNoYXRfdGhyZWFkcyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwphbHRlciB0YWJsZSBwdWJsaWMuY2hhdF9tZXNzYWdlcyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwphbHRlciB0YWJsZSBwdWJsaWMuc2VhcmNoX2hpc3RvcnkgZW5hYmxlIHJvdyBsZXZlbCBzZWN1cml0eTsKYWx0ZXIgdGFibGUgcHVibGljLmJyb3dzZV9oaXN0b3J5IGVuYWJsZSByb3cgbGV2ZWwgc2VjdXJpdHk7CmFsdGVyIHRhYmxlIHB1YmxpYy5wb3N0cyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwphbHRlciB0YWJsZSBwdWJsaWMucmV2aWV3cyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwoKLS0g5pWw5o2uIEFQSe+8iGFub24gLyBhdXRoZW50aWNhdGVk77yJ5LiN55u05o6l6K6/6Zeu6L+Z5Lqb6KGo77yM5YWo6YOo57uP55SxIGJhY2tfZW5kX2FwaeOAggpyZXZva2UgYWxsIG9uIGFsbCB0YWJsZXMgaW4gc2NoZW1hIHB1YmxpYyBmcm9tIGFub24sIGF1dGhlbnRpY2F0ZWQ7CnJldm9rZSBhbGwgb24gYWxsIHNlcXVlbmNlcyBpbiBzY2hlbWEgcHVibGljIGZyb20gYW5vbiwgYXV0aGVudGljYXRlZDsK
+-- L-FAMILY 初始 schema（Supabase / PostgreSQL）
+-- 与 back_end_api 的 SQLite schema 保持同一业务模型。
+-- 访问模型：所有表开启 RLS 且不向 anon/authenticated 开放策略，
+-- 仅允许 service_role（back_end_api 服务端）访问。
+
+create extension if not exists pgcrypto;
+
+-- 用户（应用自有账号体系，非 Supabase Auth）
+create table if not exists public.users (
+  id bigint generated by default as identity primary key,
+  username text not null unique,
+  password text not null default '123456',
+  name text not null,
+  bio text not null default '',
+  avatar text not null default '',
+  phone text,
+  email text,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.sessions (
+  token text primary key,
+  user_id bigint not null references public.users (id) on delete cascade,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.items (
+  id bigint generated by default as identity primary key,
+  owner_id bigint not null references public.users (id) on delete cascade,
+  title text not null,
+  cat text not null check (cat in ('小卡', '发光物', '大王扇', '专辑')),
+  price integer not null default 0 check (price >= 0),
+  swap boolean not null default false,
+  shipping text not null default '包邮',
+  seller text not null,
+  img text not null default '',
+  wanted boolean not null default false,
+  mine boolean not null default false,
+  status text not null default 'onsale',
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.sold_items (
+  id bigint generated by default as identity primary key,
+  owner_id bigint not null references public.users (id) on delete cascade,
+  title text not null,
+  cat text not null,
+  price integer not null default 0,
+  seller text not null,
+  img text not null default '',
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.archive_cards (
+  id text primary key,
+  owner_id bigint not null references public.users (id) on delete cascade,
+  name text not null,
+  member text not null,
+  album text not null,
+  meta text not null default '',
+  img text not null default '',
+  state text not null default 'none' check (state in ('owned', 'wanted', 'none'))
+);
+
+create table if not exists public.orders (
+  id text primary key,
+  buyer_id bigint not null references public.users (id) on delete cascade,
+  item_id bigint,
+  title text not null,
+  price integer not null default 0,
+  status text not null check (status in ('待付款', '待发货', '待收货', '待评价', '退款中', '已完成', '已取消')),
+  seller text not null,
+  img text not null default '',
+  action text not null default '',
+  rating integer check (rating between 1 and 5),
+  review text,
+  anonymous boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.addresses (
+  id text primary key,
+  user_id bigint not null references public.users (id) on delete cascade,
+  name text not null,
+  phone text not null,
+  detail text not null,
+  short text not null default '',
+  is_default boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.chat_threads (
+  user_id bigint not null references public.users (id) on delete cascade,
+  seller text not null,
+  avatar text not null default '',
+  preview text not null default '',
+  time text not null default '',
+  unread boolean not null default false,
+  item_img text not null default '',
+  primary key (user_id, seller)
+);
+
+create table if not exists public.chat_messages (
+  id text primary key,
+  user_id bigint not null references public.users (id) on delete cascade,
+  seller text not null,
+  from_role text not null check (from_role in ('me', 'peer')),
+  text text not null default '',
+  time text not null default '',
+  kind text not null default 'text' check (kind in ('text', 'image', 'item', 'transfer', 'location')),
+  img text not null default '',
+  item_id bigint,
+  amount numeric(12, 2),
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.search_history (
+  id bigint generated by default as identity primary key,
+  user_id bigint not null references public.users (id) on delete cascade,
+  keyword text not null,
+  created_at bigint not null,
+  unique (user_id, keyword)
+);
+
+create table if not exists public.browse_history (
+  user_id bigint not null references public.users (id) on delete cascade,
+  item_id bigint not null,
+  viewed_at bigint not null,
+  primary key (user_id, item_id)
+);
+
+create table if not exists public.posts (
+  id bigint generated by default as identity primary key,
+  user_id bigint not null references public.users (id) on delete cascade,
+  text text not null,
+  images jsonb not null default '[]'::jsonb,
+  time text not null default '',
+  likes integer not null default 0,
+  comments integer not null default 0,
+  liked boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.reviews (
+  id bigint generated by default as identity primary key,
+  user_id bigint not null references public.users (id) on delete cascade,
+  order_id text,
+  rating integer not null default 5 check (rating between 1 and 5),
+  text text not null default '',
+  time text not null default '',
+  item text not null default '',
+  anonymous boolean not null default false,
+  created_at timestamptz not null default now()
+);
+
+create index if not exists idx_items_owner on public.items (owner_id, status);
+create index if not exists idx_orders_buyer on public.orders (buyer_id, status);
+create index if not exists idx_messages_thread on public.chat_messages (user_id, seller, created_at);
+create index if not exists idx_reviews_user on public.reviews (user_id);
+
+-- RLS：开启但不创建公开策略，只有 service_role 可以访问。
+alter table public.users enable row level security;
+alter table public.sessions enable row level security;
+alter table public.items enable row level security;
+alter table public.sold_items enable row level security;
+alter table public.archive_cards enable row level security;
+alter table public.orders enable row level security;
+alter table public.addresses enable row level security;
+alter table public.chat_threads enable row level security;
+alter table public.chat_messages enable row level security;
+alter table public.search_history enable row level security;
+alter table public.browse_history enable row level security;
+alter table public.posts enable row level security;
+alter table public.reviews enable row level security;
+
+-- 数据 API（anon / authenticated）不直接访问这些表，全部经由 back_end_api。
+revoke all on all tables in schema public from anon, authenticated;
+revoke all on all sequences in schema public from anon, authenticated;

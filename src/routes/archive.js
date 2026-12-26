@@ -1,1 +1,135 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBhbGwsIGdldCwgcnVuIH0gZnJvbSAnLi4vZGIuanMnCmltcG9ydCB7IG1hcEFyY2hpdmVDYXJkIH0gZnJvbSAnLi4vbWFwcGVycy5qcycKaW1wb3J0IHsgQmFkUmVxdWVzdEVycm9yLCBmYWlsLCBvaywgcmVhZEpzb24gfSBmcm9tICcuLi9yZXNwb25zZS5qcycKCmNvbnN0IFNUQVRFUyA9IFsnb3duZWQnLCAnd2FudGVkJywgJ2R1cGxpY2F0ZScsICdub25lJ10KCi8qKiDmiorliIbnu4Tnu5/orqHooYzovazmiJDnu5/kuIDov5vluqbnu5PmnoQgKi8KZnVuY3Rpb24gcHJvZ3Jlc3NPZihyb3cpIHsKICBjb25zdCB0b3RhbCA9IE51bWJlcihyb3cudG90YWwgfHwgMCkKICBjb25zdCBvd25lZCA9IE51bWJlcihyb3cub3duZWQgfHwgMCkKICByZXR1cm4gewogICAgdG90YWwsCiAgICBvd25lZCwKICAgIHdhbnRlZDogTnVtYmVyKHJvdy53YW50ZWQgfHwgMCksCiAgICBkdXBsaWNhdGU6IE51bWJlcihyb3cuZHVwbGljYXRlIHx8IDApLAogICAgbm9uZTogTnVtYmVyKHJvdy5ub25lIHx8IDApLAogICAgcmF0ZTogdG90YWwgPyBOdW1iZXIoKG93bmVkIC8gdG90YWwpLnRvRml4ZWQoNCkpIDogMCwKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWdpc3RlckFyY2hpdmVSb3V0ZXMocm91dGVyKSB7CiAgLy8g5Zu+6Ym06L+b5bqm57uf6K6h77ya5oyJ5LiT6L6R5oiW5oiQ5ZGY5YiG57uE77yM5ZCM5pe26L+U5Zue5oC75L2T6L+b5bqmCiAgcm91dGVyLmdldCgnL2FwaS9hcmNoaXZlL3N0YXRzJywgYXN5bmMgKHJlcSwgcmVzLCB7IHVybCB9KSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgZ3JvdXAgPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgnZ3JvdXAnKSA9PT0gJ21lbWJlcicgPyAnbWVtYmVyJyA6ICdhbGJ1bScKICAgIGNvbnN0IHJvd3MgPSBhd2FpdCBhbGwoCiAgICAgIGBTRUxFQ1QgJHtncm91cH0gQVMgbmFtZSwKICAgICAgICAgICAgICBDT1VOVCgqKSBBUyB0b3RhbCwKICAgICAgICAgICAgICBTVU0oQ0FTRSBXSEVOIHN0YXRlID0gJ293bmVkJyBUSEVOIDEgRUxTRSAwIEVORCkgQVMgb3duZWQsCiAgICAgICAgICAgICAgU1VNKENBU0UgV0hFTiBzdGF0ZSA9ICd3YW50ZWQnIFRIRU4gMSBFTFNFIDAgRU5EKSBBUyB3YW50ZWQsCiAgICAgICAgICAgICAgU1VNKENBU0UgV0hFTiBzdGF0ZSA9ICdkdXBsaWNhdGUnIFRIRU4gMSBFTFNFIDAgRU5EKSBBUyBkdXBsaWNhdGUsCiAgICAgICAgICAgICAgU1VNKENBU0UgV0hFTiBzdGF0ZSA9ICdub25lJyBUSEVOIDEgRUxTRSAwIEVORCkgQVMgbm9uZQogICAgICAgRlJPTSBhcmNoaXZlX2NhcmRzCiAgICAgICBXSEVSRSBvd25lcl9pZCA9ID8KICAgICAgIEdST1VQIEJZICR7Z3JvdXB9CiAgICAgICBPUkRFUiBCWSB0b3RhbCBERVNDLCBuYW1lIEFTQ2AsCiAgICAgIHVzZXIuaWQsCiAgICApCiAgICBjb25zdCBncm91cHMgPSByb3dzLm1hcChyb3cgPT4gKHsgbmFtZTogcm93Lm5hbWUgfHwgJycsIC4uLnByb2dyZXNzT2Yocm93KSB9KSkKICAgIGNvbnN0IG92ZXJhbGwgPSBwcm9ncmVzc09mKHsKICAgICAgdG90YWw6IGdyb3Vwcy5yZWR1Y2UoKHN1bSwgaXRlbSkgPT4gc3VtICsgaXRlbS50b3RhbCwgMCksCiAgICAgIG93bmVkOiBncm91cHMucmVkdWNlKChzdW0sIGl0ZW0pID0+IHN1bSArIGl0ZW0ub3duZWQsIDApLAogICAgICB3YW50ZWQ6IGdyb3Vwcy5yZWR1Y2UoKHN1bSwgaXRlbSkgPT4gc3VtICsgaXRlbS53YW50ZWQsIDApLAogICAgICBkdXBsaWNhdGU6IGdyb3Vwcy5yZWR1Y2UoKHN1bSwgaXRlbSkgPT4gc3VtICsgaXRlbS5kdXBsaWNhdGUsIDApLAogICAgICBub25lOiBncm91cHMucmVkdWNlKChzdW0sIGl0ZW0pID0+IHN1bSArIGl0ZW0ubm9uZSwgMCksCiAgICB9KQogICAgb2socmVzLCB7IGdyb3VwLCAuLi5vdmVyYWxsLCBvdmVyYWxsLCBncm91cHMgfSkKICB9KQoKICByb3V0ZXIuZ2V0KCcvYXBpL2FyY2hpdmUtY2FyZHMnLCBhc3luYyAocmVxLCByZXMsIHsgdXJsIH0pID0+IHsKICAgIGNvbnN0IHVzZXIgPSBhd2FpdCByZXNvbHZlVXNlcihyZXEpCiAgICBjb25zdCBjbGF1c2VzID0gWydvd25lcl9pZCA9ID8nXQogICAgY29uc3QgcGFyYW1zID0gW3VzZXIuaWRdCiAgICBjb25zdCBtZW1iZXIgPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgnbWVtYmVyJykKICAgIGlmIChtZW1iZXIpIHsKICAgICAgY2xhdXNlcy5wdXNoKCdtZW1iZXIgPSA/JykKICAgICAgcGFyYW1zLnB1c2gobWVtYmVyKQogICAgfQogICAgY29uc3QgYWxidW0gPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgnYWxidW0nKQogICAgaWYgKGFsYnVtKSB7CiAgICAgIGNsYXVzZXMucHVzaCgnYWxidW0gPSA/JykKICAgICAgcGFyYW1zLnB1c2goYWxidW0pCiAgICB9CiAgICBjb25zdCBzdGF0ZSA9IHVybC5zZWFyY2hQYXJhbXMuZ2V0KCdzdGF0ZScpCiAgICBpZiAoc3RhdGUpIHsKICAgICAgY2xhdXNlcy5wdXNoKCdzdGF0ZSA9ID8nKQogICAgICBwYXJhbXMucHVzaChzdGF0ZSkKICAgIH0KICAgIGNvbnN0IHJvd3MgPSBhd2FpdCBhbGwoCiAgICAgIGBTRUxFQ1QgKiBGUk9NIGFyY2hpdmVfY2FyZHMgV0hFUkUgJHtjbGF1c2VzLmpvaW4oJyBBTkQgJyl9IE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQywgaWQgREVTQ2AsCiAgICAgIC4uLnBhcmFtcywKICAgICkKICAgIG9rKHJlcywgcm93cy5tYXAobWFwQXJjaGl2ZUNhcmQpKQogIH0pCgogIGNvbnN0IHVwZGF0ZVN0YXRlID0gYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgYm9keSA9IGF3YWl0IHJlYWRKc29uKHJlcSkKICAgIGNvbnN0IHN0YXRlID0gU3RyaW5nKGJvZHkuc3RhdGUgfHwgJycpCiAgICBpZiAoIVNUQVRFUy5pbmNsdWRlcyhzdGF0ZSkpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcihg54q25oCB5b+F6aG75piv77yaJHtTVEFURVMuam9pbignIC8gJyl9YCkKICAgIH0KICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJ1bigKICAgICAgJ1VQREFURSBhcmNoaXZlX2NhcmRzIFNFVCBzdGF0ZSA9ID8gV0hFUkUgaWQgPSA/IEFORCBvd25lcl9pZCA9ID8nLAogICAgICBzdGF0ZSwKICAgICAgcGFyYW1zLmlkLAogICAgICB1c2VyLmlkLAogICAgKQogICAgaWYgKCFyZXN1bHQuY2hhbmdlcykgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwNCwgJ+WNoemdouS4jeWtmOWcqCcpCiAgICB9CiAgICBvayhyZXMsIG1hcEFyY2hpdmVDYXJkKGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSBhcmNoaXZlX2NhcmRzIFdIRVJFIGlkID0gPycsIHBhcmFtcy5pZCkpKQogIH0KICByb3V0ZXIucGF0Y2goJy9hcGkvYXJjaGl2ZS1jYXJkcy86aWQvc3RhdGUnLCB1cGRhdGVTdGF0ZSkKICByb3V0ZXIucG9zdCgnL2FwaS9hcmNoaXZlLWNhcmRzLzppZC9zdGF0ZScsIHVwZGF0ZVN0YXRlKQoKICAvLyDmiorph43lpI3ljaHnlJ/miJDlh7rnianojYnnqL/vvIjkuI3nm7TmjqXlj5HluIPvvIzkvpvlj5HluIPpobXpooTloavvvIkKICByb3V0ZXIucG9zdCgnL2FwaS9hcmNoaXZlLWNhcmRzLzppZC90by1pdGVtJywgYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgY2FyZCA9IGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSBhcmNoaXZlX2NhcmRzIFdIRVJFIGlkID0gPyBBTkQgb3duZXJfaWQgPSA/JywgcGFyYW1zLmlkLCB1c2VyLmlkKQogICAgaWYgKCFjYXJkKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn5Y2h6Z2i5LiN5a2Y5ZyoJykKICAgIH0KICAgIGlmIChjYXJkLnN0YXRlICE9PSAnZHVwbGljYXRlJykgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwOSwgJ+WPquacieagh+iusOS4uumHjeWkjeeahOWNoeaJjeiDveeUn+aIkOWHuueJqeiNieeovycpCiAgICB9CiAgICBjb25zdCBjYXRhbG9nID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIGNhcmRfY2F0YWxvZyBXSEVSRSBpZCA9ID8nLCBjYXJkLmNhdGFsb2dfaWQgfHwgY2FyZC5pZCkKICAgIGNvbnN0IHNvdXJjZSA9IGNhdGFsb2cgfHwgY2FyZAogICAgY29uc3QgY2F0YWxvZ0lkID0gY2F0YWxvZyA/IGNhdGFsb2cuaWQgOiBudWxsCiAgICBvayhyZXMsIHsKICAgICAgdGl0bGU6IFtzb3VyY2UubmFtZSwgc291cmNlLm1lbWJlciwgc291cmNlLmFsYnVtXS5maWx0ZXIoQm9vbGVhbikuam9pbignICcpLAogICAgICBjYXQ6IHNvdXJjZS5hbGJ1bSB8fCAn5bCP5Y2hJywKICAgICAgcHJpY2U6IDAsCiAgICAgIHN3YXA6IGZhbHNlLAogICAgICBzaGlwcGluZzogJ+WMhemCricsCiAgICAgIGltZzogc291cmNlLmltZyB8fCAnJywKICAgICAgY2F0YWxvZ19pZDogY2F0YWxvZ0lkLAogICAgICBjYXRhbG9nSWQsCiAgICAgIG1lbWJlcjogc291cmNlLm1lbWJlciB8fCAnJywKICAgICAgYWxidW06IHNvdXJjZS5hbGJ1bSB8fCAnJywKICAgICAgdmVyc2lvbjogc291cmNlLnZlcnNpb24gfHwgJycsCiAgICAgIGNhcmRfbm86IHNvdXJjZS5jYXJkX25vIHx8ICcnLAogICAgICBzaXplX21tOiBzb3VyY2Uuc2l6ZV9tbSB8fCAnJywKICAgICAgY29uZGl0aW9uOiAnJywKICAgICAgYXR0cnM6IHsKICAgICAgICBtZW1iZXI6IHNvdXJjZS5tZW1iZXIgfHwgJycsCiAgICAgICAgYWxidW06IHNvdXJjZS5hbGJ1bSB8fCAnJywKICAgICAgICB2ZXJzaW9uOiBzb3VyY2UudmVyc2lvbiB8fCAnJywKICAgICAgICBjYXJkX25vOiBzb3VyY2UuY2FyZF9ubyB8fCAnJywKICAgICAgICBzaXplX21tOiBzb3VyY2Uuc2l6ZV9tbSB8fCAnJywKICAgICAgfSwKICAgIH0sICflt7LnlJ/miJDlh7rnianojYnnqL/vvIzor7fnoa7orqTlkI7lj5HluIMnKQogIH0pCn0K
+import { resolveUser } from '../auth.js'
+import { all, get, run } from '../db.js'
+import { mapArchiveCard } from '../mappers.js'
+import { BadRequestError, fail, ok, readJson } from '../response.js'
+
+const STATES = ['owned', 'wanted', 'duplicate', 'none']
+
+/** 把分组统计行转成统一进度结构 */
+function progressOf(row) {
+  const total = Number(row.total || 0)
+  const owned = Number(row.owned || 0)
+  return {
+    total,
+    owned,
+    wanted: Number(row.wanted || 0),
+    duplicate: Number(row.duplicate || 0),
+    none: Number(row.none || 0),
+    rate: total ? Number((owned / total).toFixed(4)) : 0,
+  }
+}
+
+export function registerArchiveRoutes(router) {
+  // 图鉴进度统计：按专辑或成员分组，同时返回总体进度
+  router.get('/api/archive/stats', async (req, res, { url }) => {
+    const user = await resolveUser(req)
+    const group = url.searchParams.get('group') === 'member' ? 'member' : 'album'
+    const rows = await all(
+      `SELECT ${group} AS name,
+              COUNT(*) AS total,
+              SUM(CASE WHEN state = 'owned' THEN 1 ELSE 0 END) AS owned,
+              SUM(CASE WHEN state = 'wanted' THEN 1 ELSE 0 END) AS wanted,
+              SUM(CASE WHEN state = 'duplicate' THEN 1 ELSE 0 END) AS duplicate,
+              SUM(CASE WHEN state = 'none' THEN 1 ELSE 0 END) AS none
+       FROM archive_cards
+       WHERE owner_id = ?
+       GROUP BY ${group}
+       ORDER BY total DESC, name ASC`,
+      user.id,
+    )
+    const groups = rows.map(row => ({ name: row.name || '', ...progressOf(row) }))
+    const overall = progressOf({
+      total: groups.reduce((sum, item) => sum + item.total, 0),
+      owned: groups.reduce((sum, item) => sum + item.owned, 0),
+      wanted: groups.reduce((sum, item) => sum + item.wanted, 0),
+      duplicate: groups.reduce((sum, item) => sum + item.duplicate, 0),
+      none: groups.reduce((sum, item) => sum + item.none, 0),
+    })
+    ok(res, { group, ...overall, overall, groups })
+  })
+
+  router.get('/api/archive-cards', async (req, res, { url }) => {
+    const user = await resolveUser(req)
+    const clauses = ['owner_id = ?']
+    const params = [user.id]
+    const member = url.searchParams.get('member')
+    if (member) {
+      clauses.push('member = ?')
+      params.push(member)
+    }
+    const album = url.searchParams.get('album')
+    if (album) {
+      clauses.push('album = ?')
+      params.push(album)
+    }
+    const state = url.searchParams.get('state')
+    if (state) {
+      clauses.push('state = ?')
+      params.push(state)
+    }
+    const rows = await all(
+      `SELECT * FROM archive_cards WHERE ${clauses.join(' AND ')} ORDER BY created_at DESC, id DESC`,
+      ...params,
+    )
+    ok(res, rows.map(mapArchiveCard))
+  })
+
+  const updateState = async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    const state = String(body.state || '')
+    if (!STATES.includes(state)) {
+      throw new BadRequestError(`状态必须是：${STATES.join(' / ')}`)
+    }
+    const result = await run(
+      'UPDATE archive_cards SET state = ? WHERE id = ? AND owner_id = ?',
+      state,
+      params.id,
+      user.id,
+    )
+    if (!result.changes) {
+      return fail(res, 404, '卡面不存在')
+    }
+    ok(res, mapArchiveCard(await get('SELECT * FROM archive_cards WHERE id = ?', params.id)))
+  }
+  router.patch('/api/archive-cards/:id/state', updateState)
+  router.post('/api/archive-cards/:id/state', updateState)
+
+  // 把重复卡生成出物草稿（不直接发布，供发布页预填）
+  router.post('/api/archive-cards/:id/to-item', async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const card = await get('SELECT * FROM archive_cards WHERE id = ? AND owner_id = ?', params.id, user.id)
+    if (!card) {
+      return fail(res, 404, '卡面不存在')
+    }
+    if (card.state !== 'duplicate') {
+      return fail(res, 409, '只有标记为重复的卡才能生成出物草稿')
+    }
+    const catalog = await get('SELECT * FROM card_catalog WHERE id = ?', card.catalog_id || card.id)
+    const source = catalog || card
+    const catalogId = catalog ? catalog.id : null
+    ok(res, {
+      title: [source.name, source.member, source.album].filter(Boolean).join(' '),
+      cat: source.album || '小卡',
+      price: 0,
+      swap: false,
+      shipping: '包邮',
+      img: source.img || '',
+      catalog_id: catalogId,
+      catalogId,
+      member: source.member || '',
+      album: source.album || '',
+      version: source.version || '',
+      card_no: source.card_no || '',
+      size_mm: source.size_mm || '',
+      condition: '',
+      attrs: {
+        member: source.member || '',
+        album: source.album || '',
+        version: source.version || '',
+        card_no: source.card_no || '',
+        size_mm: source.size_mm || '',
+      },
+    }, '已生成出物草稿，请确认后发布')
+  })
+}

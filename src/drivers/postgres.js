@@ -1,1 +1,60 @@
-aW1wb3J0IHsgQXN5bmNMb2NhbFN0b3JhZ2UgfSBmcm9tICdub2RlOmFzeW5jX2hvb2tzJwppbXBvcnQgcGcgZnJvbSAncGcnCgpjb25zdCB7IFBvb2wsIHR5cGVzIH0gPSBwZwoKLy8gYmlnaW50IC8gbnVtZXJpYyDpu5jorqTov5Tlm57lrZfnrKbkuLLvvIzliY3nq6/pnIDopoEgbnVtYmVyCnR5cGVzLnNldFR5cGVQYXJzZXIoMjAsIHZhbHVlID0+IE51bWJlcih2YWx1ZSkpIC8vIGludDgKdHlwZXMuc2V0VHlwZVBhcnNlcigxNzAwLCB2YWx1ZSA9PiBOdW1iZXIodmFsdWUpKSAvLyBudW1lcmljCgovKiogU1FMIOmHjOe7n+S4gOWGmSA/77yM6L+Z6YeM6L2s5oiQIFBvc3RncmVzIOeahCAkMeOAgSQy4oCmICovCmZ1bmN0aW9uIHRvUGdQbGFjZWhvbGRlcnMoc3FsKSB7CiAgbGV0IGluZGV4ID0gMAogIHJldHVybiBzcWwucmVwbGFjZSgvXD8vZywgKCkgPT4gYCQkeysraW5kZXh9YCkKfQoKLyoqCiAqIFN1cGFiYXNlIC8gUG9zdGdyZVNRTCDpqbHliqjjgIIKICog5LiOIFNRTGl0ZSDpqbHliqjkv53mjIHnm7jlkIznmoQgYWxsL2dldC9ydW4vdHJhbnNhY3Rpb24g5o6l5Y+j44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gY3JlYXRlUG9zdGdyZXNEcml2ZXIoY29ubmVjdGlvblN0cmluZykgewogIGNvbnN0IHBvb2wgPSBuZXcgUG9vbCh7IGNvbm5lY3Rpb25TdHJpbmcgfSkKICBjb25zdCBhbHMgPSBuZXcgQXN5bmNMb2NhbFN0b3JhZ2UoKQogIGNvbnN0IGV4ZWN1dG9yID0gKCkgPT4gYWxzLmdldFN0b3JlKCkgfHwgcG9vbAoKICByZXR1cm4gewogICAgZGlhbGVjdDogJ3Bvc3RncmVzJywKICAgIGV4ZWN1dG9yLAogICAgYXN5bmMgYWxsKHNxbCwgLi4ucGFyYW1zKSB7CiAgICAgIGNvbnN0IHsgcm93cyB9ID0gYXdhaXQgZXhlY3V0b3IoKS5xdWVyeSh0b1BnUGxhY2Vob2xkZXJzKHNxbCksIHBhcmFtcykKICAgICAgcmV0dXJuIHJvd3MKICAgIH0sCiAgICBhc3luYyBnZXQoc3FsLCAuLi5wYXJhbXMpIHsKICAgICAgY29uc3QgeyByb3dzIH0gPSBhd2FpdCBleGVjdXRvcigpLnF1ZXJ5KHRvUGdQbGFjZWhvbGRlcnMoc3FsKSwgcGFyYW1zKQogICAgICByZXR1cm4gcm93c1swXQogICAgfSwKICAgIGFzeW5jIHJ1bihzcWwsIC4uLnBhcmFtcykgewogICAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBleGVjdXRvcigpLnF1ZXJ5KHRvUGdQbGFjZWhvbGRlcnMoc3FsKSwgcGFyYW1zKQogICAgICByZXR1cm4geyBjaGFuZ2VzOiByZXN1bHQucm93Q291bnQsIGxhc3RJbnNlcnRSb3dpZDogcmVzdWx0LnJvd3M/LlswXT8uaWQgfQogICAgfSwKICAgIGFzeW5jIHRyYW5zYWN0aW9uKGZuKSB7CiAgICAgIGNvbnN0IGNsaWVudCA9IGF3YWl0IHBvb2wuY29ubmVjdCgpCiAgICAgIHRyeSB7CiAgICAgICAgYXdhaXQgY2xpZW50LnF1ZXJ5KCdCRUdJTicpCiAgICAgICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgYWxzLnJ1bihjbGllbnQsIGZuKQogICAgICAgIGF3YWl0IGNsaWVudC5xdWVyeSgnQ09NTUlUJykKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICAgIH0KICAgICAgY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgYXdhaXQgY2xpZW50LnF1ZXJ5KCdST0xMQkFDSycpCiAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgfQogICAgICBmaW5hbGx5IHsKICAgICAgICBjbGllbnQucmVsZWFzZSgpCiAgICAgIH0KICAgIH0sCiAgICBhc3luYyBjbG9zZSgpIHsKICAgICAgYXdhaXQgcG9vbC5lbmQoKQogICAgfSwKICB9Cn0K
+import { AsyncLocalStorage } from 'node:async_hooks'
+import pg from 'pg'
+
+const { Pool, types } = pg
+
+// bigint / numeric 默认返回字符串，前端需要 number
+types.setTypeParser(20, value => Number(value)) // int8
+types.setTypeParser(1700, value => Number(value)) // numeric
+
+/** SQL 里统一写 ?，这里转成 Postgres 的 $1、$2… */
+function toPgPlaceholders(sql) {
+  let index = 0
+  return sql.replace(/\?/g, () => `$${++index}`)
+}
+
+/**
+ * Supabase / PostgreSQL 驱动。
+ * 与 SQLite 驱动保持相同的 all/get/run/transaction 接口。
+ */
+export function createPostgresDriver(connectionString) {
+  const pool = new Pool({ connectionString })
+  const als = new AsyncLocalStorage()
+  const executor = () => als.getStore() || pool
+
+  return {
+    dialect: 'postgres',
+    executor,
+    async all(sql, ...params) {
+      const { rows } = await executor().query(toPgPlaceholders(sql), params)
+      return rows
+    },
+    async get(sql, ...params) {
+      const { rows } = await executor().query(toPgPlaceholders(sql), params)
+      return rows[0]
+    },
+    async run(sql, ...params) {
+      const result = await executor().query(toPgPlaceholders(sql), params)
+      return { changes: result.rowCount, lastInsertRowid: result.rows?.[0]?.id }
+    },
+    async transaction(fn) {
+      const client = await pool.connect()
+      try {
+        await client.query('BEGIN')
+        const result = await als.run(client, fn)
+        await client.query('COMMIT')
+        return result
+      }
+      catch (error) {
+        await client.query('ROLLBACK')
+        throw error
+      }
+      finally {
+        client.release()
+      }
+    },
+    async close() {
+      await pool.end()
+    },
+  }
+}

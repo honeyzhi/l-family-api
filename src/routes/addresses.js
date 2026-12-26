@@ -1,1 +1,114 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBhbGwsIGdldCwgcnVuIH0gZnJvbSAnLi4vZGIuanMnCmltcG9ydCB7IG1hcEFkZHJlc3MgfSBmcm9tICcuLi9tYXBwZXJzLmpzJwppbXBvcnQgeyBCYWRSZXF1ZXN0RXJyb3IsIGNyZWF0ZWQsIGZhaWwsIG9rLCByZWFkSnNvbiB9IGZyb20gJy4uL3Jlc3BvbnNlLmpzJwoKZnVuY3Rpb24gdmFsaWRhdGVBZGRyZXNzKGJvZHkpIHsKICBjb25zdCBuYW1lID0gU3RyaW5nKGJvZHkubmFtZSB8fCAnJykudHJpbSgpCiAgY29uc3QgcGhvbmUgPSBTdHJpbmcoYm9keS5waG9uZSB8fCAnJykudHJpbSgpCiAgY29uc3QgZGV0YWlsID0gU3RyaW5nKGJvZHkuZGV0YWlsIHx8ICcnKS50cmltKCkKICBpZiAoIW5hbWUpIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+aUtuS7tuS6uuWnk+WQjeS4jeiDveS4uuepuicpCiAgfQogIGlmICghL14xXGR7MTB9JC8udGVzdChwaG9uZSkpIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+ivt+i+k+WFpSAxMSDkvY3miYvmnLrlj7cnKQogIH0KICBpZiAoZGV0YWlsLmxlbmd0aCA8IDUpIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+ivpue7huWcsOWdgOiHs+WwkSA1IOS4quWtlycpCiAgfQogIHJldHVybiB7IG5hbWUsIHBob25lLCBkZXRhaWwgfQp9CgpleHBvcnQgZnVuY3Rpb24gcmVnaXN0ZXJBZGRyZXNzUm91dGVzKHJvdXRlcikgewogIHJvdXRlci5nZXQoJy9hcGkvYWRkcmVzc2VzJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3Qgcm93cyA9IGF3YWl0IGFsbCgKICAgICAgJ1NFTEVDVCAqIEZST00gYWRkcmVzc2VzIFdIRVJFIHVzZXJfaWQgPSA/IE9SREVSIEJZIGlzX2RlZmF1bHQgREVTQywgY3JlYXRlZF9hdCBERVNDLCBpZCBERVNDJywKICAgICAgdXNlci5pZCwKICAgICkKICAgIG9rKHJlcywgcm93cy5tYXAobWFwQWRkcmVzcykpCiAgfSkKCiAgcm91dGVyLnBvc3QoJy9hcGkvYWRkcmVzc2VzJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgYm9keSA9IGF3YWl0IHJlYWRKc29uKHJlcSkKICAgIGNvbnN0IHsgbmFtZSwgcGhvbmUsIGRldGFpbCB9ID0gdmFsaWRhdGVBZGRyZXNzKGJvZHkpCgogICAgY29uc3Qgcm93ID0gYXdhaXQgZ2V0KCdTRUxFQ1QgQ09VTlQoKikgQVMgY291bnQgRlJPTSBhZGRyZXNzZXMgV0hFUkUgdXNlcl9pZCA9ID8nLCB1c2VyLmlkKQogICAgY29uc3QgbWFrZURlZmF1bHQgPSBib2R5LmlzRGVmYXVsdCAhPT0gdW5kZWZpbmVkID8gQm9vbGVhbihib2R5LmlzRGVmYXVsdCkgOiBOdW1iZXIocm93LmNvdW50KSA9PT0gMAogICAgaWYgKG1ha2VEZWZhdWx0KSB7CiAgICAgIGF3YWl0IHJ1bignVVBEQVRFIGFkZHJlc3NlcyBTRVQgaXNfZGVmYXVsdCA9IGZhbHNlIFdIRVJFIHVzZXJfaWQgPSA/JywgdXNlci5pZCkKICAgIH0KICAgIGNvbnN0IGlkID0gYGEke0RhdGUubm93KCl9YAogICAgYXdhaXQgcnVuKAogICAgICBgSU5TRVJUIElOVE8gYWRkcmVzc2VzIChpZCwgdXNlcl9pZCwgbmFtZSwgcGhvbmUsIGRldGFpbCwgc2hvcnQsIGlzX2RlZmF1bHQpCiAgICAgICBWQUxVRVMgKD8sID8sID8sID8sID8sID8sID8pYCwKICAgICAgaWQsCiAgICAgIHVzZXIuaWQsCiAgICAgIG5hbWUsCiAgICAgIHBob25lLAogICAgICBkZXRhaWwsCiAgICAgIGRldGFpbC5zbGljZSgwLCA2KSwKICAgICAgbWFrZURlZmF1bHQsCiAgICApCiAgICBjcmVhdGVkKHJlcywgbWFwQWRkcmVzcyhhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gYWRkcmVzc2VzIFdIRVJFIGlkID0gPycsIGlkKSkpCiAgfSkKCiAgcm91dGVyLnB1dCgnL2FwaS9hZGRyZXNzZXMvOmlkJywgYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgZXhpc3RpbmcgPSBhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gYWRkcmVzc2VzIFdIRVJFIGlkID0gPyBBTkQgdXNlcl9pZCA9ID8nLCBwYXJhbXMuaWQsIHVzZXIuaWQpCiAgICBpZiAoIWV4aXN0aW5nKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn5Zyw5Z2A5LiN5a2Y5ZyoJykKICAgIH0KICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCBtZXJnZWQgPSB7CiAgICAgIG5hbWU6IGJvZHkubmFtZSA/PyBleGlzdGluZy5uYW1lLAogICAgICBwaG9uZTogYm9keS5waG9uZSA/PyBleGlzdGluZy5waG9uZSwKICAgICAgZGV0YWlsOiBib2R5LmRldGFpbCA/PyBleGlzdGluZy5kZXRhaWwsCiAgICB9CiAgICBjb25zdCB7IG5hbWUsIHBob25lLCBkZXRhaWwgfSA9IHZhbGlkYXRlQWRkcmVzcyhtZXJnZWQpCgogICAgaWYgKGJvZHkuaXNEZWZhdWx0KSB7CiAgICAgIGF3YWl0IHJ1bignVVBEQVRFIGFkZHJlc3NlcyBTRVQgaXNfZGVmYXVsdCA9IGZhbHNlIFdIRVJFIHVzZXJfaWQgPSA/JywgdXNlci5pZCkKICAgIH0KICAgIGF3YWl0IHJ1bigKICAgICAgJ1VQREFURSBhZGRyZXNzZXMgU0VUIG5hbWUgPSA/LCBwaG9uZSA9ID8sIGRldGFpbCA9ID8sIHNob3J0ID0gPywgaXNfZGVmYXVsdCA9ID8gV0hFUkUgaWQgPSA/JywKICAgICAgbmFtZSwKICAgICAgcGhvbmUsCiAgICAgIGRldGFpbCwKICAgICAgZGV0YWlsLnNsaWNlKDAsIDYpLAogICAgICBib2R5LmlzRGVmYXVsdCA/IHRydWUgOiBCb29sZWFuKGV4aXN0aW5nLmlzX2RlZmF1bHQpLAogICAgICBwYXJhbXMuaWQsCiAgICApCiAgICBvayhyZXMsIG1hcEFkZHJlc3MoYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIGFkZHJlc3NlcyBXSEVSRSBpZCA9ID8nLCBwYXJhbXMuaWQpKSkKICB9KQoKICBjb25zdCBzZXREZWZhdWx0ID0gYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgZXhpc3RpbmcgPSBhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gYWRkcmVzc2VzIFdIRVJFIGlkID0gPyBBTkQgdXNlcl9pZCA9ID8nLCBwYXJhbXMuaWQsIHVzZXIuaWQpCiAgICBpZiAoIWV4aXN0aW5nKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn5Zyw5Z2A5LiN5a2Y5ZyoJykKICAgIH0KICAgIGF3YWl0IHJ1bignVVBEQVRFIGFkZHJlc3NlcyBTRVQgaXNfZGVmYXVsdCA9IGZhbHNlIFdIRVJFIHVzZXJfaWQgPSA/JywgdXNlci5pZCkKICAgIGF3YWl0IHJ1bignVVBEQVRFIGFkZHJlc3NlcyBTRVQgaXNfZGVmYXVsdCA9IHRydWUgV0hFUkUgaWQgPSA/JywgcGFyYW1zLmlkKQogICAgb2socmVzLCBtYXBBZGRyZXNzKGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSBhZGRyZXNzZXMgV0hFUkUgaWQgPSA/JywgcGFyYW1zLmlkKSkpCiAgfQogIHJvdXRlci5wYXRjaCgnL2FwaS9hZGRyZXNzZXMvOmlkL2RlZmF1bHQnLCBzZXREZWZhdWx0KQogIHJvdXRlci5wb3N0KCcvYXBpL2FkZHJlc3Nlcy86aWQvZGVmYXVsdCcsIHNldERlZmF1bHQpCgogIHJvdXRlci5kZWxldGUoJy9hcGkvYWRkcmVzc2VzLzppZCcsIGFzeW5jIChyZXEsIHJlcywgeyBwYXJhbXMgfSkgPT4gewogICAgY29uc3QgdXNlciA9IGF3YWl0IHJlc29sdmVVc2VyKHJlcSkKICAgIGNvbnN0IGV4aXN0aW5nID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIGFkZHJlc3NlcyBXSEVSRSBpZCA9ID8gQU5EIHVzZXJfaWQgPSA/JywgcGFyYW1zLmlkLCB1c2VyLmlkKQogICAgaWYgKCFleGlzdGluZykgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwNCwgJ+WcsOWdgOS4jeWtmOWcqCcpCiAgICB9CiAgICBhd2FpdCBydW4oJ0RFTEVURSBGUk9NIGFkZHJlc3NlcyBXSEVSRSBpZCA9ID8nLCBwYXJhbXMuaWQpCiAgICBpZiAoZXhpc3RpbmcuaXNfZGVmYXVsdCkgewogICAgICBjb25zdCBuZXh0ID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIGFkZHJlc3NlcyBXSEVSRSB1c2VyX2lkID0gPyBPUkRFUiBCWSBjcmVhdGVkX2F0IERFU0MsIGlkIERFU0MgTElNSVQgMScsIHVzZXIuaWQpCiAgICAgIGlmIChuZXh0KSB7CiAgICAgICAgYXdhaXQgcnVuKCdVUERBVEUgYWRkcmVzc2VzIFNFVCBpc19kZWZhdWx0ID0gdHJ1ZSBXSEVSRSBpZCA9ID8nLCBuZXh0LmlkKQogICAgICB9CiAgICB9CiAgICBvayhyZXMsIHsgaWQ6IHBhcmFtcy5pZCB9KQogIH0pCn0K
+import { resolveUser } from '../auth.js'
+import { all, get, run } from '../db.js'
+import { mapAddress } from '../mappers.js'
+import { BadRequestError, created, fail, ok, readJson } from '../response.js'
+
+function validateAddress(body) {
+  const name = String(body.name || '').trim()
+  const phone = String(body.phone || '').trim()
+  const detail = String(body.detail || '').trim()
+  if (!name) {
+    throw new BadRequestError('收件人姓名不能为空')
+  }
+  if (!/^1\d{10}$/.test(phone)) {
+    throw new BadRequestError('请输入 11 位手机号')
+  }
+  if (detail.length < 5) {
+    throw new BadRequestError('详细地址至少 5 个字')
+  }
+  return { name, phone, detail }
+}
+
+export function registerAddressRoutes(router) {
+  router.get('/api/addresses', async (req, res) => {
+    const user = await resolveUser(req)
+    const rows = await all(
+      'SELECT * FROM addresses WHERE user_id = ? ORDER BY is_default DESC, created_at DESC, id DESC',
+      user.id,
+    )
+    ok(res, rows.map(mapAddress))
+  })
+
+  router.post('/api/addresses', async (req, res) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    const { name, phone, detail } = validateAddress(body)
+
+    const row = await get('SELECT COUNT(*) AS count FROM addresses WHERE user_id = ?', user.id)
+    const makeDefault = body.isDefault !== undefined ? Boolean(body.isDefault) : Number(row.count) === 0
+    if (makeDefault) {
+      await run('UPDATE addresses SET is_default = false WHERE user_id = ?', user.id)
+    }
+    const id = `a${Date.now()}`
+    await run(
+      `INSERT INTO addresses (id, user_id, name, phone, detail, short, is_default)
+       VALUES (?, ?, ?, ?, ?, ?, ?)`,
+      id,
+      user.id,
+      name,
+      phone,
+      detail,
+      detail.slice(0, 6),
+      makeDefault,
+    )
+    created(res, mapAddress(await get('SELECT * FROM addresses WHERE id = ?', id)))
+  })
+
+  router.put('/api/addresses/:id', async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const existing = await get('SELECT * FROM addresses WHERE id = ? AND user_id = ?', params.id, user.id)
+    if (!existing) {
+      return fail(res, 404, '地址不存在')
+    }
+    const body = await readJson(req)
+    const merged = {
+      name: body.name ?? existing.name,
+      phone: body.phone ?? existing.phone,
+      detail: body.detail ?? existing.detail,
+    }
+    const { name, phone, detail } = validateAddress(merged)
+
+    if (body.isDefault) {
+      await run('UPDATE addresses SET is_default = false WHERE user_id = ?', user.id)
+    }
+    await run(
+      'UPDATE addresses SET name = ?, phone = ?, detail = ?, short = ?, is_default = ? WHERE id = ?',
+      name,
+      phone,
+      detail,
+      detail.slice(0, 6),
+      body.isDefault ? true : Boolean(existing.is_default),
+      params.id,
+    )
+    ok(res, mapAddress(await get('SELECT * FROM addresses WHERE id = ?', params.id)))
+  })
+
+  const setDefault = async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const existing = await get('SELECT * FROM addresses WHERE id = ? AND user_id = ?', params.id, user.id)
+    if (!existing) {
+      return fail(res, 404, '地址不存在')
+    }
+    await run('UPDATE addresses SET is_default = false WHERE user_id = ?', user.id)
+    await run('UPDATE addresses SET is_default = true WHERE id = ?', params.id)
+    ok(res, mapAddress(await get('SELECT * FROM addresses WHERE id = ?', params.id)))
+  }
+  router.patch('/api/addresses/:id/default', setDefault)
+  router.post('/api/addresses/:id/default', setDefault)
+
+  router.delete('/api/addresses/:id', async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const existing = await get('SELECT * FROM addresses WHERE id = ? AND user_id = ?', params.id, user.id)
+    if (!existing) {
+      return fail(res, 404, '地址不存在')
+    }
+    await run('DELETE FROM addresses WHERE id = ?', params.id)
+    if (existing.is_default) {
+      const next = await get('SELECT * FROM addresses WHERE user_id = ? ORDER BY created_at DESC, id DESC LIMIT 1', user.id)
+      if (next) {
+        await run('UPDATE addresses SET is_default = true WHERE id = ?', next.id)
+      }
+    }
+    ok(res, { id: params.id })
+  })
+}

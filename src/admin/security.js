@@ -1,1 +1,47 @@
-aW1wb3J0IHsgcmFuZG9tQnl0ZXMsIHNjcnlwdFN5bmMsIHRpbWluZ1NhZmVFcXVhbCB9IGZyb20gJ25vZGU6Y3J5cHRvJwoKY29uc3QgS0VZX0xFTkdUSCA9IDY0CmNvbnN0IFNDUllQVF9QUkVGSVggPSAnc2NyeXB0JwoKLyoqIOeUn+aIkOWvhueggeWTiOW4jO+8mnNjcnlwdCQ8c2FsdD4kPGhhc2g+ICovCmV4cG9ydCBmdW5jdGlvbiBoYXNoUGFzc3dvcmQocGFzc3dvcmQpIHsKICBjb25zdCBzYWx0ID0gcmFuZG9tQnl0ZXMoMTYpLnRvU3RyaW5nKCdoZXgnKQogIGNvbnN0IGhhc2ggPSBzY3J5cHRTeW5jKFN0cmluZyhwYXNzd29yZCksIHNhbHQsIEtFWV9MRU5HVEgpLnRvU3RyaW5nKCdoZXgnKQogIHJldHVybiBgJHtTQ1JZUFRfUFJFRklYfSQke3NhbHR9JCR7aGFzaH1gCn0KCi8qKiDmoKHpqozlr4bnoIHvvIzkvb/nlKggdGltaW5nU2FmZUVxdWFsIOmBv+WFjeaXtuW6j+aUu+WHuyAqLwpleHBvcnQgZnVuY3Rpb24gdmVyaWZ5UGFzc3dvcmQocGFzc3dvcmQsIHN0b3JlZCkgewogIGNvbnN0IFtzY2hlbWUsIHNhbHQsIGhhc2hdID0gU3RyaW5nKHN0b3JlZCB8fCAnJykuc3BsaXQoJyQnKQogIGlmIChzY2hlbWUgIT09IFNDUllQVF9QUkVGSVggfHwgIXNhbHQgfHwgIWhhc2gpIHsKICAgIHJldHVybiBmYWxzZQogIH0KICBjb25zdCBleHBlY3RlZCA9IEJ1ZmZlci5mcm9tKGhhc2gsICdoZXgnKQogIGNvbnN0IGNhbmRpZGF0ZSA9IHNjcnlwdFN5bmMoU3RyaW5nKHBhc3N3b3JkKSwgc2FsdCwgS0VZX0xFTkdUSCkKICByZXR1cm4gZXhwZWN0ZWQubGVuZ3RoID09PSBjYW5kaWRhdGUubGVuZ3RoICYmIHRpbWluZ1NhZmVFcXVhbChleHBlY3RlZCwgY2FuZGlkYXRlKQp9CgovKiog5a+G56CB5by65bqm5qCh6aqM77yaNi0zMiDkvY3vvIzkuI3og73lhajkuLrnqbrnmb0gKi8KZXhwb3J0IGZ1bmN0aW9uIHZhbGlkYXRlUGFzc3dvcmQocGFzc3dvcmQsIGxhYmVsID0gJ+WvhueggScpIHsKICBjb25zdCB2YWx1ZSA9IFN0cmluZyhwYXNzd29yZCA/PyAnJykKICBpZiAodmFsdWUubGVuZ3RoIDwgNiB8fCB2YWx1ZS5sZW5ndGggPiAzMikgewogICAgcmV0dXJuIGAke2xhYmVsfemVv+W6pumcgOS4uiA2LTMyIOS9jWAKICB9CiAgaWYgKCF2YWx1ZS50cmltKCkpIHsKICAgIHJldHVybiBgJHtsYWJlbH3kuI3og73lhajkuLrnqbrmoLxgCiAgfQogIHJldHVybiAnJwp9CgovKiog5oqKIFNRTGl0ZSDlrZfnrKbkuLIgLyBQb3N0Z3JlcyBEYXRlIOe7n+S4gOagvOW8j+WMluS4uiBZWVlZLU1NLUREIEhIOm1tOnNzICovCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXREYXRlVGltZSh2YWx1ZSkgewogIGlmICghdmFsdWUpIHsKICAgIHJldHVybiAnJwogIH0KICBjb25zdCBkYXRlID0gdmFsdWUgaW5zdGFuY2VvZiBEYXRlID8gdmFsdWUgOiBuZXcgRGF0ZSh2YWx1ZSkKICBpZiAoTnVtYmVyLmlzTmFOKGRhdGUuZ2V0VGltZSgpKSkgewogICAgcmV0dXJuIFN0cmluZyh2YWx1ZSkKICB9CiAgY29uc3QgcGFkID0gbnVtYmVyID0+IFN0cmluZyhudW1iZXIpLnBhZFN0YXJ0KDIsICcwJykKICByZXR1cm4gYCR7ZGF0ZS5nZXRGdWxsWWVhcigpfS0ke3BhZChkYXRlLmdldE1vbnRoKCkgKyAxKX0tJHtwYWQoZGF0ZS5nZXREYXRlKCkpfSAke3BhZChkYXRlLmdldEhvdXJzKCkpfToke3BhZChkYXRlLmdldE1pbnV0ZXMoKSl9OiR7cGFkKGRhdGUuZ2V0U2Vjb25kcygpKX1gCn0K
+import { randomBytes, scryptSync, timingSafeEqual } from 'node:crypto'
+
+const KEY_LENGTH = 64
+const SCRYPT_PREFIX = 'scrypt'
+
+/** 生成密码哈希：scrypt$<salt>$<hash> */
+export function hashPassword(password) {
+  const salt = randomBytes(16).toString('hex')
+  const hash = scryptSync(String(password), salt, KEY_LENGTH).toString('hex')
+  return `${SCRYPT_PREFIX}$${salt}$${hash}`
+}
+
+/** 校验密码，使用 timingSafeEqual 避免时序攻击 */
+export function verifyPassword(password, stored) {
+  const [scheme, salt, hash] = String(stored || '').split('$')
+  if (scheme !== SCRYPT_PREFIX || !salt || !hash) {
+    return false
+  }
+  const expected = Buffer.from(hash, 'hex')
+  const candidate = scryptSync(String(password), salt, KEY_LENGTH)
+  return expected.length === candidate.length && timingSafeEqual(expected, candidate)
+}
+
+/** 密码强度校验：6-32 位，不能全为空白 */
+export function validatePassword(password, label = '密码') {
+  const value = String(password ?? '')
+  if (value.length < 6 || value.length > 32) {
+    return `${label}长度需为 6-32 位`
+  }
+  if (!value.trim()) {
+    return `${label}不能全为空格`
+  }
+  return ''
+}
+
+/** 把 SQLite 字符串 / Postgres Date 统一格式化为 YYYY-MM-DD HH:mm:ss */
+export function formatDateTime(value) {
+  if (!value) {
+    return ''
+  }
+  const date = value instanceof Date ? value : new Date(value)
+  if (Number.isNaN(date.getTime())) {
+    return String(value)
+  }
+  const pad = number => String(number).padStart(2, '0')
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}:${pad(date.getSeconds())}`
+}

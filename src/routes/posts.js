@@ -1,1 +1,41 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBhbGwsIGdldCwgcnVuIH0gZnJvbSAnLi4vZGIuanMnCmltcG9ydCB7IG1hcFBvc3QgfSBmcm9tICcuLi9tYXBwZXJzLmpzJwppbXBvcnQgeyBCYWRSZXF1ZXN0RXJyb3IsIGNyZWF0ZWQsIGZhaWwsIG9rLCByZWFkSnNvbiB9IGZyb20gJy4uL3Jlc3BvbnNlLmpzJwoKZXhwb3J0IGZ1bmN0aW9uIHJlZ2lzdGVyUG9zdFJvdXRlcyhyb3V0ZXIpIHsKICByb3V0ZXIuZ2V0KCcvYXBpL3Bvc3RzJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgb2socmVzLCAoYXdhaXQgYWxsKCdTRUxFQ1QgKiBGUk9NIHBvc3RzIFdIRVJFIHVzZXJfaWQgPSA/IE9SREVSIEJZIGlkIEFTQycsIHVzZXIuaWQpKS5tYXAobWFwUG9zdCkpCiAgfSkKCiAgcm91dGVyLnBvc3QoJy9hcGkvcG9zdHMnLCBhc3luYyAocmVxLCByZXMpID0+IHsKICAgIGNvbnN0IHVzZXIgPSBhd2FpdCByZXNvbHZlVXNlcihyZXEpCiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb24ocmVxKQogICAgY29uc3QgdGV4dCA9IFN0cmluZyhib2R5LnRleHQgfHwgJycpLnRyaW0oKQogICAgaWYgKCF0ZXh0KSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+WKqOaAgeWGheWuueS4jeiDveS4uuepuicpCiAgICB9CiAgICBjb25zdCBpbWFnZXMgPSBBcnJheS5pc0FycmF5KGJvZHkuaW1hZ2VzKSA/IGJvZHkuaW1hZ2VzIDogW10KICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJ1bigKICAgICAgYElOU0VSVCBJTlRPIHBvc3RzICh1c2VyX2lkLCB0ZXh0LCBpbWFnZXMsIHRpbWUsIGxpa2VzLCBjb21tZW50cywgbGlrZWQpCiAgICAgICBWQUxVRVMgKD8sID8sID8sID8sIDAsIDAsIGZhbHNlKSBSRVRVUk5JTkcgaWRgLAogICAgICB1c2VyLmlkLAogICAgICB0ZXh0LAogICAgICBKU09OLnN0cmluZ2lmeShpbWFnZXMpLAogICAgICAn5Yia5YiaJywKICAgICkKICAgIGNyZWF0ZWQocmVzLCBtYXBQb3N0KGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSBwb3N0cyBXSEVSRSBpZCA9ID8nLCBOdW1iZXIocmVzdWx0Lmxhc3RJbnNlcnRSb3dpZCkpKSkKICB9KQoKICByb3V0ZXIucG9zdCgnL2FwaS9wb3N0cy86aWQvbGlrZScsIGFzeW5jIChyZXEsIHJlcywgeyBwYXJhbXMgfSkgPT4gewogICAgY29uc3QgdXNlciA9IGF3YWl0IHJlc29sdmVVc2VyKHJlcSkKICAgIGNvbnN0IHBvc3QgPSBhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gcG9zdHMgV0hFUkUgaWQgPSA/IEFORCB1c2VyX2lkID0gPycsIE51bWJlcihwYXJhbXMuaWQpLCB1c2VyLmlkKQogICAgaWYgKCFwb3N0KSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn5Yqo5oCB5LiN5a2Y5ZyoJykKICAgIH0KICAgIGNvbnN0IGxpa2VkID0gIXBvc3QubGlrZWQKICAgIGF3YWl0IHJ1bignVVBEQVRFIHBvc3RzIFNFVCBsaWtlZCA9ID8sIGxpa2VzID0gbGlrZXMgKyA/IFdIRVJFIGlkID0gPycsIGxpa2VkLCBsaWtlZCA/IDEgOiAtMSwgcG9zdC5pZCkKICAgIG9rKHJlcywgbWFwUG9zdChhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gcG9zdHMgV0hFUkUgaWQgPSA/JywgcG9zdC5pZCkpKQogIH0pCn0K
+import { resolveUser } from '../auth.js'
+import { all, get, run } from '../db.js'
+import { mapPost } from '../mappers.js'
+import { BadRequestError, created, fail, ok, readJson } from '../response.js'
+
+export function registerPostRoutes(router) {
+  router.get('/api/posts', async (req, res) => {
+    const user = await resolveUser(req)
+    ok(res, (await all('SELECT * FROM posts WHERE user_id = ? ORDER BY id ASC', user.id)).map(mapPost))
+  })
+
+  router.post('/api/posts', async (req, res) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    const text = String(body.text || '').trim()
+    if (!text) {
+      throw new BadRequestError('动态内容不能为空')
+    }
+    const images = Array.isArray(body.images) ? body.images : []
+    const result = await run(
+      `INSERT INTO posts (user_id, text, images, time, likes, comments, liked)
+       VALUES (?, ?, ?, ?, 0, 0, false) RETURNING id`,
+      user.id,
+      text,
+      JSON.stringify(images),
+      '刚刚',
+    )
+    created(res, mapPost(await get('SELECT * FROM posts WHERE id = ?', Number(result.lastInsertRowid))))
+  })
+
+  router.post('/api/posts/:id/like', async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const post = await get('SELECT * FROM posts WHERE id = ? AND user_id = ?', Number(params.id), user.id)
+    if (!post) {
+      return fail(res, 404, '动态不存在')
+    }
+    const liked = !post.liked
+    await run('UPDATE posts SET liked = ?, likes = likes + ? WHERE id = ?', liked, liked ? 1 : -1, post.id)
+    ok(res, mapPost(await get('SELECT * FROM posts WHERE id = ?', post.id)))
+  })
+}

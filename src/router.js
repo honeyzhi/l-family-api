@@ -1,1 +1,45 @@
-LyoqCiAqIOaegeeugOi3r+eUseWZqO+8muaUr+aMgSAvYXBpL2l0ZW1zLzppZCDlvaLlvI/nmoTliqjmgIHlj4LmlbDjgIIKICovCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVSb3V0ZXIoKSB7CiAgY29uc3Qgcm91dGVzID0gW10KCiAgZnVuY3Rpb24gYWRkKG1ldGhvZCwgcGF0dGVybiwgaGFuZGxlcikgewogICAgY29uc3Qga2V5cyA9IFtdCiAgICBjb25zdCBzb3VyY2UgPSBwYXR0ZXJuCiAgICAgIC5yZXBsYWNlKC9bLiorP14ke30oKXxbXF1cXF0vZywgJ1xcJCYnKQogICAgICAucmVwbGFjZSgvXFw/OihbQS1aYS16MC05X10rKS9nLCAoXywga2V5KSA9PiB7CiAgICAgICAga2V5cy5wdXNoKGtleSkKICAgICAgICByZXR1cm4gJyhbXi9dKyknCiAgICAgIH0pCiAgICByb3V0ZXMucHVzaCh7IG1ldGhvZCwgcmVnZXg6IG5ldyBSZWdFeHAoYF4ke3NvdXJjZX0vPyRgKSwga2V5cywgaGFuZGxlciB9KQogIH0KCiAgY29uc3Qgcm91dGVyID0gewogICAgZ2V0OiAocGF0dGVybiwgaGFuZGxlcikgPT4gYWRkKCdHRVQnLCBwYXR0ZXJuLCBoYW5kbGVyKSwKICAgIHBvc3Q6IChwYXR0ZXJuLCBoYW5kbGVyKSA9PiBhZGQoJ1BPU1QnLCBwYXR0ZXJuLCBoYW5kbGVyKSwKICAgIHB1dDogKHBhdHRlcm4sIGhhbmRsZXIpID0+IGFkZCgnUFVUJywgcGF0dGVybiwgaGFuZGxlciksCiAgICBwYXRjaDogKHBhdHRlcm4sIGhhbmRsZXIpID0+IGFkZCgnUEFUQ0gnLCBwYXR0ZXJuLCBoYW5kbGVyKSwKICAgIGRlbGV0ZTogKHBhdHRlcm4sIGhhbmRsZXIpID0+IGFkZCgnREVMRVRFJywgcGF0dGVybiwgaGFuZGxlciksCiAgICAvKiog6L+U5Zue5Yy56YWN55qEIGhhbmRsZXIg5LiO5Y+C5pWw77yb5pyq5Yy56YWN6L+U5ZueIG51bGwgKi8KICAgIG1hdGNoKG1ldGhvZCwgcGF0aG5hbWUpIHsKICAgICAgZm9yIChjb25zdCByb3V0ZSBvZiByb3V0ZXMpIHsKICAgICAgICBpZiAocm91dGUubWV0aG9kICE9PSBtZXRob2QpIHsKICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgfQogICAgICAgIGNvbnN0IG1hdGNoZWQgPSByb3V0ZS5yZWdleC5leGVjKHBhdGhuYW1lKQogICAgICAgIGlmICghbWF0Y2hlZCkgewogICAgICAgICAgY29udGludWUKICAgICAgICB9CiAgICAgICAgY29uc3QgcGFyYW1zID0ge30KICAgICAgICByb3V0ZS5rZXlzLmZvckVhY2goKGtleSwgaW5kZXgpID0+IHsKICAgICAgICAgIHBhcmFtc1trZXldID0gZGVjb2RlVVJJQ29tcG9uZW50KG1hdGNoZWRbaW5kZXggKyAxXSkKICAgICAgICB9KQogICAgICAgIHJldHVybiB7IGhhbmRsZXI6IHJvdXRlLmhhbmRsZXIsIHBhcmFtcyB9CiAgICAgIH0KICAgICAgcmV0dXJuIG51bGwKICAgIH0sCiAgfQoKICByZXR1cm4gcm91dGVyCn0K
+/**
+ * 极简路由器：支持 /api/items/:id 形式的动态参数。
+ */
+export function createRouter() {
+  const routes = []
+
+  function add(method, pattern, handler) {
+    const keys = []
+    const source = pattern
+      .replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      .replace(/\\?:([A-Za-z0-9_]+)/g, (_, key) => {
+        keys.push(key)
+        return '([^/]+)'
+      })
+    routes.push({ method, regex: new RegExp(`^${source}/?$`), keys, handler })
+  }
+
+  const router = {
+    get: (pattern, handler) => add('GET', pattern, handler),
+    post: (pattern, handler) => add('POST', pattern, handler),
+    put: (pattern, handler) => add('PUT', pattern, handler),
+    patch: (pattern, handler) => add('PATCH', pattern, handler),
+    delete: (pattern, handler) => add('DELETE', pattern, handler),
+    /** 返回匹配的 handler 与参数；未匹配返回 null */
+    match(method, pathname) {
+      for (const route of routes) {
+        if (route.method !== method) {
+          continue
+        }
+        const matched = route.regex.exec(pathname)
+        if (!matched) {
+          continue
+        }
+        const params = {}
+        route.keys.forEach((key, index) => {
+          params[key] = decodeURIComponent(matched[index + 1])
+        })
+        return { handler: route.handler, params }
+      }
+      return null
+    },
+  }
+
+  return router
+}

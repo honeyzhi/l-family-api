@@ -1,1 +1,162 @@
-aW1wb3J0IHsgY29weUZpbGVTeW5jLCBleGlzdHNTeW5jLCByZWFkRmlsZVN5bmMsIHJlbmFtZVN5bmMsIHVubGlua1N5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBqb2luIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgeyBEYXRhYmFzZVN5bmMgfSBmcm9tICdub2RlOnNxbGl0ZScKaW1wb3J0IHBnIGZyb20gJ3BnJwppbXBvcnQgeyBEQl9GSUxFIH0gZnJvbSAnLi4vc3JjL3BhdGhzLmpzJwoKLyoqCiAqIOaKiiBTdXBhYmFzZe+8iOS6keerr++8ieW9k+WJjeaVsOaNruWujOaVtOaLieWbnuacrOWcsCBTUUxpdGXvvIzkvr/kuo7mnKzmnLrmvJTnpLrml7bmjqXlj6Pmr6vnp5Lnuqflk43lupTjgIIKICog55So5rOV77yabm9kZSBzY3JpcHRzL3B1bGwtc3VwYWJhc2UuanMKICog6K+05piO77yaCiAqIC0g5YWI5oqK5LqR56uv5pWw5o2u5YaZ5YWl5Li05pe25paw5bqT77yM5oiQ5Yqf5ZCO5pu/5o2iIGRhdGEvbC1mYW1pbHkuZGLvvIzml6flupPlpIfku73kuLogbC1mYW1pbHkuZGIuYmFrLTzml7bpl7TmiLM+CiAqIC0g5LiN5L+u5pS55LqR56uv5pWw5o2u77yb5omn6KGM5YmN6K+35YWI5YGc5o6JIDMwMDAg56uv5Y+j55qEIEFQSSDov5vnqIsKICovCgpmdW5jdGlvbiByZWFkRW52VmFsdWUoa2V5KSB7CiAgaWYgKHByb2Nlc3MuZW52W2tleV0pIHsKICAgIHJldHVybiBwcm9jZXNzLmVudltrZXldCiAgfQogIGNvbnN0IGVudlBhdGggPSBqb2luKGltcG9ydC5tZXRhLmRpcm5hbWUsICcuLicsICcuZW52JykKICBpZiAoIWV4aXN0c1N5bmMoZW52UGF0aCkpIHsKICAgIHJldHVybiAnJwogIH0KICBjb25zdCByb3dzID0gcmVhZEZpbGVTeW5jKGVudlBhdGgsICd1dGY4Jykuc3BsaXQoL1xyP1xuLykKICAvLyDkvJjlhYjlj5bmnKrms6jph4rnmoTooYzvvJsuZW52IOmHjOiiq+azqOmHiuS/neeVmeeahOS6keerr+i/nuaOpeS4suS5n+iDveS9nOS4uuWbnumAgOadpea6kAogIGNvbnN0IGxpbmUgPSByb3dzLmZpbmQocm93ID0+IHJvdy50cmltKCkuc3RhcnRzV2l0aChgJHtrZXl9PWApKQogICAgfHwgcm93cy5maW5kKHJvdyA9PiByb3cudHJpbSgpLnJlcGxhY2UoL14jXHMqLywgJycpLnN0YXJ0c1dpdGgoYCR7a2V5fT1gKSkKICBpZiAoIWxpbmUpIHsKICAgIHJldHVybiAnJwogIH0KICBjb25zdCByYXcgPSBsaW5lLnRyaW0oKS5yZXBsYWNlKC9eI1xzKi8sICcnKQogIHJldHVybiByYXcuc2xpY2UocmF3LmluZGV4T2YoJz0nKSArIDEpLnRyaW0oKS5yZXBsYWNlKC9eWyciXXxbJyJdJC9nLCAnJykKfQoKY29uc3Qgc291cmNlVXJsID0gcmVhZEVudlZhbHVlKCdTVVBBQkFTRV9EQl9VUkwnKSB8fCByZWFkRW52VmFsdWUoJ0RBVEFCQVNFX1VSTCcpCmlmICghc291cmNlVXJsKSB7CiAgY29uc29sZS5lcnJvcign5rKh5pyJ5om+5YiwIFNVUEFCQVNFX0RCX1VSTO+8jOaXoOazleS7juS6keerr+aLieWPluaVsOaNricpCiAgcHJvY2Vzcy5leGl0KDEpCn0KCmNvbnN0IHN0YW1wID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpLnJlcGxhY2UoL1stOlRdL2csICcnKS5zbGljZSgwLCAxNCkKY29uc3QgdGVtcEZpbGUgPSBgJHtEQl9GSUxFfS5uZXctJHtzdGFtcH1gCmlmIChleGlzdHNTeW5jKHRlbXBGaWxlKSkgewogIHVubGlua1N5bmModGVtcEZpbGUpCn0KCi8vIDEuIOWcqOS4tOaXtuaWh+S7tuS4reaMiSBzY2hlbWEuc3FsIOW7uuihqApjb25zdCBzcWxpdGUgPSBuZXcgRGF0YWJhc2VTeW5jKHRlbXBGaWxlKQpzcWxpdGUuZXhlYygnUFJBR01BIGZvcmVpZ25fa2V5cyA9IE9GRjsnKQpzcWxpdGUuZXhlYyhyZWFkRmlsZVN5bmMoam9pbihpbXBvcnQubWV0YS5kaXJuYW1lLCAnLi4nLCAnc3JjJywgJ3NjaGVtYS5zcWwnKSwgJ3V0ZjgnKSkKCi8vIDIuIOivu+S6keerr+aVsOaNrgpjb25zdCBwb29sID0gbmV3IHBnLlBvb2woeyBjb25uZWN0aW9uU3RyaW5nOiBzb3VyY2VVcmwsIHN0YXRlbWVudF90aW1lb3V0OiA2MDAwMCB9KQpjb25zdCBwZ1RhYmxlcyA9IG5ldyBTZXQoKGF3YWl0IHBvb2wucXVlcnkoCiAgYFNFTEVDVCB0YWJsZV9uYW1lIEZST00gaW5mb3JtYXRpb25fc2NoZW1hLnRhYmxlcwogICBXSEVSRSB0YWJsZV9zY2hlbWEgPSAncHVibGljJyBBTkQgdGFibGVfdHlwZSA9ICdCQVNFIFRBQkxFJ2AsCikpLnJvd3MubWFwKHJvdyA9PiByb3cudGFibGVfbmFtZSkpCgpjb25zdCBzcWxpdGVUYWJsZXMgPSBzcWxpdGUKICAucHJlcGFyZShgU0VMRUNUIG5hbWUgRlJPTSBzcWxpdGVfbWFzdGVyIFdIRVJFIHR5cGUgPSAndGFibGUnIEFORCBuYW1lIE5PVCBMSUtFICdzcWxpdGVfJSdgKQogIC5hbGwoKQogIC5tYXAocm93ID0+IHJvdy5uYW1lKQoKLy8g5oyJ5aSW6ZSu5L6d6LWW6aG65bqP5aSN5Yi2CmNvbnN0IE9SREVSID0gWwogICd1c2VycycsCiAgJ2NhcmRfY2F0YWxvZycsCiAgJ2NhdGVnb3JpZXMnLAogICdhZG1pbl91c2VycycsCiAgJ2FkbWluX3JvbGVzJywKICAnYWRtaW5fbWVudXMnLAogICdzZXNzaW9ucycsCiAgJ2l0ZW1zJywKICAnaXRlbV93YW50cycsCiAgJ3NvbGRfaXRlbXMnLAogICdhcmNoaXZlX2NhcmRzJywKICAnb3JkZXJzJywKICAnYWRkcmVzc2VzJywKICAnY2hhdF90aHJlYWRzJywKICAnY2hhdF9tZXNzYWdlcycsCiAgJ3NlYXJjaF9oaXN0b3J5JywKICAnYnJvd3NlX2hpc3RvcnknLAogICdwb3N0cycsCiAgJ3Jldmlld3MnLAogICdhZG1pbl91c2VyX3JvbGVzJywKICAnYWRtaW5fcm9sZV9tZW51cycsCiAgJ2FkbWluX3Nlc3Npb25zJywKICAnYWRtaW5fYXVkaXRfbG9ncycsCiAgJ3JlcG9ydHMnLApdCgpmdW5jdGlvbiBiaW5kYWJsZSh2YWx1ZSkgewogIGlmICh2YWx1ZSA9PT0gbnVsbCB8fCB2YWx1ZSA9PT0gdW5kZWZpbmVkKSB7CiAgICByZXR1cm4gbnVsbAogIH0KICBpZiAodHlwZW9mIHZhbHVlID09PSAnYm9vbGVhbicpIHsKICAgIHJldHVybiB2YWx1ZSA/IDEgOiAwCiAgfQogIGlmICh2YWx1ZSBpbnN0YW5jZW9mIERhdGUpIHsKICAgIHJldHVybiB2YWx1ZS50b0lTT1N0cmluZygpCiAgfQogIGlmICh0eXBlb2YgdmFsdWUgPT09ICdvYmplY3QnICYmICFCdWZmZXIuaXNCdWZmZXIodmFsdWUpKSB7CiAgICByZXR1cm4gSlNPTi5zdHJpbmdpZnkodmFsdWUpCiAgfQogIGlmICh0eXBlb2YgdmFsdWUgPT09ICdiaWdpbnQnKSB7CiAgICByZXR1cm4gTnVtYmVyKHZhbHVlKQogIH0KICByZXR1cm4gdmFsdWUKfQoKbGV0IGNvcGllZFRvdGFsID0gMApmb3IgKGNvbnN0IHRhYmxlIG9mIE9SREVSKSB7CiAgaWYgKCFzcWxpdGVUYWJsZXMuaW5jbHVkZXModGFibGUpIHx8ICFwZ1RhYmxlcy5oYXModGFibGUpKSB7CiAgICBjb250aW51ZQogIH0KICBjb25zdCBzcWxpdGVDb2x1bW5zID0gbmV3IFNldChzcWxpdGUucHJlcGFyZShgUFJBR01BIHRhYmxlX2luZm8oIiR7dGFibGV9IilgKS5hbGwoKS5tYXAoY29sID0+IGNvbC5uYW1lKSkKICBjb25zdCB7IHJvd3MgfSA9IGF3YWl0IHBvb2wucXVlcnkoYFNFTEVDVCAqIEZST00gIiR7dGFibGV9ImApCiAgaWYgKCFyb3dzLmxlbmd0aCkgewogICAgY29uc29sZS5sb2coYCR7dGFibGV9OiAwIOihjGApCiAgICBjb250aW51ZQogIH0KICBjb25zdCBjb2x1bW5zID0gT2JqZWN0LmtleXMocm93c1swXSkuZmlsdGVyKG5hbWUgPT4gc3FsaXRlQ29sdW1ucy5oYXMobmFtZSkpCiAgaWYgKCFjb2x1bW5zLmxlbmd0aCkgewogICAgY29uc29sZS53YXJuKGAke3RhYmxlfTog5rKh5pyJ5Y+v5aSN5Yi255qE5ZCM5ZCN5YiX77yM6Lez6L+HYCkKICAgIGNvbnRpbnVlCiAgfQogIGNvbnN0IGNvbHVtblNxbCA9IGNvbHVtbnMubWFwKG5hbWUgPT4gYCIke25hbWV9ImApLmpvaW4oJywgJykKICBjb25zdCBwbGFjZWhvbGRlcnMgPSBjb2x1bW5zLm1hcCgoKSA9PiAnPycpLmpvaW4oJywgJykKICBjb25zdCBpbnNlcnQgPSBzcWxpdGUucHJlcGFyZShgSU5TRVJUIE9SIFJFUExBQ0UgSU5UTyAiJHt0YWJsZX0iICgke2NvbHVtblNxbH0pIFZBTFVFUyAoJHtwbGFjZWhvbGRlcnN9KWApCiAgc3FsaXRlLmV4ZWMoJ0JFR0lOJykKICB0cnkgewogICAgZm9yIChjb25zdCByb3cgb2Ygcm93cykgewogICAgICBpbnNlcnQucnVuKC4uLmNvbHVtbnMubWFwKG5hbWUgPT4gYmluZGFibGUocm93W25hbWVdKSkpCiAgICB9CiAgICBzcWxpdGUuZXhlYygnQ09NTUlUJykKICB9CiAgY2F0Y2ggKGVycm9yKSB7CiAgICBzcWxpdGUuZXhlYygnUk9MTEJBQ0snKQogICAgdGhyb3cgZXJyb3IKICB9CiAgY29waWVkVG90YWwgKz0gcm93cy5sZW5ndGgKICBjb25zb2xlLmxvZyhgJHt0YWJsZX06ICR7cm93cy5sZW5ndGh9IOihjGApCn0KCnNxbGl0ZS5jbG9zZSgpCmF3YWl0IHBvb2wuZW5kKCkKCi8vIDMuIOabv+aNouacrOWcsOW6k++8muaXp+W6k+aUueWQjeWkh+S7ve+8jOaWsOW6k+i9rOatowppZiAoZXhpc3RzU3luYyhEQl9GSUxFKSkgewogIGNvbnN0IGJhY2t1cCA9IGAke0RCX0ZJTEV9LmJhay0ke3N0YW1wfWAKICBpZiAoIWV4aXN0c1N5bmMoYmFja3VwKSkgewogICAgY29weUZpbGVTeW5jKERCX0ZJTEUsIGJhY2t1cCkKICB9CiAgZm9yIChjb25zdCBzdWZmaXggb2YgWycnLCAnLXdhbCcsICctc2htJ10pIHsKICAgIGNvbnN0IGZpbGUgPSBgJHtEQl9GSUxFfSR7c3VmZml4fWAKICAgIGlmIChleGlzdHNTeW5jKGZpbGUpKSB7CiAgICAgIHJlbmFtZVN5bmMoZmlsZSwgYCR7ZmlsZX0ub2xkLSR7c3RhbXB9YCkKICAgIH0KICB9CiAgY29uc29sZS5sb2coJ+W3suWkh+S7veaXp+acrOWcsOW6k++8micsIGJhY2t1cCkKfQpyZW5hbWVTeW5jKHRlbXBGaWxlLCBEQl9GSUxFKQpjb25zb2xlLmxvZyhg5a6M5oiQ77yM5YWx5aSN5Yi2ICR7Y29waWVkVG90YWx9IOihjOaVsOaNruWIsOacrOWcsCBTUUxpdGXvvJoke0RCX0ZJTEV9YCkK
+import { copyFileSync, existsSync, readFileSync, renameSync, unlinkSync } from 'node:fs'
+import { join } from 'node:path'
+import { DatabaseSync } from 'node:sqlite'
+import pg from 'pg'
+import { DB_FILE } from '../src/paths.js'
+
+/**
+ * 把 Supabase（云端）当前数据完整拉回本地 SQLite，便于本机演示时接口毫秒级响应。
+ * 用法：node scripts/pull-supabase.js
+ * 说明：
+ * - 先把云端数据写入临时新库，成功后替换 data/l-family.db，旧库备份为 l-family.db.bak-<时间戳>
+ * - 不修改云端数据；执行前请先停掉 3000 端口的 API 进程
+ */
+
+function readEnvValue(key) {
+  if (process.env[key]) {
+    return process.env[key]
+  }
+  const envPath = join(import.meta.dirname, '..', '.env')
+  if (!existsSync(envPath)) {
+    return ''
+  }
+  const rows = readFileSync(envPath, 'utf8').split(/\r?\n/)
+  // 优先取未注释的行；.env 里被注释保留的云端连接串也能作为回退来源
+  const line = rows.find(row => row.trim().startsWith(`${key}=`))
+    || rows.find(row => row.trim().replace(/^#\s*/, '').startsWith(`${key}=`))
+  if (!line) {
+    return ''
+  }
+  const raw = line.trim().replace(/^#\s*/, '')
+  return raw.slice(raw.indexOf('=') + 1).trim().replace(/^['"]|['"]$/g, '')
+}
+
+const sourceUrl = readEnvValue('SUPABASE_DB_URL') || readEnvValue('DATABASE_URL')
+if (!sourceUrl) {
+  console.error('没有找到 SUPABASE_DB_URL，无法从云端拉取数据')
+  process.exit(1)
+}
+
+const stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14)
+const tempFile = `${DB_FILE}.new-${stamp}`
+if (existsSync(tempFile)) {
+  unlinkSync(tempFile)
+}
+
+// 1. 在临时文件中按 schema.sql 建表
+const sqlite = new DatabaseSync(tempFile)
+sqlite.exec('PRAGMA foreign_keys = OFF;')
+sqlite.exec(readFileSync(join(import.meta.dirname, '..', 'src', 'schema.sql'), 'utf8'))
+
+// 2. 读云端数据
+const pool = new pg.Pool({ connectionString: sourceUrl, statement_timeout: 60000 })
+const pgTables = new Set((await pool.query(
+  `SELECT table_name FROM information_schema.tables
+   WHERE table_schema = 'public' AND table_type = 'BASE TABLE'`,
+)).rows.map(row => row.table_name))
+
+const sqliteTables = sqlite
+  .prepare(`SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'`)
+  .all()
+  .map(row => row.name)
+
+// 按外键依赖顺序复制
+const ORDER = [
+  'users',
+  'card_catalog',
+  'categories',
+  'admin_users',
+  'admin_roles',
+  'admin_menus',
+  'sessions',
+  'items',
+  'item_wants',
+  'sold_items',
+  'archive_cards',
+  'orders',
+  'addresses',
+  'chat_threads',
+  'chat_messages',
+  'search_history',
+  'browse_history',
+  'posts',
+  'reviews',
+  'admin_user_roles',
+  'admin_role_menus',
+  'admin_sessions',
+  'admin_audit_logs',
+  'reports',
+]
+
+function bindable(value) {
+  if (value === null || value === undefined) {
+    return null
+  }
+  if (typeof value === 'boolean') {
+    return value ? 1 : 0
+  }
+  if (value instanceof Date) {
+    return value.toISOString()
+  }
+  if (typeof value === 'object' && !Buffer.isBuffer(value)) {
+    return JSON.stringify(value)
+  }
+  if (typeof value === 'bigint') {
+    return Number(value)
+  }
+  return value
+}
+
+let copiedTotal = 0
+for (const table of ORDER) {
+  if (!sqliteTables.includes(table) || !pgTables.has(table)) {
+    continue
+  }
+  const sqliteColumns = new Set(sqlite.prepare(`PRAGMA table_info("${table}")`).all().map(col => col.name))
+  const { rows } = await pool.query(`SELECT * FROM "${table}"`)
+  if (!rows.length) {
+    console.log(`${table}: 0 行`)
+    continue
+  }
+  const columns = Object.keys(rows[0]).filter(name => sqliteColumns.has(name))
+  if (!columns.length) {
+    console.warn(`${table}: 没有可复制的同名列，跳过`)
+    continue
+  }
+  const columnSql = columns.map(name => `"${name}"`).join(', ')
+  const placeholders = columns.map(() => '?').join(', ')
+  const insert = sqlite.prepare(`INSERT OR REPLACE INTO "${table}" (${columnSql}) VALUES (${placeholders})`)
+  sqlite.exec('BEGIN')
+  try {
+    for (const row of rows) {
+      insert.run(...columns.map(name => bindable(row[name])))
+    }
+    sqlite.exec('COMMIT')
+  }
+  catch (error) {
+    sqlite.exec('ROLLBACK')
+    throw error
+  }
+  copiedTotal += rows.length
+  console.log(`${table}: ${rows.length} 行`)
+}
+
+sqlite.close()
+await pool.end()
+
+// 3. 替换本地库：旧库改名备份，新库转正
+if (existsSync(DB_FILE)) {
+  const backup = `${DB_FILE}.bak-${stamp}`
+  if (!existsSync(backup)) {
+    copyFileSync(DB_FILE, backup)
+  }
+  for (const suffix of ['', '-wal', '-shm']) {
+    const file = `${DB_FILE}${suffix}`
+    if (existsSync(file)) {
+      renameSync(file, `${file}.old-${stamp}`)
+    }
+  }
+  console.log('已备份旧本地库：', backup)
+}
+renameSync(tempFile, DB_FILE)
+console.log(`完成，共复制 ${copiedTotal} 行数据到本地 SQLite：${DB_FILE}`)

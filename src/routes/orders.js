@@ -1,1 +1,174 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBhbGwsIGdldCwgcnVuLCB0cmFuc2FjdGlvbiB9IGZyb20gJy4uL2RiLmpzJwppbXBvcnQgeyBtYXBPcmRlciwgbWFwUmV2aWV3IH0gZnJvbSAnLi4vbWFwcGVycy5qcycKaW1wb3J0IHsgQmFkUmVxdWVzdEVycm9yLCBDb25mbGljdEVycm9yLCBjcmVhdGVkLCBmYWlsLCBvaywgcmVhZEpzb24sIHJlcXVpcmVGaWVsZHMgfSBmcm9tICcuLi9yZXNwb25zZS5qcycKCmNvbnN0IFNUQVRVU0VTID0gWyflvoXku5jmrL4nLCAn5b6F5Y+R6LSnJywgJ+W+heaUtui0pycsICflvoXor4Tku7cnLCAn6YCA5qy+5LitJywgJ+W3suWujOaIkCcsICflt7Llj5bmtognXQoKZXhwb3J0IGZ1bmN0aW9uIHJlZ2lzdGVyT3JkZXJSb3V0ZXMocm91dGVyKSB7CiAgcm91dGVyLmdldCgnL2FwaS9vcmRlcnMnLCBhc3luYyAocmVxLCByZXMsIHsgdXJsIH0pID0+IHsKICAgIGNvbnN0IHVzZXIgPSBhd2FpdCByZXNvbHZlVXNlcihyZXEpCiAgICBjb25zdCBwYXJhbXMgPSBbdXNlci5pZF0KICAgIGxldCBzcWwgPSAnU0VMRUNUICogRlJPTSBvcmRlcnMgV0hFUkUgYnV5ZXJfaWQgPSA/JwogICAgY29uc3Qgc3RhdHVzID0gdXJsLnNlYXJjaFBhcmFtcy5nZXQoJ3N0YXR1cycpCiAgICBpZiAoc3RhdHVzICYmIHN0YXR1cyAhPT0gJ+WFqOmDqCcpIHsKICAgICAgc3FsICs9ICcgQU5EIHN0YXR1cyA9ID8nCiAgICAgIHBhcmFtcy5wdXNoKHN0YXR1cykKICAgIH0KICAgIHNxbCArPSAnIE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQywgaWQgREVTQycKICAgIG9rKHJlcywgKGF3YWl0IGFsbChzcWwsIC4uLnBhcmFtcykpLm1hcChtYXBPcmRlcikpCiAgfSkKCiAgcm91dGVyLmdldCgnL2FwaS9vcmRlcnMvOmlkJywgYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3Qgcm93ID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIG9yZGVycyBXSEVSRSBpZCA9ID8gQU5EIGJ1eWVyX2lkID0gPycsIHBhcmFtcy5pZCwgdXNlci5pZCkKICAgIGlmICghcm93KSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn6K6i5Y2V5LiN5a2Y5ZyoJykKICAgIH0KICAgIG9rKHJlcywgbWFwT3JkZXIocm93KSkKICB9KQoKICAvLyDkuIvljZXvvJrlhbPogZTllYblk4Hml7blnKjlkIzkuIDkuovliqHlhoXplIHplIDllK7nirbmgIHlubblhpnlhaUgc29sZF9pdGVtcwogIHJvdXRlci5wb3N0KCcvYXBpL29yZGVycycsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgY29uc3QgdXNlciA9IGF3YWl0IHJlc29sdmVVc2VyKHJlcSkKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCBpdGVtSWQgPSBib2R5Lml0ZW1JZCAhPT0gdW5kZWZpbmVkICYmIGJvZHkuaXRlbUlkICE9PSBudWxsICYmIGJvZHkuaXRlbUlkICE9PSAnJwogICAgICA/IE51bWJlcihib2R5Lml0ZW1JZCkKICAgICAgOiBudWxsCiAgICBpZiAoIWl0ZW1JZCkgewogICAgICByZXF1aXJlRmllbGRzKGJvZHksIFsndGl0bGUnLCAncHJpY2UnLCAnc2VsbGVyJ10pCiAgICB9CiAgICBjb25zdCBpZCA9IGBvJHtEYXRlLm5vdygpfSR7TWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogMTAwMCl9YAoKICAgIGF3YWl0IHRyYW5zYWN0aW9uKGFzeW5jICgpID0+IHsKICAgICAgbGV0IGl0ZW0gPSBudWxsCiAgICAgIGlmIChpdGVtSWQpIHsKICAgICAgICBpdGVtID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIGl0ZW1zIFdIRVJFIGlkID0gPycsIGl0ZW1JZCkKICAgICAgICBpZiAoIWl0ZW0gfHwgaXRlbS5zdGF0dXMgIT09ICdvbnNhbGUnKSB7CiAgICAgICAgICB0aHJvdyBuZXcgQ29uZmxpY3RFcnJvcign5ZWG5ZOB5LiN5a2Y5Zyo5oiW5bey5ZSu5Ye6JykKICAgICAgICB9CiAgICAgICAgY29uc3Qgc29sZCA9IGF3YWl0IHJ1bignVVBEQVRFIGl0ZW1zIFNFVCBzdGF0dXMgPSBcJ3NvbGRcJyBXSEVSRSBpZCA9ID8gQU5EIHN0YXR1cyA9IFwnb25zYWxlXCcnLCBpdGVtSWQpCiAgICAgICAgaWYgKCFzb2xkLmNoYW5nZXMpIHsKICAgICAgICAgIHRocm93IG5ldyBDb25mbGljdEVycm9yKCfllYblk4HkuI3lrZjlnKjmiJblt7LllK7lh7onKQogICAgICAgIH0KICAgICAgICBhd2FpdCBydW4oCiAgICAgICAgICBgSU5TRVJUIElOVE8gc29sZF9pdGVtcyAob3duZXJfaWQsIHRpdGxlLCBjYXQsIHByaWNlLCBzZWxsZXIsIGltZykKICAgICAgICAgICBWQUxVRVMgKD8sID8sID8sID8sID8sID8pYCwKICAgICAgICAgIGl0ZW0ub3duZXJfaWQsCiAgICAgICAgICBpdGVtLnRpdGxlLAogICAgICAgICAgaXRlbS5jYXQsCiAgICAgICAgICBpdGVtLnByaWNlLAogICAgICAgICAgaXRlbS5zZWxsZXIsCiAgICAgICAgICBpdGVtLmltZywKICAgICAgICApCiAgICAgIH0KICAgICAgY29uc3QgcHJpY2UgPSBOdW1iZXIoYm9keS5wcmljZSA/PyBpdGVtPy5wcmljZSA/PyAwKQogICAgICBpZiAoIU51bWJlci5pc0Zpbml0ZShwcmljZSkgfHwgcHJpY2UgPCAwKSB7CiAgICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6K6i5Y2V6YeR6aKd5b+F6aG75piv6Z2e6LSf5pWw5a2XJykKICAgICAgfQogICAgICBhd2FpdCBydW4oCiAgICAgICAgYElOU0VSVCBJTlRPIG9yZGVycyAoaWQsIGJ1eWVyX2lkLCBpdGVtX2lkLCB0aXRsZSwgcHJpY2UsIHN0YXR1cywgc2VsbGVyLCBpbWcsIGFjdGlvbikKICAgICAgICAgVkFMVUVTICg/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/KWAsCiAgICAgICAgaWQsCiAgICAgICAgdXNlci5pZCwKICAgICAgICBpdGVtSWQsCiAgICAgICAgU3RyaW5nKGJvZHkudGl0bGUgPz8gaXRlbT8udGl0bGUgPz8gJycpLAogICAgICAgIHByaWNlLAogICAgICAgIFN0cmluZyhib2R5LnN0YXR1cyB8fCAn5b6F5Y+R6LSnJyksCiAgICAgICAgU3RyaW5nKGJvZHkuc2VsbGVyID8/IGl0ZW0/LnNlbGxlciA/PyAnJyksCiAgICAgICAgU3RyaW5nKGJvZHkuaW1nID8/IGl0ZW0/LmltZyA/PyAnJyksCiAgICAgICAgU3RyaW5nKGJvZHkuYWN0aW9uIHx8ICfmj5DphpLlj5HotKcnKSwKICAgICAgKQogICAgfSkKICAgIGNyZWF0ZWQocmVzLCBtYXBPcmRlcihhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gb3JkZXJzIFdIRVJFIGlkID0gPycsIGlkKSkpCiAgfSkKCiAgLy8g5pu05paw6K6i5Y2V54q25oCBIC8g5pON5L2c5oyJ6ZKu77yIUEFUQ0gg5LuFIEg1IOWPr+eUqO+8jOWQjOaXtuaPkOS+myBQVVQg5YW85a655bCP56iL5bqP77yJCiAgY29uc3QgdXBkYXRlT3JkZXIgPSBhc3luYyAocmVxLCByZXMsIHsgcGFyYW1zIH0pID0+IHsKICAgIGNvbnN0IHVzZXIgPSBhd2FpdCByZXNvbHZlVXNlcihyZXEpCiAgICBjb25zdCBleGlzdGluZyA9IGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSBvcmRlcnMgV0hFUkUgaWQgPSA/IEFORCBidXllcl9pZCA9ID8nLCBwYXJhbXMuaWQsIHVzZXIuaWQpCiAgICBpZiAoIWV4aXN0aW5nKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn6K6i5Y2V5LiN5a2Y5ZyoJykKICAgIH0KICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCB1cGRhdGVzID0gW10KICAgIGNvbnN0IHZhbHVlcyA9IFtdCgogICAgaWYgKGJvZHkuc3RhdHVzICE9PSB1bmRlZmluZWQpIHsKICAgICAgY29uc3Qgc3RhdHVzID0gU3RyaW5nKGJvZHkuc3RhdHVzKQogICAgICBpZiAoIVNUQVRVU0VTLmluY2x1ZGVzKHN0YXR1cykpIHsKICAgICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKGDorqLljZXnirbmgIHlv4XpobvmmK/vvJoke1NUQVRVU0VTLmpvaW4oJyAvICcpfWApCiAgICAgIH0KICAgICAgdXBkYXRlcy5wdXNoKCdzdGF0dXMgPSA/JykKICAgICAgdmFsdWVzLnB1c2goc3RhdHVzKQogICAgfQogICAgaWYgKGJvZHkuYWN0aW9uICE9PSB1bmRlZmluZWQpIHsKICAgICAgdXBkYXRlcy5wdXNoKCdhY3Rpb24gPSA/JykKICAgICAgdmFsdWVzLnB1c2goU3RyaW5nKGJvZHkuYWN0aW9uKSkKICAgIH0KICAgIGlmIChib2R5LnJhdGluZyAhPT0gdW5kZWZpbmVkKSB7CiAgICAgIGNvbnN0IHJhdGluZyA9IE51bWJlcihib2R5LnJhdGluZykKICAgICAgaWYgKCFOdW1iZXIuaXNJbnRlZ2VyKHJhdGluZykgfHwgcmF0aW5nIDwgMSB8fCByYXRpbmcgPiA1KSB7CiAgICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6K+E5YiG5b+F6aG75pivIDEtNSDnmoTmlbTmlbAnKQogICAgICB9CiAgICAgIHVwZGF0ZXMucHVzaCgncmF0aW5nID0gPycpCiAgICAgIHZhbHVlcy5wdXNoKHJhdGluZykKICAgIH0KICAgIGlmIChib2R5LnJldmlldyAhPT0gdW5kZWZpbmVkKSB7CiAgICAgIHVwZGF0ZXMucHVzaCgncmV2aWV3ID0gPycpCiAgICAgIHZhbHVlcy5wdXNoKFN0cmluZyhib2R5LnJldmlldykpCiAgICB9CiAgICBpZiAoYm9keS5hbm9ueW1vdXMgIT09IHVuZGVmaW5lZCkgewogICAgICB1cGRhdGVzLnB1c2goJ2Fub255bW91cyA9ID8nKQogICAgICB2YWx1ZXMucHVzaChCb29sZWFuKGJvZHkuYW5vbnltb3VzKSkKICAgIH0KICAgIGlmICghdXBkYXRlcy5sZW5ndGgpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5rKh5pyJ6ZyA6KaB5pu05paw55qE5a2X5q61JykKICAgIH0KCiAgICBhd2FpdCBydW4oYFVQREFURSBvcmRlcnMgU0VUICR7dXBkYXRlcy5qb2luKCcsICcpfSBXSEVSRSBpZCA9ID9gLCAuLi52YWx1ZXMsIHBhcmFtcy5pZCkKICAgIG9rKHJlcywgbWFwT3JkZXIoYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIG9yZGVycyBXSEVSRSBpZCA9ID8nLCBwYXJhbXMuaWQpKSkKICB9CiAgcm91dGVyLnBhdGNoKCcvYXBpL29yZGVycy86aWQnLCB1cGRhdGVPcmRlcikKICByb3V0ZXIucHV0KCcvYXBpL29yZGVycy86aWQnLCB1cGRhdGVPcmRlcikKCiAgLy8g6K+E5Lu36K6i5Y2V77ya5YaZ6K+E5Lu3ICsg5a6M5oiQ6K6i5Y2VCiAgcm91dGVyLnBvc3QoJy9hcGkvb3JkZXJzLzppZC9yZXZpZXcnLCBhc3luYyAocmVxLCByZXMsIHsgcGFyYW1zIH0pID0+IHsKICAgIGNvbnN0IHVzZXIgPSBhd2FpdCByZXNvbHZlVXNlcihyZXEpCiAgICBjb25zdCBvcmRlciA9IGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSBvcmRlcnMgV0hFUkUgaWQgPSA/IEFORCBidXllcl9pZCA9ID8nLCBwYXJhbXMuaWQsIHVzZXIuaWQpCiAgICBpZiAoIW9yZGVyKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn6K6i5Y2V5LiN5a2Y5ZyoJykKICAgIH0KICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCByYXRpbmcgPSBOdW1iZXIoYm9keS5yYXRpbmcpCiAgICBpZiAoIU51bWJlci5pc0ludGVnZXIocmF0aW5nKSB8fCByYXRpbmcgPCAxIHx8IHJhdGluZyA+IDUpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6K+E5YiG5b+F6aG75pivIDEtNSDnmoTmlbTmlbAnKQogICAgfQogICAgY29uc3QgdGV4dCA9IFN0cmluZyhib2R5LmNvbnRlbnQgPz8gYm9keS50ZXh0ID8/ICcnKS50cmltKCkKICAgIGNvbnN0IGFub255bW91cyA9IEJvb2xlYW4oYm9keS5hbm9ueW1vdXMpCgogICAgYXdhaXQgcnVuKAogICAgICBgVVBEQVRFIG9yZGVycyBTRVQgc3RhdHVzID0gJ+W3suWujOaIkCcsIGFjdGlvbiA9ICflt7LlrozmiJAnLCByYXRpbmcgPSA/LCByZXZpZXcgPSA/LCBhbm9ueW1vdXMgPSA/IFdIRVJFIGlkID0gP2AsCiAgICAgIHJhdGluZywKICAgICAgdGV4dCwKICAgICAgYW5vbnltb3VzLAogICAgICBwYXJhbXMuaWQsCiAgICApCiAgICBjb25zdCByZXZpZXdSZXMgPSBhd2FpdCBydW4oCiAgICAgIGBJTlNFUlQgSU5UTyByZXZpZXdzICh1c2VyX2lkLCBvcmRlcl9pZCwgcmF0aW5nLCB0ZXh0LCB0aW1lLCBpdGVtLCBhbm9ueW1vdXMpCiAgICAgICBWQUxVRVMgKD8sID8sID8sID8sID8sID8sID8pIFJFVFVSTklORyBpZGAsCiAgICAgIHVzZXIuaWQsCiAgICAgIHBhcmFtcy5pZCwKICAgICAgcmF0aW5nLAogICAgICB0ZXh0LAogICAgICAn5Yia5YiaJywKICAgICAgb3JkZXIudGl0bGUsCiAgICAgIGFub255bW91cywKICAgICkKICAgIGNvbnN0IHJldmlldyA9IGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSByZXZpZXdzIFdIRVJFIGlkID0gPycsIE51bWJlcihyZXZpZXdSZXMubGFzdEluc2VydFJvd2lkKSkKICAgIG9rKHJlcywgewogICAgICBvcmRlcjogbWFwT3JkZXIoYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIG9yZGVycyBXSEVSRSBpZCA9ID8nLCBwYXJhbXMuaWQpKSwKICAgICAgcmV2aWV3OiBtYXBSZXZpZXcocmV2aWV3KSwKICAgIH0pCiAgfSkKfQo=
+import { resolveUser } from '../auth.js'
+import { all, get, run, transaction } from '../db.js'
+import { mapOrder, mapReview } from '../mappers.js'
+import { BadRequestError, ConflictError, created, fail, ok, readJson, requireFields } from '../response.js'
+
+const STATUSES = ['待付款', '待发货', '待收货', '待评价', '退款中', '已完成', '已取消']
+
+export function registerOrderRoutes(router) {
+  router.get('/api/orders', async (req, res, { url }) => {
+    const user = await resolveUser(req)
+    const params = [user.id]
+    let sql = 'SELECT * FROM orders WHERE buyer_id = ?'
+    const status = url.searchParams.get('status')
+    if (status && status !== '全部') {
+      sql += ' AND status = ?'
+      params.push(status)
+    }
+    sql += ' ORDER BY created_at DESC, id DESC'
+    ok(res, (await all(sql, ...params)).map(mapOrder))
+  })
+
+  router.get('/api/orders/:id', async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const row = await get('SELECT * FROM orders WHERE id = ? AND buyer_id = ?', params.id, user.id)
+    if (!row) {
+      return fail(res, 404, '订单不存在')
+    }
+    ok(res, mapOrder(row))
+  })
+
+  // 下单：关联商品时在同一事务内锁销售状态并写入 sold_items
+  router.post('/api/orders', async (req, res) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    const itemId = body.itemId !== undefined && body.itemId !== null && body.itemId !== ''
+      ? Number(body.itemId)
+      : null
+    if (!itemId) {
+      requireFields(body, ['title', 'price', 'seller'])
+    }
+    const id = `o${Date.now()}${Math.floor(Math.random() * 1000)}`
+
+    await transaction(async () => {
+      let item = null
+      if (itemId) {
+        item = await get('SELECT * FROM items WHERE id = ?', itemId)
+        if (!item || item.status !== 'onsale') {
+          throw new ConflictError('商品不存在或已售出')
+        }
+        const sold = await run('UPDATE items SET status = \'sold\' WHERE id = ? AND status = \'onsale\'', itemId)
+        if (!sold.changes) {
+          throw new ConflictError('商品不存在或已售出')
+        }
+        await run(
+          `INSERT INTO sold_items (owner_id, title, cat, price, seller, img)
+           VALUES (?, ?, ?, ?, ?, ?)`,
+          item.owner_id,
+          item.title,
+          item.cat,
+          item.price,
+          item.seller,
+          item.img,
+        )
+      }
+      const price = Number(body.price ?? item?.price ?? 0)
+      if (!Number.isFinite(price) || price < 0) {
+        throw new BadRequestError('订单金额必须是非负数字')
+      }
+      await run(
+        `INSERT INTO orders (id, buyer_id, item_id, title, price, status, seller, img, action)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        id,
+        user.id,
+        itemId,
+        String(body.title ?? item?.title ?? ''),
+        price,
+        String(body.status || '待发货'),
+        String(body.seller ?? item?.seller ?? ''),
+        String(body.img ?? item?.img ?? ''),
+        String(body.action || '提醒发货'),
+      )
+    })
+    created(res, mapOrder(await get('SELECT * FROM orders WHERE id = ?', id)))
+  })
+
+  // 更新订单状态 / 操作按钮（PATCH 仅 H5 可用，同时提供 PUT 兼容小程序）
+  const updateOrder = async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const existing = await get('SELECT * FROM orders WHERE id = ? AND buyer_id = ?', params.id, user.id)
+    if (!existing) {
+      return fail(res, 404, '订单不存在')
+    }
+    const body = await readJson(req)
+    const updates = []
+    const values = []
+
+    if (body.status !== undefined) {
+      const status = String(body.status)
+      if (!STATUSES.includes(status)) {
+        throw new BadRequestError(`订单状态必须是：${STATUSES.join(' / ')}`)
+      }
+      updates.push('status = ?')
+      values.push(status)
+    }
+    if (body.action !== undefined) {
+      updates.push('action = ?')
+      values.push(String(body.action))
+    }
+    if (body.rating !== undefined) {
+      const rating = Number(body.rating)
+      if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
+        throw new BadRequestError('评分必须是 1-5 的整数')
+      }
+      updates.push('rating = ?')
+      values.push(rating)
+    }
+    if (body.review !== undefined) {
+      updates.push('review = ?')
+      values.push(String(body.review))
+    }
+    if (body.anonymous !== undefined) {
+      updates.push('anonymous = ?')
+      values.push(Boolean(body.anonymous))
+    }
+    if (!updates.length) {
+      throw new BadRequestError('没有需要更新的字段')
+    }
+
+    await run(`UPDATE orders SET ${updates.join(', ')} WHERE id = ?`, ...values, params.id)
+    ok(res, mapOrder(await get('SELECT * FROM orders WHERE id = ?', params.id)))
+  }
+  router.patch('/api/orders/:id', updateOrder)
+  router.put('/api/orders/:id', updateOrder)
+
+  // 评价订单：写评价 + 完成订单
+  router.post('/api/orders/:id/review', async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const order = await get('SELECT * FROM orders WHERE id = ? AND buyer_id = ?', params.id, user.id)
+    if (!order) {
+      return fail(res, 404, '订单不存在')
+    }
+    const body = await readJson(req)
+    const rating = Number(body.rating)
+    if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
+      throw new BadRequestError('评分必须是 1-5 的整数')
+    }
+    const text = String(body.content ?? body.text ?? '').trim()
+    const anonymous = Boolean(body.anonymous)
+
+    await run(
+      `UPDATE orders SET status = '已完成', action = '已完成', rating = ?, review = ?, anonymous = ? WHERE id = ?`,
+      rating,
+      text,
+      anonymous,
+      params.id,
+    )
+    const reviewRes = await run(
+      `INSERT INTO reviews (user_id, order_id, rating, text, time, item, anonymous)
+       VALUES (?, ?, ?, ?, ?, ?, ?) RETURNING id`,
+      user.id,
+      params.id,
+      rating,
+      text,
+      '刚刚',
+      order.title,
+      anonymous,
+    )
+    const review = await get('SELECT * FROM reviews WHERE id = ?', Number(reviewRes.lastInsertRowid))
+    ok(res, {
+      order: mapOrder(await get('SELECT * FROM orders WHERE id = ?', params.id)),
+      review: mapReview(review),
+    })
+  })
+}

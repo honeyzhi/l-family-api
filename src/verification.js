@@ -1,1 +1,39 @@
-aW1wb3J0IHsgaXNNYWlsQ29uZmlndXJlZCB9IGZyb20gJy4vbWFpbGVyLmpzJwoKLyoqIOacqumFjee9riBTTVRQIOaXtuS9v+eUqOeahOa8lOekuumqjOivgeegge+8iOacrOWcsCAvIOa1i+ivleeOr+Wig++8iSAqLwpleHBvcnQgY29uc3QgREVNT19DT0RFID0gJzg4ODY2NicKY29uc3QgVFRMX01TID0gNSAqIDYwICogMTAwMApjb25zdCBjb2RlcyA9IG5ldyBNYXAoKQoKLyoqIOeUn+aIkOW5tuiusOW9lemCrueusemqjOivgeegge+8m+acqumFjee9riBTTVRQIOaXtuebtOaOpei/lOWbnua8lOekuumqjOivgeeggSAqLwpleHBvcnQgZnVuY3Rpb24gaXNzdWVWZXJpZmljYXRpb25Db2RlKGVtYWlsKSB7CiAgY29uc3Qga2V5ID0gZW1haWwudHJpbSgpLnRvTG93ZXJDYXNlKCkKICBpZiAoIWlzTWFpbENvbmZpZ3VyZWQoKSkgewogICAgcmV0dXJuIERFTU9fQ09ERQogIH0KICBjb25zdCBjb2RlID0gU3RyaW5nKE1hdGguZmxvb3IoMTAwMDAwICsgTWF0aC5yYW5kb20oKSAqIDkwMDAwMCkpCiAgY29kZXMuc2V0KGtleSwgeyBjb2RlLCBleHBpcmVzQXQ6IERhdGUubm93KCkgKyBUVExfTVMgfSkKICByZXR1cm4gY29kZQp9CgovKiog5qCh6aqM6YKu566x6aqM6K+B56CB77yI55yf5a6e6aqM6K+B56CBIDUg5YiG6ZKf5YaF5pyJ5pWI5LiU5LiA5qyh5oCn5L2/55So77yb5pyq6YWN572uIFNNVFAg5pe25o6l5Y+X5ryU56S656CB77yJICovCmV4cG9ydCBmdW5jdGlvbiB2ZXJpZnlWZXJpZmljYXRpb25Db2RlKGVtYWlsLCBjb2RlKSB7CiAgY29uc3Qga2V5ID0gZW1haWwudHJpbSgpLnRvTG93ZXJDYXNlKCkKICBjb25zdCBpbnB1dCA9IFN0cmluZyhjb2RlIHx8ICcnKS50cmltKCkKICBjb25zdCBzYXZlZCA9IGNvZGVzLmdldChrZXkpCiAgaWYgKHNhdmVkICYmIHNhdmVkLmV4cGlyZXNBdCA+PSBEYXRlLm5vdygpICYmIHNhdmVkLmNvZGUgPT09IGlucHV0KSB7CiAgICBjb2Rlcy5kZWxldGUoa2V5KQogICAgcmV0dXJuIHRydWUKICB9CiAgaWYgKCFpc01haWxDb25maWd1cmVkKCkgJiYgaW5wdXQgPT09IERFTU9fQ09ERSkgewogICAgcmV0dXJuIHRydWUKICB9CiAgcmV0dXJuIGZhbHNlCn0KCi8qKiDpqozor4HnoIHplJnor6/mj5DnpLogKi8KZXhwb3J0IGZ1bmN0aW9uIGNvZGVFcnJvck1lc3NhZ2UoKSB7CiAgcmV0dXJuIGlzTWFpbENvbmZpZ3VyZWQoKQogICAgPyAn6YKu566x6aqM6K+B56CB6ZSZ6K+v5oiW5bey6L+H5pyf77yM6K+36YeN5paw6I635Y+WJwogICAgOiBg6YKu566x6aqM6K+B56CB6ZSZ6K+v77yI5ryU56S656CBICR7REVNT19DT0RFfe+8iWAKfQo=
+import { isMailConfigured } from './mailer.js'
+
+/** 未配置 SMTP 时使用的演示验证码（本地 / 测试环境） */
+export const DEMO_CODE = '888666'
+const TTL_MS = 5 * 60 * 1000
+const codes = new Map()
+
+/** 生成并记录邮箱验证码；未配置 SMTP 时直接返回演示验证码 */
+export function issueVerificationCode(email) {
+  const key = email.trim().toLowerCase()
+  if (!isMailConfigured()) {
+    return DEMO_CODE
+  }
+  const code = String(Math.floor(100000 + Math.random() * 900000))
+  codes.set(key, { code, expiresAt: Date.now() + TTL_MS })
+  return code
+}
+
+/** 校验邮箱验证码（真实验证码 5 分钟内有效且一次性使用；未配置 SMTP 时接受演示码） */
+export function verifyVerificationCode(email, code) {
+  const key = email.trim().toLowerCase()
+  const input = String(code || '').trim()
+  const saved = codes.get(key)
+  if (saved && saved.expiresAt >= Date.now() && saved.code === input) {
+    codes.delete(key)
+    return true
+  }
+  if (!isMailConfigured() && input === DEMO_CODE) {
+    return true
+  }
+  return false
+}
+
+/** 验证码错误提示 */
+export function codeErrorMessage() {
+  return isMailConfigured()
+    ? '邮箱验证码错误或已过期，请重新获取'
+    : `邮箱验证码错误（演示码 ${DEMO_CODE}）`
+}

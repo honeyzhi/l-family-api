@@ -1,1 +1,40 @@
-aW1wb3J0IHNoYXJwIGZyb20gJ3NoYXJwJwppbXBvcnQgeyBCYWRSZXF1ZXN0RXJyb3IgfSBmcm9tICcuL3Jlc3BvbnNlLmpzJwoKY29uc3QgQVZBVEFSX1NJWkUgPSAzMjAKCi8qKgogKiDlpLTlg4/op4TojIPljJbvvJrnm7jlhozkuIrkvKDnmoQgYmFzZTY0IOWbvueJh+e7n+S4gOijgeWIh+WOi+e8qeaIkCAzMjB4MzIwIEpQRUfjgIIKICog5Y6f5Zu+IGJhc2U2NCDlj6/og73otoXov4cgMk1C77yM5YaZ5YWl5bm26ZqP55So5oi35L+h5oGv6L+U5Zue5Lya6K6p5o6l5Y+j5Y+Y5oWi55Sa6Iez6LaF5pe244CCCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gbm9ybWFsaXplQXZhdGFyKGlucHV0KSB7CiAgY29uc3QgdmFsdWUgPSBTdHJpbmcoaW5wdXQgfHwgJycpLnRyaW0oKQogIGlmICghdmFsdWUpIHsKICAgIHJldHVybiB2YWx1ZQogIH0KICBpZiAoIXZhbHVlLnN0YXJ0c1dpdGgoJ2RhdGE6aW1hZ2UvJykpIHsKICAgIGlmICh2YWx1ZS5sZW5ndGggPiA1MTIpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5aS05YOP5qC85byP5LiN5q2j56GuJykKICAgIH0KICAgIHJldHVybiB2YWx1ZQogIH0KICBjb25zdCBjb21tYUluZGV4ID0gdmFsdWUuaW5kZXhPZignLCcpCiAgaWYgKGNvbW1hSW5kZXggPT09IC0xIHx8ICEvO2Jhc2U2NCQvaS50ZXN0KHZhbHVlLnNsaWNlKDAsIGNvbW1hSW5kZXgpKSkgewogICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5aS05YOP5qC85byP5LiN5q2j56GuJykKICB9CiAgY29uc3QgYnVmZmVyID0gQnVmZmVyLmZyb20odmFsdWUuc2xpY2UoY29tbWFJbmRleCArIDEpLCAnYmFzZTY0JykKICBpZiAoIWJ1ZmZlci5sZW5ndGgpIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+WktOWDj+WbvueJh+S4uuepuicpCiAgfQogIHRyeSB7CiAgICBjb25zdCBjb21wcmVzc2VkID0gYXdhaXQgc2hhcnAoYnVmZmVyKQogICAgICAucm90YXRlKCkKICAgICAgLnJlc2l6ZShBVkFUQVJfU0laRSwgQVZBVEFSX1NJWkUsIHsgZml0OiAnY292ZXInLCBwb3NpdGlvbjogJ2F0dGVudGlvbicgfSkKICAgICAgLmpwZWcoeyBxdWFsaXR5OiA4MiwgbW96anBlZzogdHJ1ZSB9KQogICAgICAudG9CdWZmZXIoKQogICAgcmV0dXJuIGBkYXRhOmltYWdlL2pwZWc7YmFzZTY0LCR7Y29tcHJlc3NlZC50b1N0cmluZygnYmFzZTY0Jyl9YAogIH0KICBjYXRjaCB7CiAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCflpLTlg4/lm77niYfml6Dms5Xor4bliKsnKQogIH0KfQo=
+import sharp from 'sharp'
+import { BadRequestError } from './response.js'
+
+const AVATAR_SIZE = 320
+
+/**
+ * 头像规范化：相册上传的 base64 图片统一裁切压缩成 320x320 JPEG。
+ * 原图 base64 可能超过 2MB，写入并随用户信息返回会让接口变慢甚至超时。
+ */
+export async function normalizeAvatar(input) {
+  const value = String(input || '').trim()
+  if (!value) {
+    return value
+  }
+  if (!value.startsWith('data:image/')) {
+    if (value.length > 512) {
+      throw new BadRequestError('头像格式不正确')
+    }
+    return value
+  }
+  const commaIndex = value.indexOf(',')
+  if (commaIndex === -1 || !/;base64$/i.test(value.slice(0, commaIndex))) {
+    throw new BadRequestError('头像格式不正确')
+  }
+  const buffer = Buffer.from(value.slice(commaIndex + 1), 'base64')
+  if (!buffer.length) {
+    throw new BadRequestError('头像图片为空')
+  }
+  try {
+    const compressed = await sharp(buffer)
+      .rotate()
+      .resize(AVATAR_SIZE, AVATAR_SIZE, { fit: 'cover', position: 'attention' })
+      .jpeg({ quality: 82, mozjpeg: true })
+      .toBuffer()
+    return `data:image/jpeg;base64,${compressed.toString('base64')}`
+  }
+  catch {
+    throw new BadRequestError('头像图片无法识别')
+  }
+}

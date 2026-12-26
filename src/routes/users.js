@@ -1,1 +1,74 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBhbGwsIGdldCB9IGZyb20gJy4uL2RiLmpzJwppbXBvcnQgeyBkZWNvcmF0ZUl0ZW1zV2l0aFdhbnRzIH0gZnJvbSAnLi4vaXRlbS13YW50cy5qcycKaW1wb3J0IHsgZmFpbCwgb2sgfSBmcm9tICcuLi9yZXNwb25zZS5qcycKCi8qKiDkuI7lkI7lj7DotYTmlpnmjqXlj6PkuIDoh7TvvJrmlK/mjIHnm7jlhozljovnvKnlkI7nmoQgYmFzZTY0IOWktOWDjyAqLwpjb25zdCBNQVhfQVZBVEFSX0xFTkdUSCA9IDIwMDAwMAoKLyoqIOaKiuWFs+mUruivjemHjOeahCBMSUtFIOmAmumFjeespui9rOS5ie+8jOmBv+WFjeeUqOaIt+i+k+WFpSAlIC8gXyDljLnphY3liLDmiYDmnInkurogKi8KZnVuY3Rpb24gZXNjYXBlTGlrZSh2YWx1ZSkgewogIHJldHVybiB2YWx1ZS5yZXBsYWNlKC9bXFwlX10vZywgY2ggPT4gYFxcJHtjaH1gKQp9CgovKiog55So5oi35YWs5byA6LWE5paZ77yI5LiN5ZCr5a+G56CB44CB6YKu566x44CB5omL5py65Y+377yJICovCmZ1bmN0aW9uIG1hcFVzZXJSZXN1bHQocm93KSB7CiAgcmV0dXJuIHsKICAgIGlkOiBOdW1iZXIocm93LmlkKSwKICAgIHVzZXJuYW1lOiByb3cudXNlcm5hbWUsCiAgICBuYW1lOiByb3cubmFtZSwKICAgIGF2YXRhcjogcm93LmF2YXRhciAmJiByb3cuYXZhdGFyLmxlbmd0aCA8PSBNQVhfQVZBVEFSX0xFTkdUSCA/IHJvdy5hdmF0YXIgOiAnJywKICAgIGJpbzogcm93LmJpbyB8fCAnJywKICAgIG9uU2FsZUNvdW50OiBOdW1iZXIocm93Lm9uX3NhbGVfY291bnQgfHwgMCksCiAgfQp9Cgpjb25zdCBVU0VSX1dJVEhfQ09VTlRfU1FMID0gYAogIFNFTEVDVCB1LmlkLCB1LnVzZXJuYW1lLCB1Lm5hbWUsIHUuYXZhdGFyLCB1LmJpbywKICAgICAgICAgKFNFTEVDVCBDT1VOVCgqKSBGUk9NIGl0ZW1zIGkgV0hFUkUgaS5vd25lcl9pZCA9IHUuaWQgQU5EIGkuc3RhdHVzID0gJ29uc2FsZScpIEFTIG9uX3NhbGVfY291bnQKICBGUk9NIHVzZXJzIHUKYAoKZXhwb3J0IGZ1bmN0aW9uIHJlZ2lzdGVyVXNlclJvdXRlcyhyb3V0ZXIpIHsKICAvLyDmkJzntKLnlKjmiLfvvJrmjInmmLXnp7AgLyDnlKjmiLflkI3mqKHns4rljLnphY3vvIzov5Tlm57lnKjllK7pl7Lnva7mlbDvvIzkvpvpppbpobXmkJzntKLmoYbogZTliqgKICAvLyDpnIDms6jlhozlnKggL2FwaS91c2Vycy86aWQg5LmL5YmN77yM6YG/5YWN6KKr5Yqo5oCB5Y+C5pWw6Lev55Sx5oqi5YWI5Yy56YWNCiAgcm91dGVyLmdldCgnL2FwaS91c2Vycy9zZWFyY2gnLCBhc3luYyAocmVxLCByZXMsIHsgdXJsIH0pID0+IHsKICAgIGNvbnN0IGtleXdvcmQgPSBTdHJpbmcodXJsLnNlYXJjaFBhcmFtcy5nZXQoJ3EnKSB8fCAnJykudHJpbSgpCiAgICBpZiAoIWtleXdvcmQpIHsKICAgICAgcmV0dXJuIG9rKHJlcywgW10pCiAgICB9CiAgICBjb25zdCBsb3dlciA9IGtleXdvcmQudG9Mb3dlckNhc2UoKQogICAgY29uc3QgbGlrZSA9IGAlJHtlc2NhcGVMaWtlKGxvd2VyKX0lYAogICAgY29uc3QgbGltaXQgPSBNYXRoLm1pbihNYXRoLm1heChOdW1iZXIodXJsLnNlYXJjaFBhcmFtcy5nZXQoJ2xpbWl0JykpIHx8IDgsIDEpLCAyMCkKICAgIGNvbnN0IHJvd3MgPSBhd2FpdCBhbGwoCiAgICAgIGAke1VTRVJfV0lUSF9DT1VOVF9TUUx9CiAgICAgICBXSEVSRSBsb3dlcih1Lm5hbWUpIExJS0UgPyBFU0NBUEUgJ1xcJyBPUiBsb3dlcih1LnVzZXJuYW1lKSBMSUtFID8gRVNDQVBFICdcXCcKICAgICAgIE9SREVSIEJZIENBU0UgV0hFTiBsb3dlcih1Lm5hbWUpID0gPyBUSEVOIDAgRUxTRSAxIEVORCwgdS5pZCBBU0MKICAgICAgIExJTUlUID9gLAogICAgICBsaWtlLAogICAgICBsaWtlLAogICAgICBsb3dlciwKICAgICAgbGltaXQsCiAgICApCiAgICBvayhyZXMsIHJvd3MubWFwKG1hcFVzZXJSZXN1bHQpKQogIH0pCgogIC8vIOeUqOaIt+S4u+mhte+8muWFrOW8gOi1hOaWmSArIFRBIOeahOWcqOWUrumXsue9ru+8jOS+m+aQnOe0oue7k+aenOeCueWktOWDj+i/m+WFpQogIHJvdXRlci5nZXQoJy9hcGkvdXNlcnMvOmlkJywgYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCB1c2VySWQgPSBOdW1iZXIocGFyYW1zLmlkKQogICAgaWYgKCFOdW1iZXIuaXNJbnRlZ2VyKHVzZXJJZCkgfHwgdXNlcklkIDw9IDApIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDQsICfnlKjmiLfkuI3lrZjlnKgnKQogICAgfQogICAgY29uc3Qgcm93ID0gYXdhaXQgZ2V0KGAke1VTRVJfV0lUSF9DT1VOVF9TUUx9IFdIRVJFIHUuaWQgPSA/YCwgdXNlcklkKQogICAgaWYgKCFyb3cpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDQsICfnlKjmiLfkuI3lrZjlnKgnKQogICAgfQogICAgY29uc3QgY2FsbGVyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgaXRlbVJvd3MgPSBhd2FpdCBhbGwoCiAgICAgICdTRUxFQ1QgKiBGUk9NIGl0ZW1zIFdIRVJFIG93bmVyX2lkID0gPyBBTkQgc3RhdHVzID0gXCdvbnNhbGVcJyBPUkRFUiBCWSBjcmVhdGVkX2F0IERFU0MsIGlkIERFU0MnLAogICAgICB1c2VySWQsCiAgICApCiAgICBjb25zdCBpdGVtcyA9IGF3YWl0IGRlY29yYXRlSXRlbXNXaXRoV2FudHMoaXRlbVJvd3MsIGNhbGxlcikKICAgIG9rKHJlcywgeyB1c2VyOiBtYXBVc2VyUmVzdWx0KHJvdyksIGl0ZW1zIH0pCiAgfSkKfQo=
+import { resolveUser } from '../auth.js'
+import { all, get } from '../db.js'
+import { decorateItemsWithWants } from '../item-wants.js'
+import { fail, ok } from '../response.js'
+
+/** 与后台资料接口一致：支持相册压缩后的 base64 头像 */
+const MAX_AVATAR_LENGTH = 200000
+
+/** 把关键词里的 LIKE 通配符转义，避免用户输入 % / _ 匹配到所有人 */
+function escapeLike(value) {
+  return value.replace(/[\\%_]/g, ch => `\\${ch}`)
+}
+
+/** 用户公开资料（不含密码、邮箱、手机号） */
+function mapUserResult(row) {
+  return {
+    id: Number(row.id),
+    username: row.username,
+    name: row.name,
+    avatar: row.avatar && row.avatar.length <= MAX_AVATAR_LENGTH ? row.avatar : '',
+    bio: row.bio || '',
+    onSaleCount: Number(row.on_sale_count || 0),
+  }
+}
+
+const USER_WITH_COUNT_SQL = `
+  SELECT u.id, u.username, u.name, u.avatar, u.bio,
+         (SELECT COUNT(*) FROM items i WHERE i.owner_id = u.id AND i.status = 'onsale') AS on_sale_count
+  FROM users u
+`
+
+export function registerUserRoutes(router) {
+  // 搜索用户：按昵称 / 用户名模糊匹配，返回在售闲置数，供首页搜索框联动
+  // 需注册在 /api/users/:id 之前，避免被动态参数路由抢先匹配
+  router.get('/api/users/search', async (req, res, { url }) => {
+    const keyword = String(url.searchParams.get('q') || '').trim()
+    if (!keyword) {
+      return ok(res, [])
+    }
+    const lower = keyword.toLowerCase()
+    const like = `%${escapeLike(lower)}%`
+    const limit = Math.min(Math.max(Number(url.searchParams.get('limit')) || 8, 1), 20)
+    const rows = await all(
+      `${USER_WITH_COUNT_SQL}
+       WHERE lower(u.name) LIKE ? ESCAPE '\\' OR lower(u.username) LIKE ? ESCAPE '\\'
+       ORDER BY CASE WHEN lower(u.name) = ? THEN 0 ELSE 1 END, u.id ASC
+       LIMIT ?`,
+      like,
+      like,
+      lower,
+      limit,
+    )
+    ok(res, rows.map(mapUserResult))
+  })
+
+  // 用户主页：公开资料 + TA 的在售闲置，供搜索结果点头像进入
+  router.get('/api/users/:id', async (req, res, { params }) => {
+    const userId = Number(params.id)
+    if (!Number.isInteger(userId) || userId <= 0) {
+      return fail(res, 404, '用户不存在')
+    }
+    const row = await get(`${USER_WITH_COUNT_SQL} WHERE u.id = ?`, userId)
+    if (!row) {
+      return fail(res, 404, '用户不存在')
+    }
+    const caller = await resolveUser(req)
+    const itemRows = await all(
+      'SELECT * FROM items WHERE owner_id = ? AND status = \'onsale\' ORDER BY created_at DESC, id DESC',
+      userId,
+    )
+    const items = await decorateItemsWithWants(itemRows, caller)
+    ok(res, { user: mapUserResult(row), items })
+  })
+}

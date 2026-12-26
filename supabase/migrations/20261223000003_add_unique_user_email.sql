@@ -1,1 +1,2 @@
-LS0g6YKu566x5rOo5YaM77ya5ZCM5LiA6YKu566x5Y+q6IO957uR5a6a5LiA5Liq6LSm5Y+3CmNyZWF0ZSB1bmlxdWUgaW5kZXggaWYgbm90IGV4aXN0cyBpZHhfdXNlcnNfZW1haWxfdW5pcXVlIG9uIHB1YmxpYy51c2VycyAoZW1haWwpIHdoZXJlIGVtYWlsIGlzIG5vdCBudWxsOwo=
+-- 邮箱注册：同一邮箱只能绑定一个账号
+create unique index if not exists idx_users_email_unique on public.users (email) where email is not null;

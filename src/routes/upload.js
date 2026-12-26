@@ -1,1 +1,117 @@
-aW1wb3J0IHsgcmFuZG9tVVVJRCB9IGZyb20gJ25vZGU6Y3J5cHRvJwppbXBvcnQgeyBjcmVhdGVSZWFkU3RyZWFtLCBleGlzdHNTeW5jLCBta2RpclN5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBqb2luIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgc2hhcnAgZnJvbSAnc2hhcnAnCmltcG9ydCB7IHJlc29sdmVVc2VyIH0gZnJvbSAnLi4vYXV0aC5qcycKaW1wb3J0IHsgVVBMT0FEX0RJUiB9IGZyb20gJy4uL3BhdGhzLmpzJwppbXBvcnQgeyBCYWRSZXF1ZXN0RXJyb3IsIENPUlNfSEVBREVSUywgZmFpbCwgb2sgfSBmcm9tICcuLi9yZXNwb25zZS5qcycKCmNvbnN0IE1BWF9TSVpFID0gNSAqIDEwMjQgKiAxMDI0CmNvbnN0IEFMTE9XRURfRk9STUFUUyA9IHsganBlZzogJ2pwZycsIHBuZzogJ3BuZycsIHdlYnA6ICd3ZWJwJyB9CmNvbnN0IENPTlRFTlRfVFlQRVMgPSB7IGpwZzogJ2ltYWdlL2pwZWcnLCBwbmc6ICdpbWFnZS9wbmcnLCB3ZWJwOiAnaW1hZ2Uvd2VicCcgfQoKZnVuY3Rpb24gcmVhZFJhd0JvZHkocmVxLCBsaW1pdCkgewogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICBjb25zdCBjaHVua3MgPSBbXQogICAgbGV0IHNpemUgPSAwCiAgICByZXEub24oJ2RhdGEnLCBjaHVuayA9PiB7CiAgICAgIHNpemUgKz0gY2h1bmsubGVuZ3RoCiAgICAgIGlmIChzaXplID4gbGltaXQpIHsKICAgICAgICByZWplY3QoT2JqZWN0LmFzc2lnbihuZXcgRXJyb3IoJ+S4iuS8oOaWh+S7tui/h+Wkp++8iOS4iumZkCA1TULvvIknKSwgeyBzdGF0dXM6IDQxMyB9KSkKICAgICAgICByZXEuZGVzdHJveSgpCiAgICAgICAgcmV0dXJuCiAgICAgIH0KICAgICAgY2h1bmtzLnB1c2goY2h1bmspCiAgICB9KQogICAgcmVxLm9uKCdlbmQnLCAoKSA9PiByZXNvbHZlKEJ1ZmZlci5jb25jYXQoY2h1bmtzKSkpCiAgICByZXEub24oJ2Vycm9yJywgcmVqZWN0KQogIH0pCn0KCi8qKiDku44gbXVsdGlwYXJ0L2Zvcm0tZGF0YSDkuK3mj5Dlj5bnrKzkuIDkuKrmlofku7blrZfmrrUgKi8KZnVuY3Rpb24gZXh0cmFjdEZpbGUoYnVmZmVyLCBib3VuZGFyeSkgewogIGNvbnN0IGRlbGltaXRlciA9IEJ1ZmZlci5mcm9tKGAtLSR7Ym91bmRhcnl9YCkKICBsZXQgcG9zID0gYnVmZmVyLmluZGV4T2YoZGVsaW1pdGVyKQogIHdoaWxlIChwb3MgIT09IC0xKSB7CiAgICBjb25zdCBuZXh0ID0gYnVmZmVyLmluZGV4T2YoZGVsaW1pdGVyLCBwb3MgKyBkZWxpbWl0ZXIubGVuZ3RoKQogICAgaWYgKG5leHQgPT09IC0xKSB7CiAgICAgIGJyZWFrCiAgICB9CiAgICBsZXQgcGFydCA9IGJ1ZmZlci5zdWJhcnJheShwb3MgKyBkZWxpbWl0ZXIubGVuZ3RoLCBuZXh0KQogICAgaWYgKHBhcnQuc3ViYXJyYXkoMCwgMikudG9TdHJpbmcoKSA9PT0gJ1xyXG4nKSB7CiAgICAgIHBhcnQgPSBwYXJ0LnN1YmFycmF5KDIpCiAgICB9CiAgICBpZiAocGFydC5zdWJhcnJheSgtMikudG9TdHJpbmcoKSA9PT0gJ1xyXG4nKSB7CiAgICAgIHBhcnQgPSBwYXJ0LnN1YmFycmF5KDAsIC0yKQogICAgfQogICAgY29uc3QgaGVhZGVyRW5kID0gcGFydC5pbmRleE9mKCdcclxuXHJcbicpCiAgICBpZiAoaGVhZGVyRW5kICE9PSAtMSkgewogICAgICBjb25zdCBoZWFkZXJzID0gcGFydC5zdWJhcnJheSgwLCBoZWFkZXJFbmQpLnRvU3RyaW5nKCd1dGY4JykKICAgICAgY29uc3QgbWF0Y2ggPSAvZmlsZW5hbWU9IihbXiJdKykiL2kuZXhlYyhoZWFkZXJzKQogICAgICBpZiAobWF0Y2gpIHsKICAgICAgICByZXR1cm4geyBmaWxlbmFtZTogbWF0Y2hbMV0sIGRhdGE6IHBhcnQuc3ViYXJyYXkoaGVhZGVyRW5kICsgNCkgfQogICAgICB9CiAgICB9CiAgICBwb3MgPSBuZXh0CiAgfQogIHJldHVybiBudWxsCn0KCmV4cG9ydCBmdW5jdGlvbiByZWdpc3RlclVwbG9hZFJvdXRlcyhyb3V0ZXIpIHsKICAvLyDlm77niYfkuIrkvKDvvJptdWx0aXBhcnQvZm9ybS1kYXRh77yM5a2X5q615ZCNIGZpbGXvvIxqcGcvcG5nL3dlYnAg5LiUIOKJpDVNQgogIHJvdXRlci5wb3N0KCcvYXBpL3VwbG9hZCcsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgY29udGVudFR5cGUgPSBTdHJpbmcocmVxLmhlYWRlcnNbJ2NvbnRlbnQtdHlwZSddIHx8ICcnKQogICAgY29uc3QgYm91bmRhcnkgPSAvYm91bmRhcnk9KD86IihbXiJdKykifChbXjtdKykpL2kuZXhlYyhjb250ZW50VHlwZSkKICAgIGlmICghY29udGVudFR5cGUuaW5jbHVkZXMoJ211bHRpcGFydC9mb3JtLWRhdGEnKSB8fCAhYm91bmRhcnkpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6K+35L2/55SoIG11bHRpcGFydC9mb3JtLWRhdGEg5LiK5Lyg5Zu+54mHJykKICAgIH0KICAgIGNvbnN0IHJhdyA9IGF3YWl0IHJlYWRSYXdCb2R5KHJlcSwgTUFYX1NJWkUgKyAyNTYgKiAxMDI0KQogICAgY29uc3QgZmlsZSA9IGV4dHJhY3RGaWxlKHJhdywgYm91bmRhcnlbMV0gfHwgYm91bmRhcnlbMl0pCiAgICBpZiAoIWZpbGUgfHwgIWZpbGUuZGF0YS5sZW5ndGgpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5pyq5pS25Yiw5Zu+54mH5paH5Lu2JykKICAgIH0KICAgIGlmIChmaWxlLmRhdGEubGVuZ3RoID4gTUFYX1NJWkUpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5Y2V5byg5Zu+54mH5LiN6IO96LaF6L+HIDVNQicpCiAgICB9CiAgICBsZXQgbWV0YQogICAgdHJ5IHsKICAgICAgbWV0YSA9IGF3YWl0IHNoYXJwKGZpbGUuZGF0YSkubWV0YWRhdGEoKQogICAgfQogICAgY2F0Y2ggewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCflm77niYfml6Dms5Xor4bliKsnKQogICAgfQogICAgY29uc3QgZXh0ID0gQUxMT1dFRF9GT1JNQVRTW21ldGEuZm9ybWF0XQogICAgaWYgKCFleHQpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5LuF5pSv5oyBIGpwZyAvIHBuZyAvIHdlYnAg5Zu+54mHJykKICAgIH0KICAgIG1rZGlyU3luYyhVUExPQURfRElSLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogICAgY29uc3QgbmFtZSA9IGAke3JhbmRvbVVVSUQoKX0uJHtleHR9YAogICAgd3JpdGVGaWxlU3luYyhqb2luKFVQTE9BRF9ESVIsIG5hbWUpLCBmaWxlLmRhdGEpCiAgICBvayhyZXMsIHsKICAgICAgdXJsOiBgL3N0YXRpYy91cGxvYWRzLyR7bmFtZX1gLAogICAgICBmaWxlbmFtZTogbmFtZSwKICAgICAgc2l6ZTogZmlsZS5kYXRhLmxlbmd0aCwKICAgICAgd2lkdGg6IG1ldGEud2lkdGgsCiAgICAgIGhlaWdodDogbWV0YS5oZWlnaHQsCiAgICB9LCAn5LiK5Lyg5oiQ5YqfJykKICB9KQoKICAvLyDlt7LkuIrkvKDlm77niYfpnZnmgIHorr/pl64KICByb3V0ZXIuZ2V0KCcvc3RhdGljL3VwbG9hZHMvOm5hbWUnLCBhc3luYyAocmVxLCByZXMsIHsgcGFyYW1zIH0pID0+IHsKICAgIGNvbnN0IG5hbWUgPSBwYXJhbXMubmFtZQogICAgaWYgKCEvXlthLXpBLVowLTlfLV0rXC4oanBnfHBuZ3x3ZWJwKSQvLnRlc3QobmFtZSkpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDQsICfmlofku7bkuI3lrZjlnKgnKQogICAgfQogICAgY29uc3QgZmlsZVBhdGggPSBqb2luKFVQTE9BRF9ESVIsIG5hbWUpCiAgICBpZiAoIWV4aXN0c1N5bmMoZmlsZVBhdGgpKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDA0LCAn5paH5Lu25LiN5a2Y5ZyoJykKICAgIH0KICAgIHJlcy53cml0ZUhlYWQoMjAwLCB7CiAgICAgICdDb250ZW50LVR5cGUnOiBDT05URU5UX1RZUEVTW25hbWUuc3BsaXQoJy4nKS5wb3AoKV0sCiAgICAgICdDYWNoZS1Db250cm9sJzogJ3B1YmxpYywgbWF4LWFnZT0zMTUzNjAwMCwgaW1tdXRhYmxlJywKICAgICAgLi4uQ09SU19IRUFERVJTLAogICAgfSkKICAgIGNyZWF0ZVJlYWRTdHJlYW0oZmlsZVBhdGgpLnBpcGUocmVzKQogIH0pCn0K
+import { randomUUID } from 'node:crypto'
+import { createReadStream, existsSync, mkdirSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import sharp from 'sharp'
+import { resolveUser } from '../auth.js'
+import { UPLOAD_DIR } from '../paths.js'
+import { BadRequestError, CORS_HEADERS, fail, ok } from '../response.js'
+
+const MAX_SIZE = 5 * 1024 * 1024
+const ALLOWED_FORMATS = { jpeg: 'jpg', png: 'png', webp: 'webp' }
+const CONTENT_TYPES = { jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp' }
+
+function readRawBody(req, limit) {
+  return new Promise((resolve, reject) => {
+    const chunks = []
+    let size = 0
+    req.on('data', chunk => {
+      size += chunk.length
+      if (size > limit) {
+        reject(Object.assign(new Error('上传文件过大（上限 5MB）'), { status: 413 }))
+        req.destroy()
+        return
+      }
+      chunks.push(chunk)
+    })
+    req.on('end', () => resolve(Buffer.concat(chunks)))
+    req.on('error', reject)
+  })
+}
+
+/** 从 multipart/form-data 中提取第一个文件字段 */
+function extractFile(buffer, boundary) {
+  const delimiter = Buffer.from(`--${boundary}`)
+  let pos = buffer.indexOf(delimiter)
+  while (pos !== -1) {
+    const next = buffer.indexOf(delimiter, pos + delimiter.length)
+    if (next === -1) {
+      break
+    }
+    let part = buffer.subarray(pos + delimiter.length, next)
+    if (part.subarray(0, 2).toString() === '\r\n') {
+      part = part.subarray(2)
+    }
+    if (part.subarray(-2).toString() === '\r\n') {
+      part = part.subarray(0, -2)
+    }
+    const headerEnd = part.indexOf('\r\n\r\n')
+    if (headerEnd !== -1) {
+      const headers = part.subarray(0, headerEnd).toString('utf8')
+      const match = /filename="([^"]+)"/i.exec(headers)
+      if (match) {
+        return { filename: match[1], data: part.subarray(headerEnd + 4) }
+      }
+    }
+    pos = next
+  }
+  return null
+}
+
+export function registerUploadRoutes(router) {
+  // 图片上传：multipart/form-data，字段名 file，jpg/png/webp 且 ≤5MB
+  router.post('/api/upload', async (req, res) => {
+    await resolveUser(req)
+    const contentType = String(req.headers['content-type'] || '')
+    const boundary = /boundary=(?:"([^"]+)"|([^;]+))/i.exec(contentType)
+    if (!contentType.includes('multipart/form-data') || !boundary) {
+      throw new BadRequestError('请使用 multipart/form-data 上传图片')
+    }
+    const raw = await readRawBody(req, MAX_SIZE + 256 * 1024)
+    const file = extractFile(raw, boundary[1] || boundary[2])
+    if (!file || !file.data.length) {
+      throw new BadRequestError('未收到图片文件')
+    }
+    if (file.data.length > MAX_SIZE) {
+      throw new BadRequestError('单张图片不能超过 5MB')
+    }
+    let meta
+    try {
+      meta = await sharp(file.data).metadata()
+    }
+    catch {
+      throw new BadRequestError('图片无法识别')
+    }
+    const ext = ALLOWED_FORMATS[meta.format]
+    if (!ext) {
+      throw new BadRequestError('仅支持 jpg / png / webp 图片')
+    }
+    mkdirSync(UPLOAD_DIR, { recursive: true })
+    const name = `${randomUUID()}.${ext}`
+    writeFileSync(join(UPLOAD_DIR, name), file.data)
+    ok(res, {
+      url: `/static/uploads/${name}`,
+      filename: name,
+      size: file.data.length,
+      width: meta.width,
+      height: meta.height,
+    }, '上传成功')
+  })
+
+  // 已上传图片静态访问
+  router.get('/static/uploads/:name', async (req, res, { params }) => {
+    const name = params.name
+    if (!/^[a-zA-Z0-9_-]+\.(jpg|png|webp)$/.test(name)) {
+      return fail(res, 404, '文件不存在')
+    }
+    const filePath = join(UPLOAD_DIR, name)
+    if (!existsSync(filePath)) {
+      return fail(res, 404, '文件不存在')
+    }
+    res.writeHead(200, {
+      'Content-Type': CONTENT_TYPES[name.split('.').pop()],
+      'Cache-Control': 'public, max-age=31536000, immutable',
+      ...CORS_HEADERS,
+    })
+    createReadStream(filePath).pipe(res)
+  })
+}

@@ -1,1 +1,31 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICdub2RlOnBhdGgnCmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICdub2RlOnVybCcKaW1wb3J0IHsgZGlhbGVjdCwgZ2V0LCBpbml0U2NoZW1hLCBydW4gfSBmcm9tICcuLi9zcmMvZGIuanMnCgovKioKICog5bqU55SoIHN1cGFiYXNlL21pZ3JhdGlvbnMg5LiL5bCa5pyq5omn6KGM55qEIFBvc3RncmVzIOi/geenu+OAggogKiBTUUxpdGUg5qih5byP55SxIHNyYy9zY2hlbWEuc3FsIOiHquWKqOW7uuihqO+8jOaXoOmcgOaJp+ihjOatpOWkhCBTUUzjgIIKICovCmNvbnN0IG1pZ3JhdGlvbnNEaXIgPSBqb2luKGRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKSwgJy4uJywgJ3N1cGFiYXNlJywgJ21pZ3JhdGlvbnMnKQoKaW5pdFNjaGVtYSgpCmlmIChkaWFsZWN0ICE9PSAncG9zdGdyZXMnKSB7CiAgY29uc29sZS5sb2coJ1NRTGl0ZSDmqKHlvI/vvJrooajnu5PmnoTnlLEgc3JjL3NjaGVtYS5zcWwg6Ieq5Yqo57u05oqk77yM5peg6ZyA6L+Q6KGM6L+B56e7JykKICBwcm9jZXNzLmV4aXQoMCkKfQoKYXdhaXQgcnVuKCdDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBwdWJsaWMuc2NoZW1hX21pZ3JhdGlvbnMgKG5hbWUgdGV4dCBwcmltYXJ5IGtleSwgYXBwbGllZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpKScpCmNvbnN0IGZpbGVzID0gcmVhZGRpclN5bmMobWlncmF0aW9uc0RpcikuZmlsdGVyKG5hbWUgPT4gbmFtZS5lbmRzV2l0aCgnLnNxbCcpKS5zb3J0KCkKbGV0IGFwcGxpZWQgPSAwCmZvciAoY29uc3QgZmlsZSBvZiBmaWxlcykgewogIGlmIChhd2FpdCBnZXQoJ1NFTEVDVCAxIEFTIG9rIEZST00gcHVibGljLnNjaGVtYV9taWdyYXRpb25zIFdIRVJFIG5hbWUgPSA/JywgZmlsZSkpIHsKICAgIGNvbnRpbnVlCiAgfQogIGNvbnN0IHNxbCA9IHJlYWRGaWxlU3luYyhqb2luKG1pZ3JhdGlvbnNEaXIsIGZpbGUpLCAndXRmOCcpCiAgYXdhaXQgcnVuKHNxbCkKICBhd2FpdCBydW4oJ0lOU0VSVCBJTlRPIHB1YmxpYy5zY2hlbWFfbWlncmF0aW9ucyAobmFtZSkgVkFMVUVTICg/KScsIGZpbGUpCiAgY29uc29sZS5sb2coJ+W3suW6lOeUqOi/geenu++8micsIGZpbGUpCiAgYXBwbGllZCArPSAxCn0KY29uc29sZS5sb2coYXBwbGllZCA/IGDlrozmiJDvvIzmnKzmrKHlupTnlKggJHthcHBsaWVkfSDkuKrov4Hnp7tgIDogJ+W3suWujOaIkO+8jOayoeacieW+heW6lOeUqOeahOi/geenuycpCg==
+import { readdirSync, readFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { dialect, get, initSchema, run } from '../src/db.js'
+
+/**
+ * 应用 supabase/migrations 下尚未执行的 Postgres 迁移。
+ * SQLite 模式由 src/schema.sql 自动建表，无需执行此处 SQL。
+ */
+const migrationsDir = join(dirname(fileURLToPath(import.meta.url)), '..', 'supabase', 'migrations')
+
+initSchema()
+if (dialect !== 'postgres') {
+  console.log('SQLite 模式：表结构由 src/schema.sql 自动维护，无需运行迁移')
+  process.exit(0)
+}
+
+await run('CREATE TABLE IF NOT EXISTS public.schema_migrations (name text primary key, applied_at timestamptz not null default now())')
+const files = readdirSync(migrationsDir).filter(name => name.endsWith('.sql')).sort()
+let applied = 0
+for (const file of files) {
+  if (await get('SELECT 1 AS ok FROM public.schema_migrations WHERE name = ?', file)) {
+    continue
+  }
+  const sql = readFileSync(join(migrationsDir, file), 'utf8')
+  await run(sql)
+  await run('INSERT INTO public.schema_migrations (name) VALUES (?)', file)
+  console.log('已应用迁移：', file)
+  applied += 1
+}
+console.log(applied ? `完成，本次应用 ${applied} 个迁移` : '已完成，没有待应用的迁移')

@@ -1,1 +1,62 @@
-aW1wb3J0IHsgcmFuZG9tVVVJRCB9IGZyb20gJ25vZGU6Y3J5cHRvJwppbXBvcnQgeyBnZXQsIHJ1biB9IGZyb20gJy4vZGIuanMnCgovKiog5LuOIEF1dGhvcml6YXRpb246IEJlYXJlciA8dG9rZW4+IOino+aekOW9k+WJjeeZu+W9leeUqOaItyAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZ2V0QXV0aFVzZXIocmVxKSB7CiAgY29uc3QgaGVhZGVyID0gcmVxLmhlYWRlcnMuYXV0aG9yaXphdGlvbiB8fCAnJwogIGNvbnN0IHRva2VuID0gaGVhZGVyLnN0YXJ0c1dpdGgoJ0JlYXJlciAnKSA/IGhlYWRlci5zbGljZSg3KSA6ICcnCiAgaWYgKCF0b2tlbikgewogICAgcmV0dXJuIG51bGwKICB9CiAgcmV0dXJuIChhd2FpdCBnZXQoCiAgICBgU0VMRUNUIHVzZXJzLiogRlJPTSBzZXNzaW9ucwogICAgIEpPSU4gdXNlcnMgT04gdXNlcnMuaWQgPSBzZXNzaW9ucy51c2VyX2lkCiAgICAgV0hFUkUgc2Vzc2lvbnMudG9rZW4gPSA/YCwKICAgIHRva2VuLAogICkpIHx8IG51bGwKfQoKLyoqCiAqIOW9k+WJjeivt+axgueUqOaIt++8muS8mOWFiCB0b2tlbu+8jOacqueZu+W9leaXtuWbnumAgOWIsOa8lOekuueUqOaIt++8iOWNleacuua8lOekuuaooeW8j++8ieOAggogKiDliY3nq6/mnKrnmbvlvZXkuZ/og73mtY/op4gv5pS26JeP77yM55m75b2V5ZCO5pWw5o2u5b2S5bGe55yf5a6e6LSm5Y+344CCCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVzb2x2ZVVzZXIocmVxKSB7CiAgY29uc3QgYXV0aFVzZXIgPSBhd2FpdCBnZXRBdXRoVXNlcihyZXEpCiAgaWYgKGF1dGhVc2VyKSB7CiAgICByZXR1cm4gYXV0aFVzZXIKICB9CiAgcmV0dXJuIGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSB1c2VycyBPUkRFUiBCWSBpZCBBU0MgTElNSVQgMScpCn0KCi8qKiDliJvlu7rnmbvlvZXkvJror50gKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGNyZWF0ZVNlc3Npb24odXNlcklkKSB7CiAgY29uc3QgdG9rZW4gPSByYW5kb21VVUlEKCkKICBhd2FpdCBydW4oJ0lOU0VSVCBJTlRPIHNlc3Npb25zICh0b2tlbiwgdXNlcl9pZCkgVkFMVUVTICg/LCA/KScsIHRva2VuLCB1c2VySWQpCiAgcmV0dXJuIHRva2VuCn0KCi8qKiDliKDpmaTkvJror50gKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGRlc3Ryb3lTZXNzaW9uKHJlcSkgewogIGNvbnN0IGhlYWRlciA9IHJlcS5oZWFkZXJzLmF1dGhvcml6YXRpb24gfHwgJycKICBjb25zdCB0b2tlbiA9IGhlYWRlci5zdGFydHNXaXRoKCdCZWFyZXIgJykgPyBoZWFkZXIuc2xpY2UoNykgOiAnJwogIGlmICh0b2tlbikgewogICAgYXdhaXQgcnVuKCdERUxFVEUgRlJPTSBzZXNzaW9ucyBXSEVSRSB0b2tlbiA9ID8nLCB0b2tlbikKICB9Cn0KCi8qKiDlr7nlpJbov5Tlm57nmoTnlKjmiLfkv6Hmga/vvIjkuI3ljIXlkKvlr4bnoIHvvIkgKi8KZXhwb3J0IGZ1bmN0aW9uIHB1YmxpY1VzZXIodXNlcikgewogIGlmICghdXNlcikgewogICAgcmV0dXJuIG51bGwKICB9CiAgcmV0dXJuIHsKICAgIGlkOiB1c2VyLmlkLAogICAgdXNlcm5hbWU6IHVzZXIudXNlcm5hbWUsCiAgICBuYW1lOiB1c2VyLm5hbWUsCiAgICBuaWNrbmFtZTogdXNlci5uYW1lLAogICAgYmlvOiB1c2VyLmJpbywKICAgIGF2YXRhcjogdXNlci5hdmF0YXIsCiAgICBwaG9uZTogdXNlci5waG9uZSwKICAgIGVtYWlsOiB1c2VyLmVtYWlsLAogIH0KfQo=
+import { randomUUID } from 'node:crypto'
+import { get, run } from './db.js'
+
+/** 从 Authorization: Bearer <token> 解析当前登录用户 */
+export async function getAuthUser(req) {
+  const header = req.headers.authorization || ''
+  const token = header.startsWith('Bearer ') ? header.slice(7) : ''
+  if (!token) {
+    return null
+  }
+  return (await get(
+    `SELECT users.* FROM sessions
+     JOIN users ON users.id = sessions.user_id
+     WHERE sessions.token = ?`,
+    token,
+  )) || null
+}
+
+/**
+ * 当前请求用户：优先 token，未登录时回退到演示用户（单机演示模式）。
+ * 前端未登录也能浏览/收藏，登录后数据归属真实账号。
+ */
+export async function resolveUser(req) {
+  const authUser = await getAuthUser(req)
+  if (authUser) {
+    return authUser
+  }
+  return await get('SELECT * FROM users ORDER BY id ASC LIMIT 1')
+}
+
+/** 创建登录会话 */
+export async function createSession(userId) {
+  const token = randomUUID()
+  await run('INSERT INTO sessions (token, user_id) VALUES (?, ?)', token, userId)
+  return token
+}
+
+/** 删除会话 */
+export async function destroySession(req) {
+  const header = req.headers.authorization || ''
+  const token = header.startsWith('Bearer ') ? header.slice(7) : ''
+  if (token) {
+    await run('DELETE FROM sessions WHERE token = ?', token)
+  }
+}
+
+/** 对外返回的用户信息（不包含密码） */
+export function publicUser(user) {
+  if (!user) {
+    return null
+  }
+  return {
+    id: user.id,
+    username: user.username,
+    name: user.name,
+    nickname: user.name,
+    bio: user.bio,
+    avatar: user.avatar,
+    phone: user.phone,
+    email: user.email,
+  }
+}

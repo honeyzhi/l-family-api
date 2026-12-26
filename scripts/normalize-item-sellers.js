@@ -1,1 +1,25 @@
-aW1wb3J0IHsgYWxsLCBjbG9zZSwgaW5pdFNjaGVtYSB9IGZyb20gJy4uL3NyYy9kYi5qcycKaW1wb3J0IHsgbm9ybWFsaXplSXRlbVNlbGxlcnMgfSBmcm9tICcuLi9zcmMvbm9ybWFsaXplLXNlbGxlcnMuanMnCgppbml0U2NoZW1hKCkKCmNvbnN0IGJlZm9yZSA9IGF3YWl0IGFsbChgCiAgU0VMRUNUIGkuc2VsbGVyLCBjb3VudCgqKSBBUyBjCiAgRlJPTSBpdGVtcyBpIEpPSU4gdXNlcnMgdSBPTiB1LmlkID0gaS5vd25lcl9pZAogIFdIRVJFIGkuc2VsbGVyIElTIE5VTEwgT1IgaS5zZWxsZXIgPD4gdS5uYW1lCiAgR1JPVVAgQlkgaS5zZWxsZXIKICBPUkRFUiBCWSBjIERFU0MKYCkKaWYgKGJlZm9yZS5sZW5ndGgpIHsKICBjb25zb2xlLmxvZygn5b6F5L+u5q2j55qE6Jma5ouf5Y2W5a625ZCN77yaJywgYmVmb3JlLm1hcChyb3cgPT4gYCR7cm93LnNlbGxlciB8fCAnKOepuiknfSDDlyAke3Jvdy5jfWApLmpvaW4oJ+OAgScpKQp9Cgpjb25zdCBjaGFuZ2VkID0gYXdhaXQgbm9ybWFsaXplSXRlbVNlbGxlcnMoKQpjb25zb2xlLmxvZyhjaGFuZ2VkID8gYOW3suaKiiAke2NoYW5nZWR9IOS7tuWVhuWTgeeahOWNluWutuWQjeW9kuS4gOS4uuaJgOWxnuecn+WunueUqOaIt+aYteensGAgOiAn5ZWG5ZOB5Y2W5a625ZCN5bey5YWo6YOo5LiO5omA5bGe55So5oi35LiA6Ie077yM5peg6ZyA5L+u5q2jJykKCmNvbnN0IGFmdGVyID0gYXdhaXQgYWxsKGAKICBTRUxFQ1QgaS5zZWxsZXIsIGNvdW50KCopIEFTIGMgRlJPTSBpdGVtcyBpIEpPSU4gdXNlcnMgdSBPTiB1LmlkID0gaS5vd25lcl9pZCBHUk9VUCBCWSBpLnNlbGxlciBPUkRFUiBCWSBjIERFU0MKYCkKY29uc29sZS5sb2coJ+W9k+WJjeWNluWutuWQjeWIhuW4g++8micsIGFmdGVyLm1hcChyb3cgPT4gYCR7cm93LnNlbGxlcn0gw5cgJHtyb3cuY31gKS5qb2luKCfjgIEnKSB8fCAnKOaXoOWVhuWTgSknKQoKYXdhaXQgY2xvc2UoKQo=
+import { all, close, initSchema } from '../src/db.js'
+import { normalizeItemSellers } from '../src/normalize-sellers.js'
+
+initSchema()
+
+const before = await all(`
+  SELECT i.seller, count(*) AS c
+  FROM items i JOIN users u ON u.id = i.owner_id
+  WHERE i.seller IS NULL OR i.seller <> u.name
+  GROUP BY i.seller
+  ORDER BY c DESC
+`)
+if (before.length) {
+  console.log('待修正的虚拟卖家名：', before.map(row => `${row.seller || '(空)'} × ${row.c}`).join('、'))
+}
+
+const changed = await normalizeItemSellers()
+console.log(changed ? `已把 ${changed} 件商品的卖家名归一为所属真实用户昵称` : '商品卖家名已全部与所属用户一致，无需修正')
+
+const after = await all(`
+  SELECT i.seller, count(*) AS c FROM items i JOIN users u ON u.id = i.owner_id GROUP BY i.seller ORDER BY c DESC
+`)
+console.log('当前卖家名分布：', after.map(row => `${row.seller} × ${row.c}`).join('、') || '(无商品)')
+
+await close()

@@ -1,1 +1,9 @@
-aW1wb3J0IHsgZGlybmFtZSwgam9pbiB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwoKY29uc3QgX19kaXJuYW1lID0gZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpCgpleHBvcnQgY29uc3QgUk9PVF9ESVIgPSBqb2luKF9fZGlybmFtZSwgJy4uJykKZXhwb3J0IGNvbnN0IERBVEFfRElSID0gam9pbihST09UX0RJUiwgJ2RhdGEnKQpleHBvcnQgY29uc3QgVVBMT0FEX0RJUiA9IGpvaW4oUk9PVF9ESVIsICdzdGF0aWMnLCAndXBsb2FkcycpCmV4cG9ydCBjb25zdCBEQl9GSUxFID0gcHJvY2Vzcy5lbnYuREJfRklMRSB8fCBqb2luKERBVEFfRElSLCAnbC1mYW1pbHkuZGInKQo=
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const __dirname = dirname(fileURLToPath(import.meta.url))
+
+export const ROOT_DIR = join(__dirname, '..')
+export const DATA_DIR = join(ROOT_DIR, 'data')
+export const UPLOAD_DIR = join(ROOT_DIR, 'static', 'uploads')
+export const DB_FILE = process.env.DB_FILE || join(DATA_DIR, 'l-family.db')

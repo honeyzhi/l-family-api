@@ -1,1 +1,30 @@
-aW1wb3J0IHsgYWxsLCBydW4gfSBmcm9tICcuL2RiLmpzJwoKLyoqCiAqIOS/ruato+WOhuWPsua8lOekuuaVsOaNru+8muWVhuWTgSBzZWxsZXIg5b+F6aG75LiOIG93bmVyX2lkIOWvueW6lOeahOecn+WunueUqOaIt+aYteensOS4gOiHtOOAggogKgogKiDml6nmnJ/np43lrZDmlbDmja7vvIhzcmMvc2VlZC1tYXJrZXQuanPjgIFzdXBhYmFzZS9zZWVkLnNxbO+8ieaKiuaooeadv+mHjOeahOiZmuaLn+WNluWutuWQjQogKiDvvIjns5bnvZDlhYvmi4nphbEgLyDlsI/ljaHmlLbnurPkuK0gLyDlj5HlhYnnianlsI/pk7og562J77yJ5YaZ6L+b5LqGIGl0ZW1zLnNlbGxlcu+8jOS9hiBvd25lcl9pZAogKiDlhajpg6jmjIflkJHnnJ/lrp7lsI/nqIvluo/otKblj7fjgILkuo7mmK/mjIkgb3duZXJfaWQg5Y+W44CMVEEg55qE5Zyo5ZSu6Zey572u44CN5pe277yM55So5oi35Li76aG16YeMCiAqIOS8muWHuueOsOaYvuekuuaIkOWIq+S6uuWQjeWtl+eahOWVhuWTgeOAggogKgogKiDluYLnrYnvvIzlj6/lnKjmnI3liqHlkK/liqjml7bmiafooYzvvJtTUUxpdGUg5LiOIFBvc3RncmVzIOWFseeUqOWQjOS4gOWll+ebuOWFs+WtkOafpeivouWGmeazleOAggogKiDov5Tlm57ooqvkv67mraPnmoTllYblk4HmlbDph4/jgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBub3JtYWxpemVJdGVtU2VsbGVycygpIHsKICBjb25zdCBtaXNtYXRjaGVkID0gYXdhaXQgYWxsKGAKICAgIFNFTEVDVCBpLmlkLCBpLnNlbGxlciwgdS5uYW1lIEFTIG93bmVyX25hbWUKICAgIEZST00gaXRlbXMgaSBKT0lOIHVzZXJzIHUgT04gdS5pZCA9IGkub3duZXJfaWQKICAgIFdIRVJFIGkuc2VsbGVyIElTIE5VTEwgT1IgaS5zZWxsZXIgPD4gdS5uYW1lCiAgYCkKICBpZiAobWlzbWF0Y2hlZC5sZW5ndGggPT09IDApIHsKICAgIHJldHVybiAwCiAgfQogIGF3YWl0IHJ1bihgCiAgICBVUERBVEUgaXRlbXMKICAgICAgIFNFVCBzZWxsZXIgPSAoU0VMRUNUIG5hbWUgRlJPTSB1c2VycyBXSEVSRSB1c2Vycy5pZCA9IGl0ZW1zLm93bmVyX2lkKQogICAgIFdIRVJFIG93bmVyX2lkIElTIE5PVCBOVUxMCiAgICAgICBBTkQgRVhJU1RTIChTRUxFQ1QgMSBGUk9NIHVzZXJzIFdIRVJFIHVzZXJzLmlkID0gaXRlbXMub3duZXJfaWQpCiAgYCkKICByZXR1cm4gbWlzbWF0Y2hlZC5sZW5ndGgKfQo=
+import { all, run } from './db.js'
+
+/**
+ * 修正历史演示数据：商品 seller 必须与 owner_id 对应的真实用户昵称一致。
+ *
+ * 早期种子数据（src/seed-market.js、supabase/seed.sql）把模板里的虚拟卖家名
+ * （糖罐克拉酱 / 小卡收纳中 / 发光物小铺 等）写进了 items.seller，但 owner_id
+ * 全部指向真实小程序账号。于是按 owner_id 取「TA 的在售闲置」时，用户主页里
+ * 会出现显示成别人名字的商品。
+ *
+ * 幂等，可在服务启动时执行；SQLite 与 Postgres 共用同一套相关子查询写法。
+ * 返回被修正的商品数量。
+ */
+export async function normalizeItemSellers() {
+  const mismatched = await all(`
+    SELECT i.id, i.seller, u.name AS owner_name
+    FROM items i JOIN users u ON u.id = i.owner_id
+    WHERE i.seller IS NULL OR i.seller <> u.name
+  `)
+  if (mismatched.length === 0) {
+    return 0
+  }
+  await run(`
+    UPDATE items
+       SET seller = (SELECT name FROM users WHERE users.id = items.owner_id)
+     WHERE owner_id IS NOT NULL
+       AND EXISTS (SELECT 1 FROM users WHERE users.id = items.owner_id)
+  `)
+  return mismatched.length
+}

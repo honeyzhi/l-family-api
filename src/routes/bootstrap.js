@@ -1,1 +1,83 @@
-aW1wb3J0IHsgZ2V0QXV0aFVzZXIsIHJlc29sdmVVc2VyIH0gZnJvbSAnLi4vYXV0aC5qcycKaW1wb3J0IHsgYWxsIH0gZnJvbSAnLi4vZGIuanMnCmltcG9ydCB7IGRlY29yYXRlSXRlbXNXaXRoV2FudHMgfSBmcm9tICcuLi9pdGVtLXdhbnRzLmpzJwppbXBvcnQgewogIG1hcEFkZHJlc3MsCiAgbWFwQXJjaGl2ZUNhcmQsCiAgbWFwTWVzc2FnZSwKICBtYXBPcmRlciwKICBtYXBQb3N0LAogIG1hcFJldmlldywKICBtYXBTb2xkSXRlbSwKICBtYXBUaHJlYWQsCn0gZnJvbSAnLi4vbWFwcGVycy5qcycKaW1wb3J0IHsgb2sgfSBmcm9tICcuLi9yZXNwb25zZS5qcycKCi8qKgogKiDkuIDmrKHmgKfmi4nlj5bliY3nq68gc3RvcmUg6ZyA6KaB55qE5YWo6YOo5pWw5o2u77yI5ZCv5Yqo5pe2IGh5ZHJhdGXvvInjgIIKICog5ZCE5Lu95pWw5o2u5LqS5LiN5L6d6LWW77yM5bm26KGM5p+l6K+i5Lul57yp55+t5LqR56uv5pWw5o2u5bqT55qE572R57uc5b6A6L+U6ICX5pe244CCCiAqLwpleHBvcnQgZnVuY3Rpb24gcmVnaXN0ZXJCb290c3RyYXBSb3V0ZShyb3V0ZXIpIHsKICByb3V0ZXIuZ2V0KCcvYXBpL2Jvb3RzdHJhcCcsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgY29uc3QgW3VzZXIsIGxvZ2dlZEluLCBpdGVtUm93c10gPSBhd2FpdCBQcm9taXNlLmFsbChbCiAgICAgIHJlc29sdmVVc2VyKHJlcSksCiAgICAgIGdldEF1dGhVc2VyKHJlcSksCiAgICAgIGFsbCgnU0VMRUNUICogRlJPTSBpdGVtcyBXSEVSRSBzdGF0dXMgPSBcJ29uc2FsZVwnIE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQywgaWQgREVTQycpLAogICAgXSkKCiAgICBjb25zdCB1c2VySWQgPSB1c2VyLmlkCiAgICBjb25zdCBbCiAgICAgIGl0ZW1zLAogICAgICBzb2xkSXRlbVJvd3MsCiAgICAgIGFyY2hpdmVDYXJkUm93cywKICAgICAgb3JkZXJSb3dzLAogICAgICBhZGRyZXNzUm93cywKICAgICAgdGhyZWFkUm93cywKICAgICAgc2VhcmNoSGlzdG9yeVJvd3MsCiAgICAgIGJyb3dzZUhpc3RvcnlSb3dzLAogICAgICBwb3N0Um93cywKICAgICAgcmV2aWV3Um93cywKICAgIF0gPSBhd2FpdCBQcm9taXNlLmFsbChbCiAgICAgIGRlY29yYXRlSXRlbXNXaXRoV2FudHMoaXRlbVJvd3MsIHVzZXIpLAogICAgICBhbGwoJ1NFTEVDVCAqIEZST00gc29sZF9pdGVtcyBXSEVSRSBvd25lcl9pZCA9ID8gT1JERVIgQlkgaWQgQVNDJywgdXNlcklkKSwKICAgICAgYWxsKCdTRUxFQ1QgKiBGUk9NIGFyY2hpdmVfY2FyZHMgV0hFUkUgb3duZXJfaWQgPSA/IE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQywgaWQgREVTQycsIHVzZXJJZCksCiAgICAgIGFsbCgnU0VMRUNUICogRlJPTSBvcmRlcnMgV0hFUkUgYnV5ZXJfaWQgPSA/IE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQywgaWQgREVTQycsIHVzZXJJZCksCiAgICAgIGFsbCgnU0VMRUNUICogRlJPTSBhZGRyZXNzZXMgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgaXNfZGVmYXVsdCBERVNDLCBjcmVhdGVkX2F0IERFU0MsIGlkIERFU0MnLCB1c2VySWQpLAogICAgICBhbGwoJ1NFTEVDVCAqIEZST00gY2hhdF90aHJlYWRzIFdIRVJFIHVzZXJfaWQgPSA/IE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQycsIHVzZXJJZCksCiAgICAgIGFsbCgnU0VMRUNUIGtleXdvcmQgRlJPTSBzZWFyY2hfaGlzdG9yeSBXSEVSRSB1c2VyX2lkID0gPyBPUkRFUiBCWSBjcmVhdGVkX2F0IERFU0MsIGlkIERFU0MgTElNSVQgMTAnLCB1c2VySWQpLAogICAgICBhbGwoJ1NFTEVDVCBpdGVtX2lkIEZST00gYnJvd3NlX2hpc3RvcnkgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgdmlld2VkX2F0IERFU0MgTElNSVQgNTAnLCB1c2VySWQpLAogICAgICBhbGwoJ1NFTEVDVCAqIEZST00gcG9zdHMgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgaWQgQVNDJywgdXNlcklkKSwKICAgICAgYWxsKCdTRUxFQ1QgKiBGUk9NIHJldmlld3MgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgaWQgQVNDJywgdXNlcklkKSwKICAgIF0pCgogICAgLy8g5q+P5Liq5Lya6K+d55qE5raI5oGv5oyJ5Y2W5a625b2S5qGj77yM5ZCM5qC35bm25Y+R5ouJ5Y+WCiAgICBjb25zdCBjaGF0VGhyZWFkcyA9IHRocmVhZFJvd3MubWFwKG1hcFRocmVhZCkKICAgIGNvbnN0IGNoYXRzID0ge30KICAgIGNvbnN0IG1lc3NhZ2VHcm91cHMgPSBhd2FpdCBQcm9taXNlLmFsbChjaGF0VGhyZWFkcy5tYXAodGhyZWFkID0+CiAgICAgIGFsbCgKICAgICAgICAnU0VMRUNUICogRlJPTSBjaGF0X21lc3NhZ2VzIFdIRVJFIHVzZXJfaWQgPSA/IEFORCBzZWxsZXIgPSA/IE9SREVSIEJZIGNyZWF0ZWRfYXQgQVNDLCBpZCBBU0MnLAogICAgICAgIHVzZXJJZCwKICAgICAgICB0aHJlYWQuc2VsbGVyLAogICAgICApLAogICAgKSkKICAgIGZvciAoY29uc3QgW2luZGV4LCB0aHJlYWRdIG9mIGNoYXRUaHJlYWRzLmVudHJpZXMoKSkgewogICAgICBjaGF0c1t0aHJlYWQuc2VsbGVyXSA9IG1lc3NhZ2VHcm91cHNbaW5kZXhdLm1hcChtYXBNZXNzYWdlKQogICAgfQoKICAgIG9rKHJlcywgewogICAgICB1c2VyUHJvZmlsZTogeyBuYW1lOiB1c2VyLm5hbWUsIGJpbzogdXNlci5iaW8sIGF2YXRhcjogdXNlci5hdmF0YXIgfSwKICAgICAgbG9nZ2VkSW46IEJvb2xlYW4obG9nZ2VkSW4pLAogICAgICBpdGVtcywKICAgICAgc29sZEl0ZW1zOiBzb2xkSXRlbVJvd3MubWFwKG1hcFNvbGRJdGVtKSwKICAgICAgYXJjaGl2ZUNhcmRzOiBhcmNoaXZlQ2FyZFJvd3MubWFwKG1hcEFyY2hpdmVDYXJkKSwKICAgICAgb3JkZXJzOiBvcmRlclJvd3MubWFwKG1hcE9yZGVyKSwKICAgICAgYWRkcmVzc2VzOiBhZGRyZXNzUm93cy5tYXAobWFwQWRkcmVzcyksCiAgICAgIGNoYXRUaHJlYWRzLAogICAgICBjaGF0cywKICAgICAgc2VhcmNoSGlzdG9yeTogc2VhcmNoSGlzdG9yeVJvd3MubWFwKHJvdyA9PiByb3cua2V5d29yZCksCiAgICAgIGJyb3dzZUhpc3RvcnlJZHM6IGJyb3dzZUhpc3RvcnlSb3dzLm1hcChyb3cgPT4gcm93Lml0ZW1faWQpLAogICAgICBwb3N0czogcG9zdFJvd3MubWFwKG1hcFBvc3QpLAogICAgICByZXZpZXdzOiByZXZpZXdSb3dzLm1hcChtYXBSZXZpZXcpLAogICAgfSkKICB9KQp9Cg==
+import { getAuthUser, resolveUser } from '../auth.js'
+import { all } from '../db.js'
+import { decorateItemsWithWants } from '../item-wants.js'
+import {
+  mapAddress,
+  mapArchiveCard,
+  mapMessage,
+  mapOrder,
+  mapPost,
+  mapReview,
+  mapSoldItem,
+  mapThread,
+} from '../mappers.js'
+import { ok } from '../response.js'
+
+/**
+ * 一次性拉取前端 store 需要的全部数据（启动时 hydrate）。
+ * 各份数据互不依赖，并行查询以缩短云端数据库的网络往返耗时。
+ */
+export function registerBootstrapRoute(router) {
+  router.get('/api/bootstrap', async (req, res) => {
+    const [user, loggedIn, itemRows] = await Promise.all([
+      resolveUser(req),
+      getAuthUser(req),
+      all('SELECT * FROM items WHERE status = \'onsale\' ORDER BY created_at DESC, id DESC'),
+    ])
+
+    const userId = user.id
+    const [
+      items,
+      soldItemRows,
+      archiveCardRows,
+      orderRows,
+      addressRows,
+      threadRows,
+      searchHistoryRows,
+      browseHistoryRows,
+      postRows,
+      reviewRows,
+    ] = await Promise.all([
+      decorateItemsWithWants(itemRows, user),
+      all('SELECT * FROM sold_items WHERE owner_id = ? ORDER BY id ASC', userId),
+      all('SELECT * FROM archive_cards WHERE owner_id = ? ORDER BY created_at DESC, id DESC', userId),
+      all('SELECT * FROM orders WHERE buyer_id = ? ORDER BY created_at DESC, id DESC', userId),
+      all('SELECT * FROM addresses WHERE user_id = ? ORDER BY is_default DESC, created_at DESC, id DESC', userId),
+      all('SELECT * FROM chat_threads WHERE user_id = ? ORDER BY created_at DESC', userId),
+      all('SELECT keyword FROM search_history WHERE user_id = ? ORDER BY created_at DESC, id DESC LIMIT 10', userId),
+      all('SELECT item_id FROM browse_history WHERE user_id = ? ORDER BY viewed_at DESC LIMIT 50', userId),
+      all('SELECT * FROM posts WHERE user_id = ? ORDER BY id ASC', userId),
+      all('SELECT * FROM reviews WHERE user_id = ? ORDER BY id ASC', userId),
+    ])
+
+    // 每个会话的消息按卖家归档，同样并发拉取
+    const chatThreads = threadRows.map(mapThread)
+    const chats = {}
+    const messageGroups = await Promise.all(chatThreads.map(thread =>
+      all(
+        'SELECT * FROM chat_messages WHERE user_id = ? AND seller = ? ORDER BY created_at ASC, id ASC',
+        userId,
+        thread.seller,
+      ),
+    ))
+    for (const [index, thread] of chatThreads.entries()) {
+      chats[thread.seller] = messageGroups[index].map(mapMessage)
+    }
+
+    ok(res, {
+      userProfile: { name: user.name, bio: user.bio, avatar: user.avatar },
+      loggedIn: Boolean(loggedIn),
+      items,
+      soldItems: soldItemRows.map(mapSoldItem),
+      archiveCards: archiveCardRows.map(mapArchiveCard),
+      orders: orderRows.map(mapOrder),
+      addresses: addressRows.map(mapAddress),
+      chatThreads,
+      chats,
+      searchHistory: searchHistoryRows.map(row => row.keyword),
+      browseHistoryIds: browseHistoryRows.map(row => row.item_id),
+      posts: postRows.map(mapPost),
+      reviews: reviewRows.map(mapReview),
+    })
+  })
+}

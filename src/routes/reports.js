@@ -1,1 +1,32 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBydW4gfSBmcm9tICcuLi9kYi5qcycKaW1wb3J0IHsgQmFkUmVxdWVzdEVycm9yLCBjcmVhdGVkLCByZWFkSnNvbiwgcmVxdWlyZUZpZWxkcyB9IGZyb20gJy4uL3Jlc3BvbnNlLmpzJwoKY29uc3QgVEFSR0VUX1RZUEVTID0gWydpdGVtcycsICdwb3N0cycsICdyZXZpZXdzJywgJ2NoYXRzJ10KCi8qKiDlsI/nqIvluo/mj5DkuqTkuL7miqXvvIzov5vlhaXlkI7lj7DlrqHmoLjpmJ/liJcgKi8KZXhwb3J0IGZ1bmN0aW9uIHJlZ2lzdGVyUmVwb3J0Um91dGVzKHJvdXRlcikgewogIHJvdXRlci5wb3N0KCcvYXBpL3JlcG9ydHMnLCBhc3luYyAocmVxLCByZXMpID0+IHsKICAgIGNvbnN0IHVzZXIgPSBhd2FpdCByZXNvbHZlVXNlcihyZXEpCiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb24ocmVxKQogICAgcmVxdWlyZUZpZWxkcyhib2R5LCBbJ3RhcmdldFR5cGUnLCAndGFyZ2V0SWQnXSkKICAgIGNvbnN0IHRhcmdldFR5cGUgPSBTdHJpbmcoYm9keS50YXJnZXRUeXBlKQogICAgaWYgKCFUQVJHRVRfVFlQRVMuaW5jbHVkZXModGFyZ2V0VHlwZSkpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcihg5Li+5oql57G75Z6L5b+F6aG75piv77yaJHtUQVJHRVRfVFlQRVMuam9pbignIC8gJyl9YCkKICAgIH0KICAgIGNvbnN0IHJlYXNvbiA9IFN0cmluZyhib2R5LnJlYXNvbiB8fCAnJykudHJpbSgpCiAgICBpZiAocmVhc29uLmxlbmd0aCA+IDIwMCkgewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfkuL7miqXljp/lm6DmnIDlpJogMjAwIOWtlycpCiAgICB9CiAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBydW4oCiAgICAgIGBJTlNFUlQgSU5UTyByZXBvcnRzICh0YXJnZXRfdHlwZSwgdGFyZ2V0X2lkLCByZWFzb24sIHJlcG9ydGVyX2lkLCBzdGF0dXMsIGNyZWF0ZWRfYXQpCiAgICAgICBWQUxVRVMgKD8sID8sID8sID8sICdwZW5kaW5nJywgPykgUkVUVVJOSU5HIGlkYCwKICAgICAgdGFyZ2V0VHlwZSwKICAgICAgU3RyaW5nKGJvZHkudGFyZ2V0SWQpLAogICAgICByZWFzb24sCiAgICAgIHVzZXIuaWQsCiAgICAgIG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwKICAgICkKICAgIGNyZWF0ZWQocmVzLCB7IGlkOiBOdW1iZXIocmVzdWx0Lmxhc3RJbnNlcnRSb3dpZCksIHN0YXR1czogJ3BlbmRpbmcnIH0sICfkuL7miqXlt7Lmj5DkuqQnKQogIH0pCn0K
+import { resolveUser } from '../auth.js'
+import { run } from '../db.js'
+import { BadRequestError, created, readJson, requireFields } from '../response.js'
+
+const TARGET_TYPES = ['items', 'posts', 'reviews', 'chats']
+
+/** 小程序提交举报，进入后台审核队列 */
+export function registerReportRoutes(router) {
+  router.post('/api/reports', async (req, res) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    requireFields(body, ['targetType', 'targetId'])
+    const targetType = String(body.targetType)
+    if (!TARGET_TYPES.includes(targetType)) {
+      throw new BadRequestError(`举报类型必须是：${TARGET_TYPES.join(' / ')}`)
+    }
+    const reason = String(body.reason || '').trim()
+    if (reason.length > 200) {
+      throw new BadRequestError('举报原因最多 200 字')
+    }
+    const result = await run(
+      `INSERT INTO reports (target_type, target_id, reason, reporter_id, status, created_at)
+       VALUES (?, ?, ?, ?, 'pending', ?) RETURNING id`,
+      targetType,
+      String(body.targetId),
+      reason,
+      user.id,
+      new Date().toISOString(),
+    )
+    created(res, { id: Number(result.lastInsertRowid), status: 'pending' }, '举报已提交')
+  })
+}

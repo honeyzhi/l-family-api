@@ -1,1 +1,236 @@
-aW1wb3J0IHsgc2VlZEFkbWluSWZFbXB0eSB9IGZyb20gJy4vYWRtaW4vc2VlZC5qcycKaW1wb3J0IHsgZW5zdXJlVXNlckFyY2hpdmVDYXJkcyB9IGZyb20gJy4vYXJjaGl2ZS1pbml0LmpzJwppbXBvcnQgeyBiYWNrZmlsbEl0ZW1BdHRyaWJ1dGVzLCBidWlsZEl0ZW1BdHRycyB9IGZyb20gJy4vYmFja2ZpbGwtaXRlbXMuanMnCmltcG9ydCB7IGFsbCwgZGlhbGVjdCwgZ2V0LCBpbml0U2NoZW1hLCBydW4sIHRyYW5zYWN0aW9uIH0gZnJvbSAnLi9kYi5qcycKaW1wb3J0IHsgQ0FSRF9DQVRBTE9HLCBlbnN1cmVDYXJkQ2F0YWxvZyB9IGZyb20gJy4vc2VlZC1jYXRhbG9nLmpzJwppbXBvcnQgeyBlbnN1cmVDYXRlZ29yaWVzIH0gZnJvbSAnLi9zZWVkLWNhdGVnb3JpZXMuanMnCmltcG9ydCB7CiAgREVNT19VU0VSLAogIFNFRURfQUREUkVTU0VTLAogIFNFRURfQVJDSElWRV9DQVJEUywKICBTRUVEX0JST1dTRV9ISVNUT1JZLAogIFNFRURfQ0hBVFMsCiAgU0VFRF9JVEVNUywKICBTRUVEX09SREVSUywKICBTRUVEX1BPU1RTLAogIFNFRURfUkVWSUVXUywKICBTRUVEX1NFQVJDSF9ISVNUT1JZLAogIFNFRURfU09MRF9JVEVNUywKICBTRUVEX1NVUFBPUlRfVEhSRUFELAogIFNFRURfVEhSRUFEUywKfSBmcm9tICcuL3NlZWQtZGF0YS5qcycKCmNvbnN0IFRBQkxFUyA9IFsKICAncmV2aWV3cycsCiAgJ3Bvc3RzJywKICAnYnJvd3NlX2hpc3RvcnknLAogICdzZWFyY2hfaGlzdG9yeScsCiAgJ2NoYXRfbWVzc2FnZXMnLAogICdjaGF0X3RocmVhZHMnLAogICdhZGRyZXNzZXMnLAogICdvcmRlcnMnLAogICdhcmNoaXZlX2NhcmRzJywKICAnY2FyZF9jYXRhbG9nJywKICAnc29sZF9pdGVtcycsCiAgJ2l0ZW1fd2FudHMnLAogICdpdGVtcycsCiAgJ2NhdGVnb3JpZXMnLAogICdzZXNzaW9ucycsCiAgJ3VzZXJzJywKICAnYWRtaW5fc2Vzc2lvbnMnLAogICdhZG1pbl9yb2xlX21lbnVzJywKICAnYWRtaW5fdXNlcl9yb2xlcycsCiAgJ2FkbWluX21lbnVzJywKICAnYWRtaW5fcm9sZXMnLAogICdhZG1pbl91c2VycycsCl0KCmFzeW5jIGZ1bmN0aW9uIHJlc2V0RGF0YSgpIHsKICBpZiAoZGlhbGVjdCA9PT0gJ3Bvc3RncmVzJykgewogICAgYXdhaXQgcnVuKGBUUlVOQ0FURSBUQUJMRSAke1RBQkxFUy5tYXAodGFibGUgPT4gYHB1YmxpYy4ke3RhYmxlfWApLmpvaW4oJywgJyl9IFJFU1RBUlQgSURFTlRJVFkgQ0FTQ0FERWApCiAgICByZXR1cm4KICB9CiAgZm9yIChjb25zdCB0YWJsZSBvZiBUQUJMRVMpIHsKICAgIGF3YWl0IHJ1bihgREVMRVRFIEZST00gJHt0YWJsZX1gKQogIH0KICBhd2FpdCBydW4oJ0RFTEVURSBGUk9NIHNxbGl0ZV9zZXF1ZW5jZScpCn0KCi8qKiBQb3N0Z3JlcyBpZGVudGl0eSDluo/liJflnKjmmL7lvI8gaWQg5o+S5YWl5ZCO6ZyA6KaB5omL5Yqo5qCh5YeGICovCmFzeW5jIGZ1bmN0aW9uIHN5bmNTZXF1ZW5jZXMoKSB7CiAgaWYgKGRpYWxlY3QgIT09ICdwb3N0Z3JlcycpIHsKICAgIHJldHVybgogIH0KICBmb3IgKGNvbnN0IFt0YWJsZSwgY29sdW1uXSBvZiBbCiAgICBbJ3VzZXJzJywgJ2lkJ10sCiAgICBbJ2l0ZW1zJywgJ2lkJ10sCiAgICBbJ3NvbGRfaXRlbXMnLCAnaWQnXSwKICAgIFsnc2VhcmNoX2hpc3RvcnknLCAnaWQnXSwKICAgIFsncG9zdHMnLCAnaWQnXSwKICAgIFsncmV2aWV3cycsICdpZCddLAogICAgWydhZG1pbl91c2VycycsICdpZCddLAogICAgWydhZG1pbl9yb2xlcycsICdpZCddLAogICAgWydhZG1pbl9tZW51cycsICdpZCddLAogIF0pIHsKICAgIGF3YWl0IHJ1bigKICAgICAgYFNFTEVDVCBzZXR2YWwocGdfZ2V0X3NlcmlhbF9zZXF1ZW5jZSgncHVibGljLiR7dGFibGV9JywgJyR7Y29sdW1ufScpLCBjb2FsZXNjZSgoU0VMRUNUIG1heCgke2NvbHVtbn0pIEZST00gcHVibGljLiR7dGFibGV9KSwgMSkpYCwKICAgICkKICB9Cn0KCi8qKgogKiDpppbmrKHlkK/liqjvvIjmiJYgLS1yZXNldO+8ieaXtuWGmeWFpeWIneWni+aVsOaNruOAggogKiBAcmV0dXJucyDmmK/lkKblhpnlhaXkuobmlbDmja4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzZWVkSWZFbXB0eSh7IHJlc2V0ID0gZmFsc2UgfSA9IHt9KSB7CiAgaW5pdFNjaGVtYSgpCgogIGlmIChyZXNldCkgewogICAgYXdhaXQgcmVzZXREYXRhKCkKICB9CgogIC8vIOWFqOermeWFseS6q+WNoeaxoOOAgeWTgeexu+S4juWQjuWPsCBSQkFDIOeLrOeri+WIpOaWre+8jOW3suacieW6lOeUqOaVsOaNrueahOW6k+S5n+S8muihpem9kAogIGF3YWl0IGVuc3VyZUNhcmRDYXRhbG9nKCkKICBhd2FpdCBlbnN1cmVDYXRlZ29yaWVzKCkKICBjb25zdCBhZG1pblNlZWRlZCA9IGF3YWl0IHNlZWRBZG1pbklmRW1wdHkoKQoKICBjb25zdCByb3cgPSBhd2FpdCBnZXQoJ1NFTEVDVCBDT1VOVCgqKSBBUyBjb3VudCBGUk9NIHVzZXJzJykKICBpZiAoTnVtYmVyKHJvdy5jb3VudCkgPiAwKSB7CiAgICAvLyDml6fotKblj7flhZzlupXooaXpvZDkuKrkurrlm77pibTnirbmgIHkuI4gY2F0YWxvZ19pZCDlhbPogZTvvIjluYLnrYnvvIkKICAgIGNvbnN0IHVzZXJzID0gYXdhaXQgYWxsKCdTRUxFQ1QgaWQgRlJPTSB1c2VycycpCiAgICBmb3IgKGNvbnN0IHVzZXIgb2YgdXNlcnMpIHsKICAgICAgYXdhaXQgZW5zdXJlVXNlckFyY2hpdmVDYXJkcyh1c2VyLmlkKQogICAgfQogICAgYXdhaXQgYmFja2ZpbGxJdGVtQXR0cmlidXRlcygpCiAgICByZXR1cm4gYWRtaW5TZWVkZWQKICB9CgogIGF3YWl0IHRyYW5zYWN0aW9uKGFzeW5jICgpID0+IHsKICAgIGNvbnN0IG5vdyA9IERhdGUubm93KCkKICAgIGNvbnN0IHN0YW1wID0gaW5kZXggPT4gbmV3IERhdGUobm93IC0gaW5kZXggKiAxMDAwKS50b0lTT1N0cmluZygpCgogICAgY29uc3QgdXNlclJlcyA9IGF3YWl0IHJ1bigKICAgICAgYElOU0VSVCBJTlRPIHVzZXJzICh1c2VybmFtZSwgcGFzc3dvcmQsIG5hbWUsIGJpbywgYXZhdGFyLCBwaG9uZSwgZW1haWwpCiAgICAgICBWQUxVRVMgKD8sID8sID8sID8sID8sID8sID8pIFJFVFVSTklORyBpZGAsCiAgICAgIERFTU9fVVNFUi51c2VybmFtZSwKICAgICAgREVNT19VU0VSLnBhc3N3b3JkLAogICAgICBERU1PX1VTRVIubmFtZSwKICAgICAgREVNT19VU0VSLmJpbywKICAgICAgREVNT19VU0VSLmF2YXRhciwKICAgICAgREVNT19VU0VSLnBob25lLAogICAgICBERU1PX1VTRVIuZW1haWwsCiAgICApCiAgICBjb25zdCB1c2VySWQgPSBOdW1iZXIodXNlclJlcy5sYXN0SW5zZXJ0Um93aWQpCgogICAgLy8g56eN5a2Q5ZWG5ZOB5oyJ5Zu+54mH5YWz6IGU5YWx5Lqr5Y2h5rGg77yM6KGl6b2QIGNhdGFsb2dfaWQgLyBjb25kaXRpb24gLyBhdHRycyDliqjmgIHlsZ7mgKcKICAgIGNvbnN0IGNhdGFsb2dCeUltZyA9IG5ldyBNYXAoQ0FSRF9DQVRBTE9HLm1hcChjYXJkID0+IFtjYXJkLmltZywgY2FyZF0pKQogICAgZm9yIChjb25zdCBbaW5kZXgsIGl0ZW1dIG9mIFNFRURfSVRFTVMuZW50cmllcygpKSB7CiAgICAgIGNvbnN0IGNhdGFsb2cgPSBjYXRhbG9nQnlJbWcuZ2V0KGl0ZW0uaW1nKQogICAgICBjb25zdCBhdHRycyA9IGJ1aWxkSXRlbUF0dHJzKGl0ZW0uY2F0LCBjYXRhbG9nKQogICAgICBhd2FpdCBydW4oCiAgICAgICAgYElOU0VSVCBJTlRPIGl0ZW1zCiAgICAgICAgICAgKGlkLCBvd25lcl9pZCwgdGl0bGUsIGNhdCwgcHJpY2UsIHN3YXAsIHNoaXBwaW5nLCBzZWxsZXIsIGltZywgd2FudGVkLCBtaW5lLAogICAgICAgICAgICBjYXRhbG9nX2lkLCBjb25kaXRpb24sIGF0dHJzLCBpbWFnZXMsIGNyZWF0ZWRfYXQpCiAgICAgICAgIFZBTFVFUyAoPywgPywgPywgPywgPywgPywgPywgPywgPywgPywgPywgPywgPywgPywgPywgPylgLAogICAgICAgIGl0ZW0uaWQsIHVzZXJJZCwgaXRlbS50aXRsZSwgaXRlbS5jYXQsIGl0ZW0ucHJpY2UsCiAgICAgICAgLy8g56eN5a2Q5ZWG5ZOB55qEIHNlbGxlciDmmK/mqKHmnb/omZrmi5/ljZblrrblkI3vvIznu5/kuIDmlLnkuLrmiYDlsZ7nnJ/lrp7nlKjmiLfmmLXnp7AKICAgICAgICBpdGVtLnN3YXAsIGl0ZW0uc2hpcHBpbmcsIERFTU9fVVNFUi5uYW1lLCBpdGVtLmltZywKICAgICAgICBpdGVtLndhbnRlZCwgaXRlbS5taW5lLCBjYXRhbG9nPy5pZCB8fCBudWxsLCAn5Yeg5LmO5YWo5pawJywKICAgICAgICBKU09OLnN0cmluZ2lmeShhdHRycyksICdbXScsIHN0YW1wKGluZGV4KSwKICAgICAgKQogICAgfQoKICAgIGZvciAoY29uc3Qgc29sZCBvZiBTRUVEX1NPTERfSVRFTVMpIHsKICAgICAgYXdhaXQgcnVuKAogICAgICAgIGBJTlNFUlQgSU5UTyBzb2xkX2l0ZW1zIChvd25lcl9pZCwgdGl0bGUsIGNhdCwgcHJpY2UsIHNlbGxlciwgaW1nKSBWQUxVRVMgKD8sID8sID8sID8sID8sID8pYCwKICAgICAgICB1c2VySWQsIHNvbGQudGl0bGUsIHNvbGQuY2F0LCBzb2xkLnByaWNlLCBzb2xkLnNlbGxlciwgc29sZC5pbWcsCiAgICAgICkKICAgIH0KCiAgICBmb3IgKGNvbnN0IFtpbmRleCwgY2FyZF0gb2YgU0VFRF9BUkNISVZFX0NBUkRTLmVudHJpZXMoKSkgewogICAgICBhd2FpdCBydW4oCiAgICAgICAgYElOU0VSVCBJTlRPIGFyY2hpdmVfY2FyZHMgKGlkLCBvd25lcl9pZCwgY2F0YWxvZ19pZCwgbmFtZSwgbWVtYmVyLCBhbGJ1bSwgbWV0YSwgaW1nLCBzdGF0ZSwgY3JlYXRlZF9hdCkKICAgICAgICAgVkFMVUVTICg/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/KWAsCiAgICAgICAgY2FyZC5pZCwgdXNlcklkLCBjYXJkLmlkLCBjYXJkLm5hbWUsIGNhcmQubWVtYmVyLCBjYXJkLmFsYnVtLCBjYXJkLm1ldGEsIGNhcmQuaW1nLCBjYXJkLnN0YXRlLCBzdGFtcChpbmRleCksCiAgICAgICkKICAgIH0KCiAgICBmb3IgKGNvbnN0IFtpbmRleCwgb3JkZXJdIG9mIFNFRURfT1JERVJTLmVudHJpZXMoKSkgewogICAgICBhd2FpdCBydW4oCiAgICAgICAgYElOU0VSVCBJTlRPIG9yZGVycyAoaWQsIGJ1eWVyX2lkLCB0aXRsZSwgcHJpY2UsIHN0YXR1cywgc2VsbGVyLCBpbWcsIGFjdGlvbiwgY3JlYXRlZF9hdCkKICAgICAgICAgVkFMVUVTICg/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/KWAsCiAgICAgICAgb3JkZXIuaWQsIHVzZXJJZCwgb3JkZXIudGl0bGUsIG9yZGVyLnByaWNlLCBvcmRlci5zdGF0dXMsIG9yZGVyLnNlbGxlciwgb3JkZXIuaW1nLAogICAgICAgIG9yZGVyLmFjdGlvbiwgc3RhbXAoaW5kZXgpLAogICAgICApCiAgICB9CgogICAgZm9yIChjb25zdCBbaW5kZXgsIGFkZHJlc3NdIG9mIFNFRURfQUREUkVTU0VTLmVudHJpZXMoKSkgewogICAgICBhd2FpdCBydW4oCiAgICAgICAgYElOU0VSVCBJTlRPIGFkZHJlc3NlcyAoaWQsIHVzZXJfaWQsIG5hbWUsIHBob25lLCBkZXRhaWwsIHNob3J0LCBpc19kZWZhdWx0LCBjcmVhdGVkX2F0KQogICAgICAgICBWQUxVRVMgKD8sID8sID8sID8sID8sID8sID8sID8pYCwKICAgICAgICBhZGRyZXNzLmlkLCB1c2VySWQsIGFkZHJlc3MubmFtZSwgYWRkcmVzcy5waG9uZSwgYWRkcmVzcy5kZXRhaWwsIGFkZHJlc3Muc2hvcnQsCiAgICAgICAgYWRkcmVzcy5pc0RlZmF1bHQsIHN0YW1wKGluZGV4KSwKICAgICAgKQogICAgfQoKICAgIGNvbnN0IGFsbFRocmVhZHMgPSBbLi4uU0VFRF9USFJFQURTLCBTRUVEX1NVUFBPUlRfVEhSRUFEXQogICAgZm9yIChjb25zdCBbaW5kZXgsIHRocmVhZF0gb2YgYWxsVGhyZWFkcy5lbnRyaWVzKCkpIHsKICAgICAgYXdhaXQgcnVuKAogICAgICAgIGBJTlNFUlQgSU5UTyBjaGF0X3RocmVhZHMgKHVzZXJfaWQsIHNlbGxlciwgYXZhdGFyLCBwcmV2aWV3LCB0aW1lLCB1bnJlYWQsIGl0ZW1faW1nLCBjcmVhdGVkX2F0KQogICAgICAgICBWQUxVRVMgKD8sID8sID8sID8sID8sID8sID8sID8pYCwKICAgICAgICB1c2VySWQsIHRocmVhZC5zZWxsZXIsIHRocmVhZC5hdmF0YXIsIHRocmVhZC5wcmV2aWV3LCB0aHJlYWQudGltZSwKICAgICAgICB0aHJlYWQudW5yZWFkLCB0aHJlYWQuaXRlbUltZywgc3RhbXAoaW5kZXgpLAogICAgICApCiAgICB9CgogICAgZm9yIChjb25zdCBbc2VsbGVyLCBtZXNzYWdlc10gb2YgT2JqZWN0LmVudHJpZXMoU0VFRF9DSEFUUykpIHsKICAgICAgZm9yIChjb25zdCBbaW5kZXgsIG1lc3NhZ2VdIG9mIG1lc3NhZ2VzLmVudHJpZXMoKSkgewogICAgICAgIGF3YWl0IHJ1bigKICAgICAgICAgIGBJTlNFUlQgSU5UTyBjaGF0X21lc3NhZ2VzIChpZCwgdXNlcl9pZCwgc2VsbGVyLCBmcm9tX3JvbGUsIHRleHQsIHRpbWUpCiAgICAgICAgICAgVkFMVUVTICg/LCA/LCA/LCA/LCA/LCA/KWAsCiAgICAgICAgICBgJHtzZWxsZXJ9LSR7aW5kZXh9YCwgdXNlcklkLCBzZWxsZXIsIG1lc3NhZ2UuZnJvbSwgbWVzc2FnZS50ZXh0LCBtZXNzYWdlLnRpbWUsCiAgICAgICAgKQogICAgICB9CiAgICB9CgogICAgZm9yIChjb25zdCBbaW5kZXgsIGtleXdvcmRdIG9mIFNFRURfU0VBUkNIX0hJU1RPUlkuZW50cmllcygpKSB7CiAgICAgIGF3YWl0IHJ1bigKICAgICAgICAnSU5TRVJUIElOVE8gc2VhcmNoX2hpc3RvcnkgKHVzZXJfaWQsIGtleXdvcmQsIGNyZWF0ZWRfYXQpIFZBTFVFUyAoPywgPywgPyknLAogICAgICAgIHVzZXJJZCwga2V5d29yZCwgbm93IC0gaW5kZXggKiAxMDAwLAogICAgICApCiAgICB9CgogICAgZm9yIChjb25zdCBbaW5kZXgsIGl0ZW1JZF0gb2YgU0VFRF9CUk9XU0VfSElTVE9SWS5lbnRyaWVzKCkpIHsKICAgICAgYXdhaXQgcnVuKAogICAgICAgICdJTlNFUlQgSU5UTyBicm93c2VfaGlzdG9yeSAodXNlcl9pZCwgaXRlbV9pZCwgdmlld2VkX2F0KSBWQUxVRVMgKD8sID8sID8pJywKICAgICAgICB1c2VySWQsIGl0ZW1JZCwgbm93IC0gaW5kZXggKiAxMDAwLAogICAgICApCiAgICB9CgogICAgZm9yIChjb25zdCBwb3N0IG9mIFNFRURfUE9TVFMpIHsKICAgICAgYXdhaXQgcnVuKAogICAgICAgIGBJTlNFUlQgSU5UTyBwb3N0cyAodXNlcl9pZCwgdGV4dCwgaW1hZ2VzLCB0aW1lLCBsaWtlcywgY29tbWVudHMsIGxpa2VkKQogICAgICAgICBWQUxVRVMgKD8sID8sID8sID8sID8sID8sID8pYCwKICAgICAgICB1c2VySWQsIHBvc3QudGV4dCwgSlNPTi5zdHJpbmdpZnkocG9zdC5pbWFnZXMpLCBwb3N0LnRpbWUsIHBvc3QubGlrZXMsCiAgICAgICAgcG9zdC5jb21tZW50cywgcG9zdC5saWtlZCwKICAgICAgKQogICAgfQoKICAgIGZvciAoY29uc3QgcmV2aWV3IG9mIFNFRURfUkVWSUVXUykgewogICAgICBhd2FpdCBydW4oCiAgICAgICAgYElOU0VSVCBJTlRPIHJldmlld3MgKHVzZXJfaWQsIHJhdGluZywgdGV4dCwgdGltZSwgaXRlbSkgVkFMVUVTICg/LCA/LCA/LCA/LCA/KWAsCiAgICAgICAgdXNlcklkLCByZXZpZXcucmF0aW5nLCByZXZpZXcudGV4dCwgcmV2aWV3LnRpbWUsIHJldmlldy5pdGVtLAogICAgICApCiAgICB9CiAgfSkKCiAgYXdhaXQgc3luY1NlcXVlbmNlcygpCiAgcmV0dXJuIHRydWUKfQoKLy8g55u05o6l6L+Q6KGM77yabm9kZSBzcmMvc2VlZC5qcyBbLS1yZXNldF0KaWYgKHByb2Nlc3MuYXJndlsxXSAmJiBwcm9jZXNzLmFyZ3ZbMV0uZW5kc1dpdGgoJ3NlZWQuanMnKSkgewogIGNvbnN0IHJlc2V0ID0gcHJvY2Vzcy5hcmd2LmluY2x1ZGVzKCctLXJlc2V0JykKICBjb25zdCBzZWVkZWQgPSBhd2FpdCBzZWVkSWZFbXB0eSh7IHJlc2V0IH0pCiAgY29uc29sZS5sb2coc2VlZGVkID8gJ+WIneWni+aVsOaNruW3suWGmeWFpeaVsOaNruW6kycgOiAn5pWw5o2u5bqT5bey5pyJ5pWw5o2u77yM6Lez6L+H77yI6ZyA6KaB6YeN572u6K+36L+Q6KGMIG5wbSBydW4gc2VlZDpyZXNldO+8iScpCn0K
+import { seedAdminIfEmpty } from './admin/seed.js'
+import { ensureUserArchiveCards } from './archive-init.js'
+import { backfillItemAttributes, buildItemAttrs } from './backfill-items.js'
+import { all, dialect, get, initSchema, run, transaction } from './db.js'
+import { CARD_CATALOG, ensureCardCatalog } from './seed-catalog.js'
+import { ensureCategories } from './seed-categories.js'
+import {
+  DEMO_USER,
+  SEED_ADDRESSES,
+  SEED_ARCHIVE_CARDS,
+  SEED_BROWSE_HISTORY,
+  SEED_CHATS,
+  SEED_ITEMS,
+  SEED_ORDERS,
+  SEED_POSTS,
+  SEED_REVIEWS,
+  SEED_SEARCH_HISTORY,
+  SEED_SOLD_ITEMS,
+  SEED_SUPPORT_THREAD,
+  SEED_THREADS,
+} from './seed-data.js'
+
+const TABLES = [
+  'reviews',
+  'posts',
+  'browse_history',
+  'search_history',
+  'chat_messages',
+  'chat_threads',
+  'addresses',
+  'orders',
+  'archive_cards',
+  'card_catalog',
+  'sold_items',
+  'item_wants',
+  'items',
+  'categories',
+  'sessions',
+  'users',
+  'admin_sessions',
+  'admin_role_menus',
+  'admin_user_roles',
+  'admin_menus',
+  'admin_roles',
+  'admin_users',
+]
+
+async function resetData() {
+  if (dialect === 'postgres') {
+    await run(`TRUNCATE TABLE ${TABLES.map(table => `public.${table}`).join(', ')} RESTART IDENTITY CASCADE`)
+    return
+  }
+  for (const table of TABLES) {
+    await run(`DELETE FROM ${table}`)
+  }
+  await run('DELETE FROM sqlite_sequence')
+}
+
+/** Postgres identity 序列在显式 id 插入后需要手动校准 */
+async function syncSequences() {
+  if (dialect !== 'postgres') {
+    return
+  }
+  for (const [table, column] of [
+    ['users', 'id'],
+    ['items', 'id'],
+    ['sold_items', 'id'],
+    ['search_history', 'id'],
+    ['posts', 'id'],
+    ['reviews', 'id'],
+    ['admin_users', 'id'],
+    ['admin_roles', 'id'],
+    ['admin_menus', 'id'],
+  ]) {
+    await run(
+      `SELECT setval(pg_get_serial_sequence('public.${table}', '${column}'), coalesce((SELECT max(${column}) FROM public.${table}), 1))`,
+    )
+  }
+}
+
+/**
+ * 首次启动（或 --reset）时写入初始数据。
+ * @returns 是否写入了数据
+ */
+export async function seedIfEmpty({ reset = false } = {}) {
+  initSchema()
+
+  if (reset) {
+    await resetData()
+  }
+
+  // 全站共享卡池、品类与后台 RBAC 独立判断，已有应用数据的库也会补齐
+  await ensureCardCatalog()
+  await ensureCategories()
+  const adminSeeded = await seedAdminIfEmpty()
+
+  const row = await get('SELECT COUNT(*) AS count FROM users')
+  if (Number(row.count) > 0) {
+    // 旧账号兜底补齐个人图鉴状态与 catalog_id 关联（幂等）
+    const users = await all('SELECT id FROM users')
+    for (const user of users) {
+      await ensureUserArchiveCards(user.id)
+    }
+    await backfillItemAttributes()
+    return adminSeeded
+  }
+
+  await transaction(async () => {
+    const now = Date.now()
+    const stamp = index => new Date(now - index * 1000).toISOString()
+
+    const userRes = await run(
+      `INSERT INTO users (username, password, name, bio, avatar, phone, email)
+       VALUES (?, ?, ?, ?, ?, ?, ?) RETURNING id`,
+      DEMO_USER.username,
+      DEMO_USER.password,
+      DEMO_USER.name,
+      DEMO_USER.bio,
+      DEMO_USER.avatar,
+      DEMO_USER.phone,
+      DEMO_USER.email,
+    )
+    const userId = Number(userRes.lastInsertRowid)
+
+    // 种子商品按图片关联共享卡池，补齐 catalog_id / condition / attrs 动态属性
+    const catalogByImg = new Map(CARD_CATALOG.map(card => [card.img, card]))
+    for (const [index, item] of SEED_ITEMS.entries()) {
+      const catalog = catalogByImg.get(item.img)
+      const attrs = buildItemAttrs(item.cat, catalog)
+      await run(
+        `INSERT INTO items
+           (id, owner_id, title, cat, price, swap, shipping, seller, img, wanted, mine,
+            catalog_id, condition, attrs, images, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        item.id, userId, item.title, item.cat, item.price,
+        // 种子商品的 seller 是模板虚拟卖家名，统一改为所属真实用户昵称
+        item.swap, item.shipping, DEMO_USER.name, item.img,
+        item.wanted, item.mine, catalog?.id || null, '几乎全新',
+        JSON.stringify(attrs), '[]', stamp(index),
+      )
+    }
+
+    for (const sold of SEED_SOLD_ITEMS) {
+      await run(
+        `INSERT INTO sold_items (owner_id, title, cat, price, seller, img) VALUES (?, ?, ?, ?, ?, ?)`,
+        userId, sold.title, sold.cat, sold.price, sold.seller, sold.img,
+      )
+    }
+
+    for (const [index, card] of SEED_ARCHIVE_CARDS.entries()) {
+      await run(
+        `INSERT INTO archive_cards (id, owner_id, catalog_id, name, member, album, meta, img, state, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        card.id, userId, card.id, card.name, card.member, card.album, card.meta, card.img, card.state, stamp(index),
+      )
+    }
+
+    for (const [index, order] of SEED_ORDERS.entries()) {
+      await run(
+        `INSERT INTO orders (id, buyer_id, title, price, status, seller, img, action, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        order.id, userId, order.title, order.price, order.status, order.seller, order.img,
+        order.action, stamp(index),
+      )
+    }
+
+    for (const [index, address] of SEED_ADDRESSES.entries()) {
+      await run(
+        `INSERT INTO addresses (id, user_id, name, phone, detail, short, is_default, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+        address.id, userId, address.name, address.phone, address.detail, address.short,
+        address.isDefault, stamp(index),
+      )
+    }
+
+    const allThreads = [...SEED_THREADS, SEED_SUPPORT_THREAD]
+    for (const [index, thread] of allThreads.entries()) {
+      await run(
+        `INSERT INTO chat_threads (user_id, seller, avatar, preview, time, unread, item_img, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+        userId, thread.seller, thread.avatar, thread.preview, thread.time,
+        thread.unread, thread.itemImg, stamp(index),
+      )
+    }
+
+    for (const [seller, messages] of Object.entries(SEED_CHATS)) {
+      for (const [index, message] of messages.entries()) {
+        await run(
+          `INSERT INTO chat_messages (id, user_id, seller, from_role, text, time)
+           VALUES (?, ?, ?, ?, ?, ?)`,
+          `${seller}-${index}`, userId, seller, message.from, message.text, message.time,
+        )
+      }
+    }
+
+    for (const [index, keyword] of SEED_SEARCH_HISTORY.entries()) {
+      await run(
+        'INSERT INTO search_history (user_id, keyword, created_at) VALUES (?, ?, ?)',
+        userId, keyword, now - index * 1000,
+      )
+    }
+
+    for (const [index, itemId] of SEED_BROWSE_HISTORY.entries()) {
+      await run(
+        'INSERT INTO browse_history (user_id, item_id, viewed_at) VALUES (?, ?, ?)',
+        userId, itemId, now - index * 1000,
+      )
+    }
+
+    for (const post of SEED_POSTS) {
+      await run(
+        `INSERT INTO posts (user_id, text, images, time, likes, comments, liked)
+         VALUES (?, ?, ?, ?, ?, ?, ?)`,
+        userId, post.text, JSON.stringify(post.images), post.time, post.likes,
+        post.comments, post.liked,
+      )
+    }
+
+    for (const review of SEED_REVIEWS) {
+      await run(
+        `INSERT INTO reviews (user_id, rating, text, time, item) VALUES (?, ?, ?, ?, ?)`,
+        userId, review.rating, review.text, review.time, review.item,
+      )
+    }
+  })
+
+  await syncSequences()
+  return true
+}
+
+// 直接运行：node src/seed.js [--reset]
+if (process.argv[1] && process.argv[1].endsWith('seed.js')) {
+  const reset = process.argv.includes('--reset')
+  const seeded = await seedIfEmpty({ reset })
+  console.log(seeded ? '初始数据已写入数据库' : '数据库已有数据，跳过（需要重置请运行 npm run seed:reset）')
+}

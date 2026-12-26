@@ -1,1 +1,67 @@
-aW1wb3J0IG5vZGVtYWlsZXIgZnJvbSAnbm9kZW1haWxlcicKCmxldCB0cmFuc3BvcnRlcgpsZXQgdHJhbnNwb3J0ZXJLZXkgPSAnJwoKZnVuY3Rpb24gZ2V0TWFpbENvbmZpZygpIHsKICBjb25zdCBob3N0ID0gcHJvY2Vzcy5lbnYuU01UUF9IT1NUIHx8ICcnCiAgY29uc3QgcG9ydCA9IE51bWJlcihwcm9jZXNzLmVudi5TTVRQX1BPUlQgfHwgNDY1KQogIGNvbnN0IHVzZXIgPSBwcm9jZXNzLmVudi5TTVRQX1VTRVIgfHwgJycKICBjb25zdCBwYXNzID0gcHJvY2Vzcy5lbnYuU01UUF9QQVNTIHx8ICcnCiAgcmV0dXJuIHsKICAgIGhvc3QsCiAgICBwb3J0LAogICAgc2VjdXJlOiBTdHJpbmcocHJvY2Vzcy5lbnYuU01UUF9TRUNVUkUgPz8gJ3RydWUnKSAhPT0gJ2ZhbHNlJywKICAgIHVzZXIsCiAgICBwYXNzLAogICAgZnJvbTogcHJvY2Vzcy5lbnYuU01UUF9GUk9NIHx8IHVzZXIsCiAgfQp9CgovKiog5piv5ZCm6YWN572u5LqG55yf5a6e5Y+R5L+h77yIUVEg6YKu566xIFNNVFDvvIkgKi8KZXhwb3J0IGZ1bmN0aW9uIGlzTWFpbENvbmZpZ3VyZWQoKSB7CiAgY29uc3QgY29uZmlnID0gZ2V0TWFpbENvbmZpZygpCiAgcmV0dXJuIEJvb2xlYW4oY29uZmlnLmhvc3QgJiYgY29uZmlnLnVzZXIgJiYgY29uZmlnLnBhc3MpCn0KCmZ1bmN0aW9uIGdldFRyYW5zcG9ydGVyKCkgewogIGNvbnN0IGNvbmZpZyA9IGdldE1haWxDb25maWcoKQogIGNvbnN0IGtleSA9IGAke2NvbmZpZy5ob3N0fXwke2NvbmZpZy5wb3J0fXwke2NvbmZpZy51c2VyfWAKICBpZiAoIXRyYW5zcG9ydGVyIHx8IHRyYW5zcG9ydGVyS2V5ICE9PSBrZXkpIHsKICAgIHRyYW5zcG9ydGVyID0gbm9kZW1haWxlci5jcmVhdGVUcmFuc3BvcnQoewogICAgICBob3N0OiBjb25maWcuaG9zdCwKICAgICAgcG9ydDogY29uZmlnLnBvcnQsCiAgICAgIHNlY3VyZTogY29uZmlnLnNlY3VyZSwKICAgICAgYXV0aDogewogICAgICAgIHVzZXI6IGNvbmZpZy51c2VyLAogICAgICAgIHBhc3M6IGNvbmZpZy5wYXNzLAogICAgICB9LAogICAgICBjb25uZWN0aW9uVGltZW91dDogMTUwMDAsCiAgICAgIGdyZWV0aW5nVGltZW91dDogMTAwMDAsCiAgICAgIHNvY2tldFRpbWVvdXQ6IDIwMDAwLAogICAgfSkKICAgIHRyYW5zcG9ydGVyS2V5ID0ga2V5CiAgfQogIHJldHVybiB0cmFuc3BvcnRlcgp9CgovKiog5Y+R6YCBIDYg5L2N6YKu566x6aqM6K+B56CBICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzZW5kVmVyaWZpY2F0aW9uRW1haWwodG8sIGNvZGUpIHsKICBjb25zdCBjb25maWcgPSBnZXRNYWlsQ29uZmlnKCkKICBjb25zdCBzdWJqZWN0ID0gJ0wtRkFNSUxZIOmCrueusemqjOivgeeggScKICBjb25zdCB0ZXh0ID0gYOS9oOeahCBMLUZBTUlMWSDpqozor4HnoIHmmK8gJHtjb2Rlfe+8jDUg5YiG6ZKf5YaF5pyJ5pWI44CC6K+35Yu/5rOE6Zyy57uZ5LuW5Lq644CCYAogIGNvbnN0IGh0bWwgPSBgCiAgPGRpdiBzdHlsZT0iZm9udC1mYW1pbHk6ICdTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmOyBjb2xvcjogIzFmMmE0NDsgbGluZS1oZWlnaHQ6IDEuNjsiPgogICAgPGgyIHN0eWxlPSJjb2xvcjogIzViN2ZlMDsgbWFyZ2luOiAwIDAgMTJweDsiPkwtRkFNSUxZIOmCrueusemqjOivgeeggTwvaDI+CiAgICA8cD7kvaDnmoTpqozor4HnoIHmmK/vvJo8L3A+CiAgICA8cCBzdHlsZT0iZm9udC1zaXplOiAzMHB4OyBmb250LXdlaWdodDogNzAwOyBsZXR0ZXItc3BhY2luZzogNnB4OyBjb2xvcjogI2Q5NjY4YzsgbWFyZ2luOiA4cHggMCAxNnB4OyI+JHtjb2RlfTwvcD4KICAgIDxwPumqjOivgeeggSA1IOWIhumSn+WGheacieaViO+8jOivt+WLv+azhOmcsue7meS7luS6uuOAguWmgumdnuacrOS6uuaTjeS9nO+8jOivt+W/veeVpeacrOmCruS7tuOAgjwvcD4KICA8L2Rpdj5gCiAgYXdhaXQgZ2V0VHJhbnNwb3J0ZXIoKS5zZW5kTWFpbCh7CiAgICBmcm9tOiBjb25maWcuZnJvbSwKICAgIHRvLAogICAgc3ViamVjdCwKICAgIHRleHQsCiAgICBodG1sLAogIH0pCn0K
+import nodemailer from 'nodemailer'
+
+let transporter
+let transporterKey = ''
+
+function getMailConfig() {
+  const host = process.env.SMTP_HOST || ''
+  const port = Number(process.env.SMTP_PORT || 465)
+  const user = process.env.SMTP_USER || ''
+  const pass = process.env.SMTP_PASS || ''
+  return {
+    host,
+    port,
+    secure: String(process.env.SMTP_SECURE ?? 'true') !== 'false',
+    user,
+    pass,
+    from: process.env.SMTP_FROM || user,
+  }
+}
+
+/** 是否配置了真实发信（QQ 邮箱 SMTP） */
+export function isMailConfigured() {
+  const config = getMailConfig()
+  return Boolean(config.host && config.user && config.pass)
+}
+
+function getTransporter() {
+  const config = getMailConfig()
+  const key = `${config.host}|${config.port}|${config.user}`
+  if (!transporter || transporterKey !== key) {
+    transporter = nodemailer.createTransport({
+      host: config.host,
+      port: config.port,
+      secure: config.secure,
+      auth: {
+        user: config.user,
+        pass: config.pass,
+      },
+      connectionTimeout: 15000,
+      greetingTimeout: 10000,
+      socketTimeout: 20000,
+    })
+    transporterKey = key
+  }
+  return transporter
+}
+
+/** 发送 6 位邮箱验证码 */
+export async function sendVerificationEmail(to, code) {
+  const config = getMailConfig()
+  const subject = 'L-FAMILY 邮箱验证码'
+  const text = `你的 L-FAMILY 验证码是 ${code}，5 分钟内有效。请勿泄露给他人。`
+  const html = `
+  <div style="font-family: 'Segoe UI', Arial, sans-serif; color: #1f2a44; line-height: 1.6;">
+    <h2 style="color: #5b7fe0; margin: 0 0 12px;">L-FAMILY 邮箱验证码</h2>
+    <p>你的验证码是：</p>
+    <p style="font-size: 30px; font-weight: 700; letter-spacing: 6px; color: #d9668c; margin: 8px 0 16px;">${code}</p>
+    <p>验证码 5 分钟内有效，请勿泄露给他人。如非本人操作，请忽略本邮件。</p>
+  </div>`
+  await getTransporter().sendMail({
+    from: config.from,
+    to,
+    subject,
+    text,
+    html,
+  })
+}

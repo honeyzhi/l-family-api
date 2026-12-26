@@ -1,1 +1,28 @@
-ewogICJuYW1lIjogImwtZmFtaWx5LWFwaSIsCiAgInZlcnNpb24iOiAiMS4wLjAiLAogICJwcml2YXRlIjogdHJ1ZSwKICAidHlwZSI6ICJtb2R1bGUiLAogICJkZXNjcmlwdGlvbiI6ICJMLUZBTUlMWSDlkI7nq68gQVBJ77yaTm9kZS5qcyDljp/nlJ8gaHR0cO+8jOaUr+aMgSBTdXBhYmFzZSBQb3N0Z3JlcyAvIOacrOWcsCBTUUxpdGUiLAogICJlbmdpbmVzIjogewogICAgIm5vZGUiOiAiPj0yMi45LjAiCiAgfSwKICAic2NyaXB0cyI6IHsKICAgICJzdGFydCI6ICJub2RlIC0tZW52LWZpbGUtaWYtZXhpc3RzPS5lbnYgc3JjL3NlcnZlci5qcyIsCiAgICAiZGV2IjogIm5vZGUgLS13YXRjaCAtLWVudi1maWxlLWlmLWV4aXN0cz0uZW52IHNyYy9zZXJ2ZXIuanMiLAogICAgInNlZWQiOiAibm9kZSAtLWVudi1maWxlLWlmLWV4aXN0cz0uZW52IHNyYy9zZWVkLmpzIiwKICAgICJzZWVkOnJlc2V0IjogIm5vZGUgLS1lbnYtZmlsZS1pZi1leGlzdHM9LmVudiBzcmMvc2VlZC5qcyAtLXJlc2V0IiwKICAgICJhZG1pbjpzeW5jIjogIm5vZGUgLS1lbnYtZmlsZS1pZi1leGlzdHM9LmVudiBzY3JpcHRzL3N5bmMtYWRtaW4uanMiLAogICAgIm5vcm1hbGl6ZTpzZWxsZXJzIjogIm5vZGUgLS1lbnYtZmlsZS1pZi1leGlzdHM9LmVudiBzY3JpcHRzL25vcm1hbGl6ZS1pdGVtLXNlbGxlcnMuanMiLAogICAgIm1pZ3JhdGUiOiAibm9kZSAtLWVudi1maWxlLWlmLWV4aXN0cz0uZW52IHNjcmlwdHMvbWlncmF0ZS5qcyIsCiAgICAiZXhwb3J0OnNlZWQiOiAibm9kZSBzY3JpcHRzL2V4cG9ydC1zZWVkLXNxbC5qcyA+IHN1cGFiYXNlL3NlZWQuc3FsIiwKICAgICJwdWxsOnN1cGFiYXNlIjogIm5vZGUgLS1kaXNhYmxlLXdhcm5pbmc9RXhwZXJpbWVudGFsV2FybmluZyBzY3JpcHRzL3B1bGwtc3VwYWJhc2UuanMiLAogICAgInRlc3QiOiAibm9kZSAtLXRlc3QiCiAgfSwKICAiZGVwZW5kZW5jaWVzIjogewogICAgIm5vZGVtYWlsZXIiOiAiXjExLjEuMCIsCiAgICAicGciOiAiXjguMjMuMSIsCiAgICAic2hhcnAiOiAiXjAuMzUuNiIKICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7fQp9Cg==
+{
+  "name": "l-family-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "L-FAMILY 后端 API：Node.js 原生 http，支持 Supabase Postgres / 本地 SQLite",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "seed": "node --env-file-if-exists=.env src/seed.js",
+    "seed:reset": "node --env-file-if-exists=.env src/seed.js --reset",
+    "admin:sync": "node --env-file-if-exists=.env scripts/sync-admin.js",
+    "normalize:sellers": "node --env-file-if-exists=.env scripts/normalize-item-sellers.js",
+    "migrate": "node --env-file-if-exists=.env scripts/migrate.js",
+    "export:seed": "node scripts/export-seed-sql.js > supabase/seed.sql",
+    "pull:supabase": "node --disable-warning=ExperimentalWarning scripts/pull-supabase.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "nodemailer": "^11.1.0",
+    "pg": "^8.23.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {}
+}

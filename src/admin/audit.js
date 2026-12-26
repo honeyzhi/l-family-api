@@ -1,1 +1,23 @@
-aW1wb3J0IHsgcnVuIH0gZnJvbSAnLi4vZGIuanMnCgovKiog6K6w5b2V5ZCO5Y+w566h55CG5pON5L2c5pel5b+X77yI5aSx6LSl5LiN5b2x5ZON5Li75rWB56iL77yJICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiB3cml0ZUF1ZGl0TG9nKGF1dGgsIGFjdGlvbiwgdGFyZ2V0ID0gJycsIGRldGFpbCA9ICcnKSB7CiAgaWYgKCFhdXRoPy5hZG1pbikgewogICAgcmV0dXJuCiAgfQogIHRyeSB7CiAgICBhd2FpdCBydW4oCiAgICAgIGBJTlNFUlQgSU5UTyBhZG1pbl9hdWRpdF9sb2dzIChhZG1pbl9pZCwgYWRtaW5fbmFtZSwgYWN0aW9uLCB0YXJnZXQsIGRldGFpbCwgY3JlYXRlZF9hdCkKICAgICAgIFZBTFVFUyAoPywgPywgPywgPywgPywgPylgLAogICAgICBhdXRoLmFkbWluLmlkLAogICAgICBhdXRoLmFkbWluLm5hbWUgfHwgYXV0aC5hZG1pbi51c2VybmFtZSwKICAgICAgYWN0aW9uLAogICAgICB0YXJnZXQsCiAgICAgIGRldGFpbCwKICAgICAgbmV3IERhdGUoKS50b0lTT1N0cmluZygpLAogICAgKQogIH0KICBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoJ1thdWRpdF0g5YaZ5YWl5pON5L2c5pel5b+X5aSx6LSlOicsIGVycm9yKQogIH0KfQo=
+import { run } from '../db.js'
+
+/** 记录后台管理操作日志（失败不影响主流程） */
+export async function writeAuditLog(auth, action, target = '', detail = '') {
+  if (!auth?.admin) {
+    return
+  }
+  try {
+    await run(
+      `INSERT INTO admin_audit_logs (admin_id, admin_name, action, target, detail, created_at)
+       VALUES (?, ?, ?, ?, ?, ?)`,
+      auth.admin.id,
+      auth.admin.name || auth.admin.username,
+      action,
+      target,
+      detail,
+      new Date().toISOString(),
+    )
+  }
+  catch (error) {
+    console.error('[audit] 写入操作日志失败:', error)
+  }
+}

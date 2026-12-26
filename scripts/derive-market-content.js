@@ -1,1 +1,157 @@
-LyoqCiAqIOS7juWbvumJtOaUtuiXj+a0vueUn+OAjOmAm+mAm+OAjeWVhuWTgeS4juWKqOaAge+8jOS/neaMgeWJjeWQjuerr+enjeWtkOS4gOiHtOOAggogKgogKiAgIG5vZGUgc2NyaXB0cy9kZXJpdmUtbWFya2V0LWNvbnRlbnQuanMKICoKICog5Lqn54mp77yaCiAqICAtIGZyb25kX2VuZC9zcmMvZGF0YS9tYXJrZXQudHMKICogIC0gYmFja19lbmRfYXBpL3NyYy9zZWVkLW1hcmtldC5qcwogKi8KaW1wb3J0IHsgbWtkaXJTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgZGlybmFtZSwgam9pbiB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgeyBDT0xMRUNUSU9OX0NBUkRTIH0gZnJvbSAnLi4vc3JjL3NlZWQtY29sbGVjdGlvbi5qcycKCmNvbnN0IF9fZGlybmFtZSA9IGRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKQpjb25zdCBCQUNLRU5EX0RJUiA9IGpvaW4oX19kaXJuYW1lLCAnLi4nKQpjb25zdCBSRVBPX0RJUiA9IGpvaW4oQkFDS0VORF9ESVIsICcuLicpCmNvbnN0IEZST05URU5EX0ZJTEUgPSBqb2luKFJFUE9fRElSLCAnZnJvbmRfZW5kJywgJ3NyYycsICdkYXRhJywgJ21hcmtldC50cycpCmNvbnN0IEJBQ0tFTkRfRklMRSA9IGpvaW4oQkFDS0VORF9ESVIsICdzcmMnLCAnc2VlZC1tYXJrZXQuanMnKQoKLyoqIOavj+S4quWTgeexu+aKveWPluWkmuWwkeW8oOWbvuWBmuaIkOWVhuWTgSAqLwpjb25zdCBUQVJHRVRTID0gewogIOWwj+WNoTogMjAsCiAg5aSn546L5omHOiAxMiwKICDlj5HlhYnniak6IDYsCiAg5bqU5o+05qOSOiA0LAp9Cgpjb25zdCBQUklDRV9CQVNFID0gewogIOWwj+WNoTogODAsCiAg5aSn546L5omHOiAxMDAsCiAg5Y+R5YWJ54mpOiA5MCwKICDlupTmj7Tmo5I6IDE4MCwKfQoKY29uc3QgU0VMTEVSUyA9IFsn5bCP5Y2h5pS257qz5LitJywgJ+ezlue9kOWFi+aLiemFsScsICflj5HlhYnnianlsI/pk7onLCAn6JOd57KJ5Y2h5YaM5Li7J10KCmNvbnN0IFBPU1RfVEVNUExBVEVTID0gWwogIHsgbWVtYmVyOiAn5bC55YeA5rGJJywgdGV4dDogJ+acgOi/keaUtueahOWHgOaxieWQiOmbhu+8jOaFouaFouaVtOeQhui/m+WNoeWGjOWVpu+9nicsIHRpbWU6ICcyIOWwj+aXtuWJjScgfSwKICB7IG1lbWJlcjogJ+aWh+S/iui+iScsIHRleHQ6ICfkv4rovonnmoTljaHnnJ/nmoTlpKrogJDnnIvkuobvvIzmr4/kuIDlvKDpg73mg7Pmi43lr7nlhYnjgIInLCB0aW1lOiAn5pio5aSpIDIxOjA4JyB9LAogIHsgbWVtYmVyOiAn5b6Q5piO5rWpJywgdGV4dDogJ+aYjua1qei/keacn+aUtuiXj+aVtOeQhu+8jOiTneeyiemFjeiJsuWlveayu+aEiCDwn5KZ8J+ptycsIHRpbWU6ICcxMi0yMicgfSwKICB7IG1lbWJlcjogJ+mHkeePieWljicsIHRleHQ6ICfnj4nlpY7nmoTljaHpnaLnirbmgIHpg73lvojlpb3vvIzmhJ/osKLlh7rniannmoTlp5DlprnvvIEnLCB0aW1lOiAnMTItMjAnIH0sCiAgeyBtZW1iZXI6ICflhajlnIbkvZEnLCB0ZXh0OiAn5ZyG5L2R55qE5pS26JeP6KGl5LqG5Yeg5byg77yM5Zu+6Ym06L+b5bqm5Y+I5YmN6L+b5LqG44CCJywgdGltZTogJzEyLTE4JyB9LAogIHsgbWVtYmVyOiAn5p2O56GV54+JJywgdGV4dDogJ0RLIOeahOWNoei2iuaUtui2iuWkmu+8jOW/q+S5kOS5n+aYr+OAgicsIHRpbWU6ICcxMi0xNScgfSwKXQoKZnVuY3Rpb24gaGFzaCh0ZXh0KSB7CiAgbGV0IHZhbHVlID0gMAogIGZvciAoY29uc3QgY2hhciBvZiB0ZXh0KSB7CiAgICB2YWx1ZSA9ICh2YWx1ZSAqIDMxICsgY2hhci5jb2RlUG9pbnRBdCgwKSkgPj4+IDAKICB9CiAgcmV0dXJuIHZhbHVlCn0KCmZ1bmN0aW9uIHBpY2tGb3JDYXRlZ29yeShjYXRlZ29yeSwgY291bnQpIHsKICBjb25zdCBwb29sID0gQ09MTEVDVElPTl9DQVJEUy5maWx0ZXIoY2FyZCA9PiBjYXJkLmFsYnVtID09PSBjYXRlZ29yeSkKICBpZiAoIXBvb2wubGVuZ3RoKSB7CiAgICByZXR1cm4gW10KICB9CiAgY29uc3Qgc3RlcCA9IE1hdGgubWF4KDEsIE1hdGguZmxvb3IocG9vbC5sZW5ndGggLyBjb3VudCkpCiAgY29uc3QgcGlja2VkID0gW10KICBmb3IgKGxldCBpbmRleCA9IDA7IGluZGV4IDwgcG9vbC5sZW5ndGggJiYgcGlja2VkLmxlbmd0aCA8IGNvdW50OyBpbmRleCArPSBzdGVwKSB7CiAgICBwaWNrZWQucHVzaChwb29sW2luZGV4XSkKICB9CiAgLy8g5pWw6YeP5LiN5aSf5pe26KGl6b2QCiAgZm9yIChjb25zdCBjYXJkIG9mIHBvb2wpIHsKICAgIGlmIChwaWNrZWQubGVuZ3RoID49IGNvdW50KSB7CiAgICAgIGJyZWFrCiAgICB9CiAgICBpZiAoIXBpY2tlZC5pbmNsdWRlcyhjYXJkKSkgewogICAgICBwaWNrZWQucHVzaChjYXJkKQogICAgfQogIH0KICByZXR1cm4gcGlja2VkLnNsaWNlKDAsIGNvdW50KQp9CgpmdW5jdGlvbiBidWlsZEl0ZW1zKCkgewogIGNvbnN0IGl0ZW1zID0gW10KICBsZXQgaWQgPSAxMDAxCgogIGZvciAoY29uc3QgW2NhdGVnb3J5LCBjb3VudF0gb2YgT2JqZWN0LmVudHJpZXMoVEFSR0VUUykpIHsKICAgIGNvbnN0IGNhdCA9IGNhdGVnb3J5ID09PSAn5bqU5o+05qOSJyA/ICflj5HlhYnniaknIDogY2F0ZWdvcnkKICAgIGZvciAoY29uc3QgY2FyZCBvZiBwaWNrRm9yQ2F0ZWdvcnkoY2F0ZWdvcnksIGNvdW50KSkgewogICAgICBjb25zdCBzZWVkID0gaGFzaChgJHtjYXJkLmlkfS0ke2NhcmQubmFtZX1gKQogICAgICBjb25zdCBzZWxsZXIgPSBTRUxMRVJTW3NlZWQgJSBTRUxMRVJTLmxlbmd0aF0KICAgICAgY29uc3QgbWluZSA9IHNlbGxlciA9PT0gJ+iTneeyieWNoeWGjOS4uycKICAgICAgY29uc3QgZGlzcGxheU1lbWJlciA9IGNhcmQubWVtYmVyID09PSAn5Zui5L2TJyA/ICdTRVZFTlRFRU4nIDogY2FyZC5tZW1iZXIKICAgICAgY29uc3Qgc3VmZml4ID0gY2F0ZWdvcnkgPT09ICflupTmj7Tmo5InID8gJyDlupTmj7Tmo5InIDogJycKICAgICAgaXRlbXMucHVzaCh7CiAgICAgICAgaWQ6IGlkKyssCiAgICAgICAgdGl0bGU6IGAke2Rpc3BsYXlNZW1iZXJ9ICR7Y2FyZC5uYW1lfSR7c3VmZml4fWAuc2xpY2UoMCwgNDApLAogICAgICAgIGNhdCwKICAgICAgICBwcmljZTogUFJJQ0VfQkFTRVtjYXRlZ29yeV0gKyAoc2VlZCAlIDEwKSAqIDIwLAogICAgICAgIHN3YXA6IHNlZWQgJSAzICE9PSAwLAogICAgICAgIHNoaXBwaW5nOiBzZWVkICUgNCA9PT0gMCA/ICfkuI3ljIXpgq4gwqUxMicgOiAn5YyF6YKuJywKICAgICAgICBzZWxsZXIsCiAgICAgICAgaW1nOiBjYXJkLmltZywKICAgICAgICB3YW50ZWQ6ICFtaW5lICYmIHNlZWQgJSA1ID09PSAwLAogICAgICAgIG1pbmUsCiAgICAgIH0pCiAgICB9CiAgfQoKICByZXR1cm4gaXRlbXMKfQoKZnVuY3Rpb24gYnVpbGRQb3N0cygpIHsKICByZXR1cm4gUE9TVF9URU1QTEFURVMubWFwKCh0ZW1wbGF0ZSwgaW5kZXgpID0+IHsKICAgIGNvbnN0IHNlZWQgPSBoYXNoKHRlbXBsYXRlLm1lbWJlcikKICAgIGNvbnN0IGltYWdlcyA9IENPTExFQ1RJT05fQ0FSRFMKICAgICAgLmZpbHRlcihjYXJkID0+IGNhcmQubWVtYmVyID09PSB0ZW1wbGF0ZS5tZW1iZXIpCiAgICAgIC5zbGljZShpbmRleCAlIDIsIChpbmRleCAlIDIpICsgMykKICAgICAgLm1hcChjYXJkID0+IGNhcmQuaW1nKQogICAgcmV0dXJuIHsKICAgICAgaWQ6IDEwMSArIGluZGV4LAogICAgICB0ZXh0OiB0ZW1wbGF0ZS50ZXh0LAogICAgICBpbWFnZXMsCiAgICAgIHRpbWU6IHRlbXBsYXRlLnRpbWUsCiAgICAgIGxpa2VzOiAxMiArIChzZWVkICUgNDApLAogICAgICBjb21tZW50czogMiArIChzZWVkICUgOCksCiAgICAgIGxpa2VkOiBpbmRleCA9PT0gMCwKICAgIH0KICB9KS5maWx0ZXIocG9zdCA9PiBwb3N0LmltYWdlcy5sZW5ndGggPiAwKQp9Cgpjb25zdCBpdGVtcyA9IGJ1aWxkSXRlbXMoKQpjb25zdCBwb3N0cyA9IGJ1aWxkUG9zdHMoKQoKbWtkaXJTeW5jKGRpcm5hbWUoRlJPTlRFTkRfRklMRSksIHsgcmVjdXJzaXZlOiB0cnVlIH0pCgp3cml0ZUZpbGVTeW5jKAogIEZST05URU5EX0ZJTEUsCiAgYC8vIOeUsSBiYWNrX2VuZF9hcGkvc2NyaXB0cy9kZXJpdmUtbWFya2V0LWNvbnRlbnQuanMg6Ieq5Yqo55Sf5oiQ77yM6K+35Yu/5omL5pS5Ci8qIGVzbGludC1kaXNhYmxlICovCmltcG9ydCB0eXBlIHsgTGZJdGVtLCBMZlBvc3QgfSBmcm9tICdAL3N0b3JlL2xmJwoKZXhwb3J0IGNvbnN0IENPTExFQ1RJT05fSVRFTVM6IExmSXRlbVtdID0gJHtKU09OLnN0cmluZ2lmeShpdGVtcywgbnVsbCwgMil9CgpleHBvcnQgY29uc3QgQ09MTEVDVElPTl9QT1NUUzogTGZQb3N0W10gPSAke0pTT04uc3RyaW5naWZ5KHBvc3RzLCBudWxsLCAyKX0KYCwKICAndXRmOCcsCikKCndyaXRlRmlsZVN5bmMoCiAgQkFDS0VORF9GSUxFLAogIGAvLyDnlLEgc2NyaXB0cy9kZXJpdmUtbWFya2V0LWNvbnRlbnQuanMg6Ieq5Yqo55Sf5oiQ77yM6K+35Yu/5omL5pS5CmV4cG9ydCBjb25zdCBNQVJLRVRfSVRFTVMgPSAke0pTT04uc3RyaW5naWZ5KGl0ZW1zLCBudWxsLCAyKX0KCmV4cG9ydCBjb25zdCBNQVJLRVRfUE9TVFMgPSAke0pTT04uc3RyaW5naWZ5KHBvc3RzLCBudWxsLCAyKX0KYCwKICAndXRmOCcsCikKCmNvbnNvbGUubG9nKGDllYblk4HvvJoke2l0ZW1zLmxlbmd0aH0g5Lu2YCkKY29uc29sZS5sb2coYOWKqOaAge+8miR7cG9zdHMubGVuZ3RofSDmnaFgKQpjb25zb2xlLmxvZyhg5YmN56uv77yaJHtGUk9OVEVORF9GSUxFfWApCmNvbnNvbGUubG9nKGDlkI7nq6/vvJoke0JBQ0tFTkRfRklMRX1gKQo=
+/**
+ * 从图鉴收藏派生「逛逛」商品与动态，保持前后端种子一致。
+ *
+ *   node scripts/derive-market-content.js
+ *
+ * 产物：
+ *  - frond_end/src/data/market.ts
+ *  - back_end_api/src/seed-market.js
+ */
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { COLLECTION_CARDS } from '../src/seed-collection.js'
+
+const __dirname = dirname(fileURLToPath(import.meta.url))
+const BACKEND_DIR = join(__dirname, '..')
+const REPO_DIR = join(BACKEND_DIR, '..')
+const FRONTEND_FILE = join(REPO_DIR, 'frond_end', 'src', 'data', 'market.ts')
+const BACKEND_FILE = join(BACKEND_DIR, 'src', 'seed-market.js')
+
+/** 每个品类抽取多少张图做成商品 */
+const TARGETS = {
+  小卡: 20,
+  大王扇: 12,
+  发光物: 6,
+  应援棒: 4,
+}
+
+const PRICE_BASE = {
+  小卡: 80,
+  大王扇: 100,
+  发光物: 90,
+  应援棒: 180,
+}
+
+const SELLERS = ['小卡收纳中', '糖罐克拉酱', '发光物小铺', '蓝粉卡册主']
+
+const POST_TEMPLATES = [
+  { member: '尹净汉', text: '最近收的净汉合集，慢慢整理进卡册啦～', time: '2 小时前' },
+  { member: '文俊辉', text: '俊辉的卡真的太耐看了，每一张都想拍对光。', time: '昨天 21:08' },
+  { member: '徐明浩', text: '明浩近期收藏整理，蓝粉配色好治愈 💙🩷', time: '12-22' },
+  { member: '金珉奎', text: '珉奎的卡面状态都很好，感谢出物的姐妹！', time: '12-20' },
+  { member: '全圆佑', text: '圆佑的收藏补了几张，图鉴进度又前进了。', time: '12-18' },
+  { member: '李硕珉', text: 'DK 的卡越收越多，快乐也是。', time: '12-15' },
+]
+
+function hash(text) {
+  let value = 0
+  for (const char of text) {
+    value = (value * 31 + char.codePointAt(0)) >>> 0
+  }
+  return value
+}
+
+function pickForCategory(category, count) {
+  const pool = COLLECTION_CARDS.filter(card => card.album === category)
+  if (!pool.length) {
+    return []
+  }
+  const step = Math.max(1, Math.floor(pool.length / count))
+  const picked = []
+  for (let index = 0; index < pool.length && picked.length < count; index += step) {
+    picked.push(pool[index])
+  }
+  // 数量不够时补齐
+  for (const card of pool) {
+    if (picked.length >= count) {
+      break
+    }
+    if (!picked.includes(card)) {
+      picked.push(card)
+    }
+  }
+  return picked.slice(0, count)
+}
+
+function buildItems() {
+  const items = []
+  let id = 1001
+
+  for (const [category, count] of Object.entries(TARGETS)) {
+    const cat = category === '应援棒' ? '发光物' : category
+    for (const card of pickForCategory(category, count)) {
+      const seed = hash(`${card.id}-${card.name}`)
+      const seller = SELLERS[seed % SELLERS.length]
+      const mine = seller === '蓝粉卡册主'
+      const displayMember = card.member === '团体' ? 'SEVENTEEN' : card.member
+      const suffix = category === '应援棒' ? ' 应援棒' : ''
+      items.push({
+        id: id++,
+        title: `${displayMember} ${card.name}${suffix}`.slice(0, 40),
+        cat,
+        price: PRICE_BASE[category] + (seed % 10) * 20,
+        swap: seed % 3 !== 0,
+        shipping: seed % 4 === 0 ? '不包邮 ¥12' : '包邮',
+        seller,
+        img: card.img,
+        wanted: !mine && seed % 5 === 0,
+        mine,
+      })
+    }
+  }
+
+  return items
+}
+
+function buildPosts() {
+  return POST_TEMPLATES.map((template, index) => {
+    const seed = hash(template.member)
+    const images = COLLECTION_CARDS
+      .filter(card => card.member === template.member)
+      .slice(index % 2, (index % 2) + 3)
+      .map(card => card.img)
+    return {
+      id: 101 + index,
+      text: template.text,
+      images,
+      time: template.time,
+      likes: 12 + (seed % 40),
+      comments: 2 + (seed % 8),
+      liked: index === 0,
+    }
+  }).filter(post => post.images.length > 0)
+}
+
+const items = buildItems()
+const posts = buildPosts()
+
+mkdirSync(dirname(FRONTEND_FILE), { recursive: true })
+
+writeFileSync(
+  FRONTEND_FILE,
+  `// 由 back_end_api/scripts/derive-market-content.js 自动生成，请勿手改
+/* eslint-disable */
+import type { LfItem, LfPost } from '@/store/lf'
+
+export const COLLECTION_ITEMS: LfItem[] = ${JSON.stringify(items, null, 2)}
+
+export const COLLECTION_POSTS: LfPost[] = ${JSON.stringify(posts, null, 2)}
+`,
+  'utf8',
+)
+
+writeFileSync(
+  BACKEND_FILE,
+  `// 由 scripts/derive-market-content.js 自动生成，请勿手改
+export const MARKET_ITEMS = ${JSON.stringify(items, null, 2)}
+
+export const MARKET_POSTS = ${JSON.stringify(posts, null, 2)}
+`,
+  'utf8',
+)
+
+console.log(`商品：${items.length} 件`)
+console.log(`动态：${posts.length} 条`)
+console.log(`前端：${FRONTEND_FILE}`)
+console.log(`后端：${BACKEND_FILE}`)

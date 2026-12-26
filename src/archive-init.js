@@ -1,1 +1,52 @@
-aW1wb3J0IHsgYWxsLCBydW4sIHRyYW5zYWN0aW9uIH0gZnJvbSAnLi9kYi5qcycKaW1wb3J0IHsgZW5zdXJlQ2FyZENhdGFsb2cgfSBmcm9tICcuL3NlZWQtY2F0YWxvZy5qcycKCi8qKgogKiDkuLrmlrDms6jlhoznlKjmiLfmjInlhbHkuqvljaHmsaDluYLnrYnliJ3lp4vljJbkuKrkurrlm77pibTnirbmgIHvvIhzdGF0ZSDpu5jorqQgbm9uZe+8ieOAggogKiAtIOaWsOihjCBpZCDkvb/nlKggYCR7dXNlcklkfV8ke2NhdGFsb2dJZH1gIOeos+WumuinhOWIme+8jOmBv+WFjei3qOeUqOaIt+S4u+mUruWGsueqgQogKiAtIOWFvOWuueaXp+W6k+mHjOW3suWtmOWcqOeahCBgazAwMWAg5qC85byP5Liq5Lq65Y2h77ya5Zue5aGrIGNhdGFsb2dfaWTvvIzkuI3ph43lpI3mj5LlhaUKICogLSDms6jlhozmiJDlip/ml7bosIPnlKjkuIDmrKHvvJvnmbvlvZXml7blho3lhZzlupXosIPnlKjvvIzkv53or4Hku7vkvZXotKblj7fnmbvlvZXlkI7lm77pibTlrozmlbQKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBlbnN1cmVVc2VyQXJjaGl2ZUNhcmRzKHVzZXJJZCkgewogIGF3YWl0IGVuc3VyZUNhcmRDYXRhbG9nKCkKICByZXR1cm4gdHJhbnNhY3Rpb24oYXN5bmMgKCkgPT4gewogICAgY29uc3QgY2F0YWxvZyA9IGF3YWl0IGFsbCgnU0VMRUNUICogRlJPTSBjYXJkX2NhdGFsb2cgT1JERVIgQlkgaWQgQVNDJykKICAgIC8vIOaXp+agvOW8j+S4quS6uuWNoe+8iGlkIOWNs+WNoeaxoCBpZO+8ieaJuemHj+WbnuWhqyBjYXRhbG9nX2lk77yM6YG/5YWN6YCQ5p2hIFVQREFURSDmi5bmhaLlkK/liqgKICAgIGF3YWl0IHJ1bigKICAgICAgYFVQREFURSBhcmNoaXZlX2NhcmRzIFNFVCBjYXRhbG9nX2lkID0gaWQKICAgICAgIFdIRVJFIG93bmVyX2lkID0gPyBBTkQgY2F0YWxvZ19pZCBJUyBOVUxMCiAgICAgICAgIEFORCBpZCBJTiAoU0VMRUNUIGlkIEZST00gY2FyZF9jYXRhbG9nKWAsCiAgICAgIHVzZXJJZCwKICAgICkKICAgIGNvbnN0IGV4aXN0aW5nUm93cyA9IGF3YWl0IGFsbCgnU0VMRUNUIGNhdGFsb2dfaWQgRlJPTSBhcmNoaXZlX2NhcmRzIFdIRVJFIG93bmVyX2lkID0gPycsIHVzZXJJZCkKICAgIGNvbnN0IGV4aXN0aW5nQ2F0YWxvZ0lkcyA9IG5ldyBTZXQoZXhpc3RpbmdSb3dzLm1hcChyb3cgPT4gcm93LmNhdGFsb2dfaWQpLmZpbHRlcihCb29sZWFuKSkKCiAgICBjb25zdCBtaXNzaW5nID0gY2F0YWxvZy5maWx0ZXIoY2FyZCA9PiAhZXhpc3RpbmdDYXRhbG9nSWRzLmhhcyhjYXJkLmlkKSkKICAgIGNvbnN0IG5vdyA9IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKQogICAgY29uc3QgY2h1bmtTaXplID0gODAKICAgIGZvciAobGV0IGluZGV4ID0gMDsgaW5kZXggPCBtaXNzaW5nLmxlbmd0aDsgaW5kZXggKz0gY2h1bmtTaXplKSB7CiAgICAgIGNvbnN0IGNodW5rID0gbWlzc2luZy5zbGljZShpbmRleCwgaW5kZXggKyBjaHVua1NpemUpCiAgICAgIGNvbnN0IHBsYWNlaG9sZGVycyA9IGNodW5rLm1hcCgoKSA9PiAnKD8sID8sID8sID8sID8sID8sID8sID8sID8sID8pJykuam9pbignLCAnKQogICAgICBjb25zdCBwYXJhbXMgPSBjaHVuay5mbGF0TWFwKGNhcmQgPT4gWwogICAgICAgIGAke3VzZXJJZH1fJHtjYXJkLmlkfWAsCiAgICAgICAgdXNlcklkLAogICAgICAgIGNhcmQuaWQsCiAgICAgICAgY2FyZC5uYW1lLAogICAgICAgIGNhcmQubWVtYmVyLAogICAgICAgIGNhcmQuYWxidW0sCiAgICAgICAgY2FyZC5tZXRhLAogICAgICAgIGNhcmQuaW1nLAogICAgICAgICdub25lJywKICAgICAgICBub3csCiAgICAgIF0pCiAgICAgIGF3YWl0IHJ1bigKICAgICAgICBgSU5TRVJUIElOVE8gYXJjaGl2ZV9jYXJkcwogICAgICAgICAgIChpZCwgb3duZXJfaWQsIGNhdGFsb2dfaWQsIG5hbWUsIG1lbWJlciwgYWxidW0sIG1ldGEsIGltZywgc3RhdGUsIGNyZWF0ZWRfYXQpCiAgICAgICAgIFZBTFVFUyAke3BsYWNlaG9sZGVyc30KICAgICAgICAgT04gQ09ORkxJQ1QgKGlkKSBETyBOT1RISU5HYCwKICAgICAgICAuLi5wYXJhbXMsCiAgICAgICkKICAgIH0KICAgIHJldHVybiBtaXNzaW5nLmxlbmd0aAogIH0pCn0K
+import { all, run, transaction } from './db.js'
+import { ensureCardCatalog } from './seed-catalog.js'
+
+/**
+ * 为新注册用户按共享卡池幂等初始化个人图鉴状态（state 默认 none）。
+ * - 新行 id 使用 `${userId}_${catalogId}` 稳定规则，避免跨用户主键冲突
+ * - 兼容旧库里已存在的 `k001` 格式个人卡：回填 catalog_id，不重复插入
+ * - 注册成功时调用一次；登录时再兜底调用，保证任何账号登录后图鉴完整
+ */
+export async function ensureUserArchiveCards(userId) {
+  await ensureCardCatalog()
+  return transaction(async () => {
+    const catalog = await all('SELECT * FROM card_catalog ORDER BY id ASC')
+    // 旧格式个人卡（id 即卡池 id）批量回填 catalog_id，避免逐条 UPDATE 拖慢启动
+    await run(
+      `UPDATE archive_cards SET catalog_id = id
+       WHERE owner_id = ? AND catalog_id IS NULL
+         AND id IN (SELECT id FROM card_catalog)`,
+      userId,
+    )
+    const existingRows = await all('SELECT catalog_id FROM archive_cards WHERE owner_id = ?', userId)
+    const existingCatalogIds = new Set(existingRows.map(row => row.catalog_id).filter(Boolean))
+
+    const missing = catalog.filter(card => !existingCatalogIds.has(card.id))
+    const now = new Date().toISOString()
+    const chunkSize = 80
+    for (let index = 0; index < missing.length; index += chunkSize) {
+      const chunk = missing.slice(index, index + chunkSize)
+      const placeholders = chunk.map(() => '(?, ?, ?, ?, ?, ?, ?, ?, ?, ?)').join(', ')
+      const params = chunk.flatMap(card => [
+        `${userId}_${card.id}`,
+        userId,
+        card.id,
+        card.name,
+        card.member,
+        card.album,
+        card.meta,
+        card.img,
+        'none',
+        now,
+      ])
+      await run(
+        `INSERT INTO archive_cards
+           (id, owner_id, catalog_id, name, member, album, meta, img, state, created_at)
+         VALUES ${placeholders}
+         ON CONFLICT (id) DO NOTHING`,
+        ...params,
+      )
+    }
+    return missing.length
+  })
+}

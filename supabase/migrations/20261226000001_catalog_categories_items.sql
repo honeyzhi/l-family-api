@@ -1,1 +1,32 @@
-LS0g5Lu75Yqh5LqML+S4iS/lm5vvvJrlh7rnianlhbPogZTljaHmsaDjgIHlk4HnsbvliqjmgIHlsZ7mgKfjgIHlpJrnlKjmiLfmg7PopoHorrDlvZUKCmNyZWF0ZSB0YWJsZSBpZiBub3QgZXhpc3RzIHB1YmxpYy5jYXRlZ29yaWVzICgKICBuYW1lIHRleHQgcHJpbWFyeSBrZXksCiAgaWNvbiB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgZmllbGRzX2pzb24gdGV4dCBub3QgbnVsbCBkZWZhdWx0ICdbXScsCiAgc29ydCBpbnRlZ2VyIG5vdCBudWxsIGRlZmF1bHQgMCwKICBlbmFibGVkIGludGVnZXIgbm90IG51bGwgZGVmYXVsdCAxCik7CgphbHRlciB0YWJsZSBwdWJsaWMuaXRlbXMKICBhZGQgY29sdW1uIGlmIG5vdCBleGlzdHMgY2F0YWxvZ19pZCB0ZXh0IHJlZmVyZW5jZXMgcHVibGljLmNhcmRfY2F0YWxvZyAoaWQpIG9uIGRlbGV0ZSBzZXQgbnVsbCwKICBhZGQgY29sdW1uIGlmIG5vdCBleGlzdHMgImNvbmRpdGlvbiIgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGFkZCBjb2x1bW4gaWYgbm90IGV4aXN0cyBhdHRycyB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJ3t9JywKICBhZGQgY29sdW1uIGlmIG5vdCBleGlzdHMgaW1hZ2VzIHRleHQgbm90IG51bGwgZGVmYXVsdCAnW10nOwoKLS0g5ZOB57G755SxIGNhdGVnb3JpZXMg6KGo57u05oqk77yM5pS+5a695Yid5aeL55qEIDQg57G756Gs57qm5p2fCmFsdGVyIHRhYmxlIHB1YmxpYy5pdGVtcyBkcm9wIGNvbnN0cmFpbnQgaWYgZXhpc3RzIGl0ZW1zX2NhdF9jaGVjazsKCmNyZWF0ZSB0YWJsZSBpZiBub3QgZXhpc3RzIHB1YmxpYy5pdGVtX3dhbnRzICgKICB1c2VyX2lkIGJpZ2ludCBub3QgbnVsbCByZWZlcmVuY2VzIHB1YmxpYy51c2VycyAoaWQpIG9uIGRlbGV0ZSBjYXNjYWRlLAogIGl0ZW1faWQgYmlnaW50IG5vdCBudWxsIHJlZmVyZW5jZXMgcHVibGljLml0ZW1zIChpZCkgb24gZGVsZXRlIGNhc2NhZGUsCiAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpLAogIHByaW1hcnkga2V5ICh1c2VyX2lkLCBpdGVtX2lkKQopOwoKY3JlYXRlIGluZGV4IGlmIG5vdCBleGlzdHMgaWR4X2l0ZW1zX2NhdGFsb2cgb24gcHVibGljLml0ZW1zIChjYXRhbG9nX2lkKTsKY3JlYXRlIGluZGV4IGlmIG5vdCBleGlzdHMgaWR4X2l0ZW1fd2FudHNfaXRlbSBvbiBwdWJsaWMuaXRlbV93YW50cyAoaXRlbV9pZCk7CgphbHRlciB0YWJsZSBwdWJsaWMuY2F0ZWdvcmllcyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwphbHRlciB0YWJsZSBwdWJsaWMuaXRlbV93YW50cyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwpyZXZva2UgYWxsIG9uIHB1YmxpYy5jYXRlZ29yaWVzLCBwdWJsaWMuaXRlbV93YW50cyBmcm9tIGFub24sIGF1dGhlbnRpY2F0ZWQ7Cg==
+-- 任务二/三/四：出物关联卡池、品类动态属性、多用户想要记录
+
+create table if not exists public.categories (
+  name text primary key,
+  icon text not null default '',
+  fields_json text not null default '[]',
+  sort integer not null default 0,
+  enabled integer not null default 1
+);
+
+alter table public.items
+  add column if not exists catalog_id text references public.card_catalog (id) on delete set null,
+  add column if not exists "condition" text not null default '',
+  add column if not exists attrs text not null default '{}',
+  add column if not exists images text not null default '[]';
+
+-- 品类由 categories 表维护，放宽初始的 4 类硬约束
+alter table public.items drop constraint if exists items_cat_check;
+
+create table if not exists public.item_wants (
+  user_id bigint not null references public.users (id) on delete cascade,
+  item_id bigint not null references public.items (id) on delete cascade,
+  created_at timestamptz not null default now(),
+  primary key (user_id, item_id)
+);
+
+create index if not exists idx_items_catalog on public.items (catalog_id);
+create index if not exists idx_item_wants_item on public.item_wants (item_id);
+
+alter table public.categories enable row level security;
+alter table public.item_wants enable row level security;
+revoke all on public.categories, public.item_wants from anon, authenticated;

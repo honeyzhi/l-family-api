@@ -1,1 +1,349 @@
-aW1wb3J0IHsgcmVxdWlyZUFkbWluIH0gZnJvbSAnLi4vYWRtaW4vYXV0aC5qcycKaW1wb3J0IHsgYnVpbGRGdWxsTWVudVRyZWUsIGJ1aWxkVXNlck1lbnVUcmVlLCBjb2xsZWN0U3VidHJlZUlkcywgbGlzdEFsbE1lbnVzIH0gZnJvbSAnLi4vYWRtaW4vbWVudXMuanMnCmltcG9ydCB7IGFsbCwgZ2V0LCBydW4sIHRyYW5zYWN0aW9uIH0gZnJvbSAnLi4vZGIuanMnCmltcG9ydCB7IEJhZFJlcXVlc3RFcnJvciwgQ29uZmxpY3RFcnJvciwgZmFpbCwgb2ssIHJlYWRKc29uIH0gZnJvbSAnLi4vcmVzcG9uc2UuanMnCgpjb25zdCBUWVBFUyA9IFsnZGlyJywgJ21lbnUnLCAnYnV0dG9uJ10KY29uc3QgTkFNRV9SRSA9IC9eW0EtWmEtel1bQS1aYS16MC05X117MSwzOX0kLwpjb25zdCBBVVRIX01BUktfUkUgPSAvXltBLVphLXpdW0EtWmEtejAtOV9dezAsMjl9JC8KY29uc3QgUk9PVF9QQVRIX1JFID0gL15cL1tBLVphLXowLTlfLV0rKD86XC9bQS1aYS16MC05Xy1dKykqJC8KY29uc3QgQ0hJTERfUEFUSF9SRSA9IC9eW0EtWmEtejAtOV8tXSsoPzpcL1tBLVphLXowLTlfLV0rKSokLwpjb25zdCBDT01QT05FTlRfUkUgPSAvXlwvW0EtWmEtejAtOV8tXSsoPzpcL1tBLVphLXowLTlfLV0rKSokLwoKZnVuY3Rpb24gcGFyc2VJZCh2YWx1ZSkgewogIGNvbnN0IGlkID0gTnVtYmVyKHZhbHVlKQogIGlmICghTnVtYmVyLmlzSW50ZWdlcihpZCkgfHwgaWQgPD0gMCkgewogICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5Y+C5pWwIGlkIOS4jeato+ehricpCiAgfQogIHJldHVybiBpZAp9CgpmdW5jdGlvbiB0b0ZsYWcodmFsdWUsIGZhbGxiYWNrID0gMCkgewogIGlmICh2YWx1ZSA9PT0gdW5kZWZpbmVkIHx8IHZhbHVlID09PSBudWxsIHx8IHZhbHVlID09PSAnJykgewogICAgcmV0dXJuIGZhbGxiYWNrCiAgfQogIHJldHVybiB2YWx1ZSA9PT0gdHJ1ZSB8fCB2YWx1ZSA9PT0gMSB8fCB2YWx1ZSA9PT0gJzEnIHx8IHZhbHVlID09PSAndHJ1ZScgPyAxIDogMAp9CgpmdW5jdGlvbiBmaW5kTm9kZShub2RlcywgaWQpIHsKICBmb3IgKGNvbnN0IG5vZGUgb2Ygbm9kZXMpIHsKICAgIGlmIChOdW1iZXIobm9kZS5pZCkgPT09IE51bWJlcihpZCkpIHsKICAgICAgcmV0dXJuIG5vZGUKICAgIH0KICAgIGlmIChub2RlLmNoaWxkcmVuKSB7CiAgICAgIGNvbnN0IGZvdW5kID0gZmluZE5vZGUobm9kZS5jaGlsZHJlbiwgaWQpCiAgICAgIGlmIChmb3VuZCkgewogICAgICAgIHJldHVybiBmb3VuZAogICAgICB9CiAgICB9CiAgfQogIHJldHVybiBudWxsCn0KCi8qKgogKiDmoKHpqozlubblvZLkuIDljJboj5zljZXooajljZXjgIIKICogQHBhcmFtIHtvYmplY3R9IGJvZHkg6K+35rGC5L2TCiAqIEBwYXJhbSB7b2JqZWN0fSBjb250ZXh0IHsgcm93cywgZXhpc3RpbmcgfQogKi8KZnVuY3Rpb24gbm9ybWFsaXplTWVudVBheWxvYWQoYm9keSwgeyByb3dzLCBleGlzdGluZyA9IG51bGwgfSkgewogIGNvbnN0IHR5cGUgPSBTdHJpbmcoYm9keS50eXBlID8/IGV4aXN0aW5nPy50eXBlID8/ICcnKS50cmltKCkKICBpZiAoIVRZUEVTLmluY2x1ZGVzKHR5cGUpKSB7CiAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfoj5zljZXnsbvlnovkuI3mraPnoa4nKQogIH0KCiAgLy8g5LiK57qn6IqC54K5CiAgY29uc3QgcmF3UGFyZW50SWQgPSBib2R5LnBhcmVudElkICE9PSB1bmRlZmluZWQgPyBib2R5LnBhcmVudElkIDogZXhpc3Rpbmc/LnBhcmVudF9pZAogIGxldCBwYXJlbnRJZCA9IG51bGwKICBpZiAocmF3UGFyZW50SWQgIT09IG51bGwgJiYgcmF3UGFyZW50SWQgIT09IHVuZGVmaW5lZCAmJiByYXdQYXJlbnRJZCAhPT0gJycgJiYgTnVtYmVyKHJhd1BhcmVudElkKSAhPT0gMCkgewogICAgcGFyZW50SWQgPSBOdW1iZXIocmF3UGFyZW50SWQpCiAgICBpZiAoIU51bWJlci5pc0ludGVnZXIocGFyZW50SWQpIHx8IHBhcmVudElkIDw9IDApIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5LiK57qn6I+c5Y2V5LiN5q2j56GuJykKICAgIH0KICB9CiAgY29uc3QgcGFyZW50ID0gcGFyZW50SWQgPT09IG51bGwgPyBudWxsIDogcm93cy5maW5kKHJvdyA9PiBOdW1iZXIocm93LmlkKSA9PT0gcGFyZW50SWQpCiAgaWYgKHBhcmVudElkICE9PSBudWxsICYmICFwYXJlbnQpIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+S4iue6p+iPnOWNleS4jeWtmOWcqCcpCiAgfQoKICBpZiAodHlwZSA9PT0gJ2J1dHRvbicpIHsKICAgIGlmICghcGFyZW50IHx8IHBhcmVudC50eXBlICE9PSAnbWVudScpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5oyJ6ZKu5Y+q6IO95oyC5Zyo6aG16Z2i6I+c5Y2V5LiLJykKICAgIH0KICB9CiAgZWxzZSBpZiAocGFyZW50ICYmIHBhcmVudC50eXBlICE9PSAnZGlyJykgewogICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign55uu5b2V5ZKM6aG16Z2i5Y+q6IO95oyC5Zyo5qC56IqC54K55oiW55uu5b2V5LiLJykKICB9CgogIC8vIOe8lui+keaXtuS4jeiDveaKiuiKgueCueenu+WKqOWIsOiHquW3seaIluiHquW3seeahOWQjuS7o+S4iwogIGlmIChleGlzdGluZyAmJiBwYXJlbnRJZCAhPT0gbnVsbCkgewogICAgY29uc3Qgc3VidHJlZUlkcyA9IGNvbGxlY3RTdWJ0cmVlSWRzKHJvd3MsIGV4aXN0aW5nLmlkKQogICAgaWYgKHN1YnRyZWVJZHMuaW5jbHVkZXMocGFyZW50SWQpKSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+S4jeiDveWwhuiPnOWNleenu+WKqOWIsOiHqui6q+aIluWFtuWtkOiKgueCueS4iycpCiAgICB9CiAgfQoKICBjb25zdCB0aXRsZSA9IFN0cmluZyhib2R5LnRpdGxlID8/ICcnKS50cmltKCkKICBpZiAoIXRpdGxlKSB7CiAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfor7floavlhpnoj5zljZXlkI3np7AnKQogIH0KICBpZiAodGl0bGUubGVuZ3RoID4gMzApIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+iPnOWNleWQjeensOacgOWkmiAzMCDkuKrlrZcnKQogIH0KCiAgY29uc3QgaWNvbiA9IHR5cGUgPT09ICdidXR0b24nID8gJycgOiBTdHJpbmcoYm9keS5pY29uID8/ICcnKS50cmltKCkKICBpZiAoaWNvbi5sZW5ndGggPiA2MCkgewogICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5Zu+5qCH5ZCN56ew6L+H6ZW/JykKICB9CgogIGNvbnN0IGxpbmsgPSB0eXBlID09PSAnYnV0dG9uJyA/ICcnIDogU3RyaW5nKGJvZHkubGluayA/PyAnJykudHJpbSgpCiAgaWYgKGxpbmsgJiYgIS9eaHR0cHM/OlwvXC8vaS50ZXN0KGxpbmspKSB7CiAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCflpJbpk77lnLDlnYDpnIDku6UgaHR0cDovLyDmiJYgaHR0cHM6Ly8g5byA5aS0JykKICB9CiAgaWYgKGxpbmsubGVuZ3RoID4gMzAwKSB7CiAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCflpJbpk77lnLDlnYDov4fplb8nKQogIH0KCiAgY29uc3QgcmF3U29ydCA9IGJvZHkuc29ydCAhPT0gdW5kZWZpbmVkID8gYm9keS5zb3J0IDogKGV4aXN0aW5nPy5zb3J0ID8/IDApCiAgY29uc3Qgc29ydCA9IE51bWJlcihyYXdTb3J0ID09PSAnJyB8fCByYXdTb3J0ID09PSBudWxsID8gMCA6IHJhd1NvcnQpCiAgaWYgKCFOdW1iZXIuaXNGaW5pdGUoc29ydCkgfHwgIU51bWJlci5pc0ludGVnZXIoc29ydCkpIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+aOkuW6j+WAvOmcgOS4uuaVtOaVsCcpCiAgfQogIGlmIChzb3J0IDwgLTk5OTkgfHwgc29ydCA+IDk5OTkpIHsKICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+aOkuW6j+WAvOmcgOWcqCAtOTk5OSDliLAgOTk5OSDkuYvpl7QnKQogIH0KCiAgY29uc3QgZW5hYmxlZCA9IHRvRmxhZyhib2R5LmVuYWJsZWQsIGV4aXN0aW5nID8gTnVtYmVyKGV4aXN0aW5nLmVuYWJsZWQpIDogMSkKICBpZiAoZW5hYmxlZCA9PT0gMSAmJiBwYXJlbnQgJiYgTnVtYmVyKHBhcmVudC5lbmFibGVkKSAhPT0gMSkgewogICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5LiK57qn6I+c5Y2V5bey56aB55So77yM6K+35YWI5ZCv55So5LiK57qn6I+c5Y2VJykKICB9CgogIGxldCBuYW1lID0gJycKICBsZXQgcGF0aCA9ICcnCiAgbGV0IGNvbXBvbmVudCA9ICcnCiAgbGV0IGF1dGhNYXJrID0gJycKICBsZXQgaXNIaWRlID0gMAogIGxldCBpc0hpZGVUYWIgPSAwCiAgbGV0IGtlZXBBbGl2ZSA9IDAKICBsZXQgZml4ZWRUYWIgPSAwCgogIGlmICh0eXBlID09PSAnYnV0dG9uJykgewogICAgYXV0aE1hcmsgPSBTdHJpbmcoYm9keS5hdXRoTWFyayA/PyAnJykudHJpbSgpCiAgICBpZiAoIUFVVEhfTUFSS19SRS50ZXN0KGF1dGhNYXJrKSkgewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfmnYPpmZDmoIfor4bpnIDku6XlrZfmr43lvIDlpLTvvIznlLEgMS0zMCDkvY3lrZfmr43jgIHmlbDlrZfmiJbkuIvliJLnur/nu4TmiJAnKQogICAgfQogICAgbmFtZSA9IGAke3BhcmVudC5uYW1lfV8ke2F1dGhNYXJrfWAKCiAgICBjb25zdCBkdXBsaWNhdGVNYXJrID0gcm93cy5maW5kKHJvdyA9PgogICAgICByb3cudHlwZSA9PT0gJ2J1dHRvbicKICAgICAgJiYgTnVtYmVyKHJvdy5wYXJlbnRfaWQpID09PSBOdW1iZXIocGFyZW50LmlkKQogICAgICAmJiByb3cuYXV0aF9tYXJrID09PSBhdXRoTWFyawogICAgICAmJiAoIWV4aXN0aW5nIHx8IE51bWJlcihyb3cuaWQpICE9PSBOdW1iZXIoZXhpc3RpbmcuaWQpKSwKICAgICkKICAgIGlmIChkdXBsaWNhdGVNYXJrKSB7CiAgICAgIHRocm93IG5ldyBDb25mbGljdEVycm9yKCfor6XpobXpnaLkuIvlt7LlrZjlnKjnm7jlkIznmoTmnYPpmZDmoIfor4YnKQogICAgfQogIH0KICBlbHNlIHsKICAgIG5hbWUgPSBTdHJpbmcoYm9keS5uYW1lID8/ICcnKS50cmltKCkKICAgIGlmICghTkFNRV9SRS50ZXN0KG5hbWUpKSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+i3r+eUseWQjeensOmcgOS7peWtl+avjeW8gOWktO+8jOeUsSAyLTQwIOS9jeWtl+avjeOAgeaVsOWtl+aIluS4i+WIkue6v+e7hOaIkCcpCiAgICB9CgogICAgcGF0aCA9IFN0cmluZyhib2R5LnBhdGggPz8gJycpLnRyaW0oKQogICAgaWYgKCFwYXRoKSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+ivt+Whq+WGmei3r+eUsei3r+W+hCcpCiAgICB9CiAgICBpZiAocGFyZW50SWQgPT09IG51bGwpIHsKICAgICAgaWYgKCFST09UX1BBVEhfUkUudGVzdChwYXRoKSkgewogICAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+aguee6p+iPnOWNlei3r+W+hOmcgOS7pSAvIOW8gOWktO+8jOWmgiAvc3lzdGVtJykKICAgICAgfQogICAgfQogICAgZWxzZSBpZiAoIUNISUxEX1BBVEhfUkUudGVzdChwYXRoKSkgewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCflrZDoj5zljZXot6/lvoTkuI3og73ku6UgLyDlvIDlpLTvvIzlpoIgdXNlcicpCiAgICB9CgogICAgaWYgKHR5cGUgPT09ICdkaXInKSB7CiAgICAgIGNvbXBvbmVudCA9ICcvaW5kZXgvaW5kZXgnCiAgICB9CiAgICBlbHNlIHsKICAgICAgY29tcG9uZW50ID0gU3RyaW5nKGJvZHkuY29tcG9uZW50ID8/ICcnKS50cmltKCkKICAgICAgaWYgKCFjb21wb25lbnQpIHsKICAgICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfor7floavlhpnpobXpnaLnu4Tku7bot6/lvoQnKQogICAgICB9CiAgICAgIGlmIChjb21wb25lbnQgPT09ICcvaW5kZXgvaW5kZXgnIHx8ICFDT01QT05FTlRfUkUudGVzdChjb21wb25lbnQpKSB7CiAgICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6aG16Z2i57uE5Lu26Lev5b6E6ZyA5LulIC8g5byA5aS05LiU5LiN6IO95Li6IC9pbmRleC9pbmRleO+8jOWmgiAvc3lzdGVtL3VzZXInKQogICAgICB9CiAgICB9CgogICAgaXNIaWRlID0gdG9GbGFnKGJvZHkuaXNIaWRlLCBleGlzdGluZyA/IE51bWJlcihleGlzdGluZy5pc19oaWRlKSA6IDApCiAgICBpc0hpZGVUYWIgPSB0b0ZsYWcoYm9keS5pc0hpZGVUYWIsIGV4aXN0aW5nID8gTnVtYmVyKGV4aXN0aW5nLmlzX2hpZGVfdGFiKSA6IDApCiAgICBrZWVwQWxpdmUgPSB0b0ZsYWcoYm9keS5rZWVwQWxpdmUsIGV4aXN0aW5nID8gTnVtYmVyKGV4aXN0aW5nLmtlZXBfYWxpdmUpIDogMCkKICAgIGZpeGVkVGFiID0gdG9GbGFnKGJvZHkuZml4ZWRUYWIsIGV4aXN0aW5nID8gTnVtYmVyKGV4aXN0aW5nLmZpeGVkX3RhYikgOiAwKQogIH0KCiAgcmV0dXJuIHsKICAgIHBhcmVudElkLAogICAgdHlwZSwKICAgIG5hbWUsCiAgICBwYXRoLAogICAgY29tcG9uZW50LAogICAgdGl0bGUsCiAgICBpY29uLAogICAgYXV0aE1hcmssCiAgICBzb3J0LAogICAgaXNIaWRlLAogICAgaXNIaWRlVGFiLAogICAga2VlcEFsaXZlLAogICAgZml4ZWRUYWIsCiAgICBsaW5rLAogICAgZW5hYmxlZCwKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWdpc3RlckFkbWluTWVudVJvdXRlcyhyb3V0ZXIpIHsKICAvLyDlvZPliY3nmbvlvZXnlKjmiLflj6/op4HnmoToj5zljZXmoJHvvIjliY3nq6/ot6/nlLHkuI7kvqfovrnmoI/kvb/nlKjvvIkKICByb3V0ZXIuZ2V0KCcvYXBpL2FkbWluL21lbnVzJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCBhdXRoID0gYXdhaXQgcmVxdWlyZUFkbWluKHJlcSwgcmVzKQogICAgaWYgKCFhdXRoKSB7CiAgICAgIHJldHVybgogICAgfQogICAgb2socmVzLCBidWlsZFVzZXJNZW51VHJlZShhdXRoLmFjY2Vzcy5tZW51cykpCiAgfSkKCiAgLy8g5a6M5pW06I+c5Y2V5qCR77yI6I+c5Y2V566h55CG6aG144CB6KeS6Imy5o6I5p2D5by556qX5L2/55So77yJCiAgcm91dGVyLmdldCgnL2FwaS9hZG1pbi9tZW51cy9hbGwnLCBhc3luYyAocmVxLCByZXMpID0+IHsKICAgIGNvbnN0IGF1dGggPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxLCByZXMpCiAgICBpZiAoIWF1dGgpIHsKICAgICAgcmV0dXJuCiAgICB9CiAgICBjb25zdCBjYW5SZWFkQWxsID0gYXV0aC5hY2Nlc3MuaXNTdXBlcgogICAgICB8fCBhdXRoLmFjY2Vzcy5oYXNQYWdlKCdNZW51cycpCiAgICAgIHx8IGF1dGguYWNjZXNzLmhhc0J1dHRvbignUm9sZScsICdwZXJtaXNzaW9uJykKICAgIGlmICghY2FuUmVhZEFsbCkgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwMywgJ+aXoOadg+iuv+mXruivpemhtemdoicpCiAgICB9CiAgICBvayhyZXMsIGJ1aWxkRnVsbE1lbnVUcmVlKGF3YWl0IGxpc3RBbGxNZW51cygpKSkKICB9KQoKICAvLyDmlrDlop7oj5zljZUgLyDpobXpnaIgLyDmjInpkq4KICByb3V0ZXIucG9zdCgnL2FwaS9hZG1pbi9tZW51cycsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgY29uc3QgYXV0aCA9IGF3YWl0IHJlcXVpcmVBZG1pbihyZXEsIHJlcywgeyBwYWdlOiAnTWVudXMnLCBidXR0b246IFsnTWVudXMnLCAnYWRkJ10gfSkKICAgIGlmICghYXV0aCkgewogICAgICByZXR1cm4KICAgIH0KCiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb24ocmVxKQogICAgY29uc3Qgcm93cyA9IGF3YWl0IGxpc3RBbGxNZW51cygpCiAgICBjb25zdCB2YWx1ZSA9IG5vcm1hbGl6ZU1lbnVQYXlsb2FkKGJvZHksIHsgcm93cyB9KQoKICAgIGlmIChhd2FpdCBnZXQoJ1NFTEVDVCBpZCBGUk9NIGFkbWluX21lbnVzIFdIRVJFIG5hbWUgPSA/JywgdmFsdWUubmFtZSkpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDksIHZhbHVlLnR5cGUgPT09ICdidXR0b24nID8gJ+ivpemhtemdouS4i+W3suWtmOWcqOebuOWQjOeahOadg+mZkOagh+ivhicgOiAn6Lev55Sx5ZCN56ew5bey5a2Y5ZyoJykKICAgIH0KCiAgICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkKICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJ1bigKICAgICAgYElOU0VSVCBJTlRPIGFkbWluX21lbnVzCiAgICAgICAgIChwYXJlbnRfaWQsIHR5cGUsIG5hbWUsIHBhdGgsIGNvbXBvbmVudCwgdGl0bGUsIGljb24sIGF1dGhfbWFyaywgc29ydCwKICAgICAgICAgIGlzX2hpZGUsIGlzX2hpZGVfdGFiLCBrZWVwX2FsaXZlLCBmaXhlZF90YWIsIGxpbmssIGVuYWJsZWQsIGNyZWF0ZWRfYXQsIHVwZGF0ZWRfYXQpCiAgICAgICBWQUxVRVMgKD8sID8sID8sID8sID8sID8sID8sID8sID8sID8sID8sID8sID8sID8sID8sID8sID8pIFJFVFVSTklORyBpZGAsCiAgICAgIHZhbHVlLnBhcmVudElkLAogICAgICB2YWx1ZS50eXBlLAogICAgICB2YWx1ZS5uYW1lLAogICAgICB2YWx1ZS5wYXRoLAogICAgICB2YWx1ZS5jb21wb25lbnQsCiAgICAgIHZhbHVlLnRpdGxlLAogICAgICB2YWx1ZS5pY29uLAogICAgICB2YWx1ZS5hdXRoTWFyaywKICAgICAgdmFsdWUuc29ydCwKICAgICAgdmFsdWUuaXNIaWRlLAogICAgICB2YWx1ZS5pc0hpZGVUYWIsCiAgICAgIHZhbHVlLmtlZXBBbGl2ZSwKICAgICAgdmFsdWUuZml4ZWRUYWIsCiAgICAgIHZhbHVlLmxpbmssCiAgICAgIHZhbHVlLmVuYWJsZWQsCiAgICAgIG5vdywKICAgICAgbm93LAogICAgKQogICAgY29uc3QgbmV3SWQgPSBOdW1iZXIocmVzdWx0Lmxhc3RJbnNlcnRSb3dpZCkKICAgIGNvbnN0IHRyZWUgPSBidWlsZEZ1bGxNZW51VHJlZShhd2FpdCBsaXN0QWxsTWVudXMoKSkKICAgIG9rKHJlcywgZmluZE5vZGUodHJlZSwgbmV3SWQpLCAn6I+c5Y2V5Yib5bu65oiQ5YqfJykKICB9KQoKICAvLyDnvJbovpHoj5zljZUgLyDpobXpnaIgLyDmjInpkq4KICByb3V0ZXIucHV0KCcvYXBpL2FkbWluL21lbnVzLzppZCcsIGFzeW5jIChyZXEsIHJlcywgeyBwYXJhbXMgfSkgPT4gewogICAgY29uc3QgYXV0aCA9IGF3YWl0IHJlcXVpcmVBZG1pbihyZXEsIHJlcywgeyBwYWdlOiAnTWVudXMnLCBidXR0b246IFsnTWVudXMnLCAnZWRpdCddIH0pCiAgICBpZiAoIWF1dGgpIHsKICAgICAgcmV0dXJuCiAgICB9CgogICAgY29uc3QgaWQgPSBwYXJzZUlkKHBhcmFtcy5pZCkKICAgIGNvbnN0IHJvd3MgPSBhd2FpdCBsaXN0QWxsTWVudXMoKQogICAgY29uc3QgZXhpc3RpbmcgPSByb3dzLmZpbmQocm93ID0+IE51bWJlcihyb3cuaWQpID09PSBpZCkKICAgIGlmICghZXhpc3RpbmcpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDQsICfoj5zljZXkuI3lrZjlnKgnKQogICAgfQoKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCB2YWx1ZSA9IG5vcm1hbGl6ZU1lbnVQYXlsb2FkKGJvZHksIHsgcm93cywgZXhpc3RpbmcgfSkKCiAgICBpZiAoYXdhaXQgZ2V0KCdTRUxFQ1QgaWQgRlJPTSBhZG1pbl9tZW51cyBXSEVSRSBuYW1lID0gPyBBTkQgaWQgPD4gPycsIHZhbHVlLm5hbWUsIGlkKSkgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwOSwgdmFsdWUudHlwZSA9PT0gJ2J1dHRvbicgPyAn6K+l6aG16Z2i5LiL5bey5a2Y5Zyo55u45ZCM55qE5p2D6ZmQ5qCH6K+GJyA6ICfot6/nlLHlkI3np7Dlt7LlrZjlnKgnKQogICAgfQoKICAgIGNvbnN0IG5vdyA9IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKQogICAgYXdhaXQgdHJhbnNhY3Rpb24oYXN5bmMgKCkgPT4gewogICAgICBhd2FpdCBydW4oCiAgICAgICAgYFVQREFURSBhZG1pbl9tZW51cwogICAgICAgICBTRVQgcGFyZW50X2lkID0gPywgdHlwZSA9ID8sIG5hbWUgPSA/LCBwYXRoID0gPywgY29tcG9uZW50ID0gPywgdGl0bGUgPSA/LCBpY29uID0gPywgYXV0aF9tYXJrID0gPywKICAgICAgICAgICAgIHNvcnQgPSA/LCBpc19oaWRlID0gPywgaXNfaGlkZV90YWIgPSA/LCBrZWVwX2FsaXZlID0gPywgZml4ZWRfdGFiID0gPywgbGluayA9ID8sIGVuYWJsZWQgPSA/LAogICAgICAgICAgICAgdXBkYXRlZF9hdCA9ID8KICAgICAgICAgV0hFUkUgaWQgPSA/YCwKICAgICAgICB2YWx1ZS5wYXJlbnRJZCwKICAgICAgICB2YWx1ZS50eXBlLAogICAgICAgIHZhbHVlLm5hbWUsCiAgICAgICAgdmFsdWUucGF0aCwKICAgICAgICB2YWx1ZS5jb21wb25lbnQsCiAgICAgICAgdmFsdWUudGl0bGUsCiAgICAgICAgdmFsdWUuaWNvbiwKICAgICAgICB2YWx1ZS5hdXRoTWFyaywKICAgICAgICB2YWx1ZS5zb3J0LAogICAgICAgIHZhbHVlLmlzSGlkZSwKICAgICAgICB2YWx1ZS5pc0hpZGVUYWIsCiAgICAgICAgdmFsdWUua2VlcEFsaXZlLAogICAgICAgIHZhbHVlLmZpeGVkVGFiLAogICAgICAgIHZhbHVlLmxpbmssCiAgICAgICAgdmFsdWUuZW5hYmxlZCwKICAgICAgICBub3csCiAgICAgICAgaWQsCiAgICAgICkKCiAgICAgIC8vIOemgeeUqOebruW9lS/pobXpnaLml7bvvIznuqfogZTnpoHnlKjlhbbmiYDmnInlkI7ku6PoioLngrkKICAgICAgaWYgKHZhbHVlLmVuYWJsZWQgPT09IDAgJiYgdmFsdWUudHlwZSAhPT0gJ2J1dHRvbicpIHsKICAgICAgICBjb25zdCBkZXNjZW5kYW50SWRzID0gY29sbGVjdFN1YnRyZWVJZHMocm93cywgaWQpLmZpbHRlcihpdGVtSWQgPT4gaXRlbUlkICE9PSBpZCkKICAgICAgICBmb3IgKGNvbnN0IGRlc2NlbmRhbnRJZCBvZiBkZXNjZW5kYW50SWRzKSB7CiAgICAgICAgICBhd2FpdCBydW4oJ1VQREFURSBhZG1pbl9tZW51cyBTRVQgZW5hYmxlZCA9IDAsIHVwZGF0ZWRfYXQgPSA/IFdIRVJFIGlkID0gPycsIG5vdywgZGVzY2VuZGFudElkKQogICAgICAgIH0KICAgICAgfQogICAgfSkKCiAgICBjb25zdCB0cmVlID0gYnVpbGRGdWxsTWVudVRyZWUoYXdhaXQgbGlzdEFsbE1lbnVzKCkpCiAgICBvayhyZXMsIGZpbmROb2RlKHRyZWUsIGlkKSwgJ+iPnOWNleabtOaWsOaIkOWKnycpCiAgfSkKCiAgLy8g5Yig6Zmk6I+c5Y2V77yI5a2Q6IqC54K55LiO6KeS6Imy5o6I5p2D5YWz57O755Sx5aSW6ZSu57qn6IGU5Yig6Zmk77yJCiAgcm91dGVyLmRlbGV0ZSgnL2FwaS9hZG1pbi9tZW51cy86aWQnLCBhc3luYyAocmVxLCByZXMsIHsgcGFyYW1zIH0pID0+IHsKICAgIGNvbnN0IGF1dGggPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxLCByZXMsIHsgcGFnZTogJ01lbnVzJywgYnV0dG9uOiBbJ01lbnVzJywgJ2RlbGV0ZSddIH0pCiAgICBpZiAoIWF1dGgpIHsKICAgICAgcmV0dXJuCiAgICB9CgogICAgY29uc3QgaWQgPSBwYXJzZUlkKHBhcmFtcy5pZCkKICAgIGNvbnN0IGV4aXN0aW5nID0gYXdhaXQgZ2V0KCdTRUxFQ1QgaWQgRlJPTSBhZG1pbl9tZW51cyBXSEVSRSBpZCA9ID8nLCBpZCkKICAgIGlmICghZXhpc3RpbmcpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDQsICfoj5zljZXkuI3lrZjlnKgnKQogICAgfQoKICAgIGF3YWl0IHJ1bignREVMRVRFIEZST00gYWRtaW5fbWVudXMgV0hFUkUgaWQgPSA/JywgaWQpCiAgICBvayhyZXMsIG51bGwsICfoj5zljZXliKDpmaTmiJDlip8nKQogIH0pCn0K
+import { requireAdmin } from '../admin/auth.js'
+import { buildFullMenuTree, buildUserMenuTree, collectSubtreeIds, listAllMenus } from '../admin/menus.js'
+import { all, get, run, transaction } from '../db.js'
+import { BadRequestError, ConflictError, fail, ok, readJson } from '../response.js'
+
+const TYPES = ['dir', 'menu', 'button']
+const NAME_RE = /^[A-Za-z][A-Za-z0-9_]{1,39}$/
+const AUTH_MARK_RE = /^[A-Za-z][A-Za-z0-9_]{0,29}$/
+const ROOT_PATH_RE = /^\/[A-Za-z0-9_-]+(?:\/[A-Za-z0-9_-]+)*$/
+const CHILD_PATH_RE = /^[A-Za-z0-9_-]+(?:\/[A-Za-z0-9_-]+)*$/
+const COMPONENT_RE = /^\/[A-Za-z0-9_-]+(?:\/[A-Za-z0-9_-]+)*$/
+
+function parseId(value) {
+  const id = Number(value)
+  if (!Number.isInteger(id) || id <= 0) {
+    throw new BadRequestError('参数 id 不正确')
+  }
+  return id
+}
+
+function toFlag(value, fallback = 0) {
+  if (value === undefined || value === null || value === '') {
+    return fallback
+  }
+  return value === true || value === 1 || value === '1' || value === 'true' ? 1 : 0
+}
+
+function findNode(nodes, id) {
+  for (const node of nodes) {
+    if (Number(node.id) === Number(id)) {
+      return node
+    }
+    if (node.children) {
+      const found = findNode(node.children, id)
+      if (found) {
+        return found
+      }
+    }
+  }
+  return null
+}
+
+/**
+ * 校验并归一化菜单表单。
+ * @param {object} body 请求体
+ * @param {object} context { rows, existing }
+ */
+function normalizeMenuPayload(body, { rows, existing = null }) {
+  const type = String(body.type ?? existing?.type ?? '').trim()
+  if (!TYPES.includes(type)) {
+    throw new BadRequestError('菜单类型不正确')
+  }
+
+  // 上级节点
+  const rawParentId = body.parentId !== undefined ? body.parentId : existing?.parent_id
+  let parentId = null
+  if (rawParentId !== null && rawParentId !== undefined && rawParentId !== '' && Number(rawParentId) !== 0) {
+    parentId = Number(rawParentId)
+    if (!Number.isInteger(parentId) || parentId <= 0) {
+      throw new BadRequestError('上级菜单不正确')
+    }
+  }
+  const parent = parentId === null ? null : rows.find(row => Number(row.id) === parentId)
+  if (parentId !== null && !parent) {
+    throw new BadRequestError('上级菜单不存在')
+  }
+
+  if (type === 'button') {
+    if (!parent || parent.type !== 'menu') {
+      throw new BadRequestError('按钮只能挂在页面菜单下')
+    }
+  }
+  else if (parent && parent.type !== 'dir') {
+    throw new BadRequestError('目录和页面只能挂在根节点或目录下')
+  }
+
+  // 编辑时不能把节点移动到自己或自己的后代下
+  if (existing && parentId !== null) {
+    const subtreeIds = collectSubtreeIds(rows, existing.id)
+    if (subtreeIds.includes(parentId)) {
+      throw new BadRequestError('不能将菜单移动到自身或其子节点下')
+    }
+  }
+
+  const title = String(body.title ?? '').trim()
+  if (!title) {
+    throw new BadRequestError('请填写菜单名称')
+  }
+  if (title.length > 30) {
+    throw new BadRequestError('菜单名称最多 30 个字')
+  }
+
+  const icon = type === 'button' ? '' : String(body.icon ?? '').trim()
+  if (icon.length > 60) {
+    throw new BadRequestError('图标名称过长')
+  }
+
+  const link = type === 'button' ? '' : String(body.link ?? '').trim()
+  if (link && !/^https?:\/\//i.test(link)) {
+    throw new BadRequestError('外链地址需以 http:// 或 https:// 开头')
+  }
+  if (link.length > 300) {
+    throw new BadRequestError('外链地址过长')
+  }
+
+  const rawSort = body.sort !== undefined ? body.sort : (existing?.sort ?? 0)
+  const sort = Number(rawSort === '' || rawSort === null ? 0 : rawSort)
+  if (!Number.isFinite(sort) || !Number.isInteger(sort)) {
+    throw new BadRequestError('排序值需为整数')
+  }
+  if (sort < -9999 || sort > 9999) {
+    throw new BadRequestError('排序值需在 -9999 到 9999 之间')
+  }
+
+  const enabled = toFlag(body.enabled, existing ? Number(existing.enabled) : 1)
+  if (enabled === 1 && parent && Number(parent.enabled) !== 1) {
+    throw new BadRequestError('上级菜单已禁用，请先启用上级菜单')
+  }
+
+  let name = ''
+  let path = ''
+  let component = ''
+  let authMark = ''
+  let isHide = 0
+  let isHideTab = 0
+  let keepAlive = 0
+  let fixedTab = 0
+
+  if (type === 'button') {
+    authMark = String(body.authMark ?? '').trim()
+    if (!AUTH_MARK_RE.test(authMark)) {
+      throw new BadRequestError('权限标识需以字母开头，由 1-30 位字母、数字或下划线组成')
+    }
+    name = `${parent.name}_${authMark}`
+
+    const duplicateMark = rows.find(row =>
+      row.type === 'button'
+      && Number(row.parent_id) === Number(parent.id)
+      && row.auth_mark === authMark
+      && (!existing || Number(row.id) !== Number(existing.id)),
+    )
+    if (duplicateMark) {
+      throw new ConflictError('该页面下已存在相同的权限标识')
+    }
+  }
+  else {
+    name = String(body.name ?? '').trim()
+    if (!NAME_RE.test(name)) {
+      throw new BadRequestError('路由名称需以字母开头，由 2-40 位字母、数字或下划线组成')
+    }
+
+    path = String(body.path ?? '').trim()
+    if (!path) {
+      throw new BadRequestError('请填写路由路径')
+    }
+    if (parentId === null) {
+      if (!ROOT_PATH_RE.test(path)) {
+        throw new BadRequestError('根级菜单路径需以 / 开头，如 /system')
+      }
+    }
+    else if (!CHILD_PATH_RE.test(path)) {
+      throw new BadRequestError('子菜单路径不能以 / 开头，如 user')
+    }
+
+    if (type === 'dir') {
+      component = '/index/index'
+    }
+    else {
+      component = String(body.component ?? '').trim()
+      if (!component) {
+        throw new BadRequestError('请填写页面组件路径')
+      }
+      if (component === '/index/index' || !COMPONENT_RE.test(component)) {
+        throw new BadRequestError('页面组件路径需以 / 开头且不能为 /index/index，如 /system/user')
+      }
+    }
+
+    isHide = toFlag(body.isHide, existing ? Number(existing.is_hide) : 0)
+    isHideTab = toFlag(body.isHideTab, existing ? Number(existing.is_hide_tab) : 0)
+    keepAlive = toFlag(body.keepAlive, existing ? Number(existing.keep_alive) : 0)
+    fixedTab = toFlag(body.fixedTab, existing ? Number(existing.fixed_tab) : 0)
+  }
+
+  return {
+    parentId,
+    type,
+    name,
+    path,
+    component,
+    title,
+    icon,
+    authMark,
+    sort,
+    isHide,
+    isHideTab,
+    keepAlive,
+    fixedTab,
+    link,
+    enabled,
+  }
+}
+
+export function registerAdminMenuRoutes(router) {
+  // 当前登录用户可见的菜单树（前端路由与侧边栏使用）
+  router.get('/api/admin/menus', async (req, res) => {
+    const auth = await requireAdmin(req, res)
+    if (!auth) {
+      return
+    }
+    ok(res, buildUserMenuTree(auth.access.menus))
+  })
+
+  // 完整菜单树（菜单管理页、角色授权弹窗使用）
+  router.get('/api/admin/menus/all', async (req, res) => {
+    const auth = await requireAdmin(req, res)
+    if (!auth) {
+      return
+    }
+    const canReadAll = auth.access.isSuper
+      || auth.access.hasPage('Menus')
+      || auth.access.hasButton('Role', 'permission')
+    if (!canReadAll) {
+      return fail(res, 403, '无权访问该页面')
+    }
+    ok(res, buildFullMenuTree(await listAllMenus()))
+  })
+
+  // 新增菜单 / 页面 / 按钮
+  router.post('/api/admin/menus', async (req, res) => {
+    const auth = await requireAdmin(req, res, { page: 'Menus', button: ['Menus', 'add'] })
+    if (!auth) {
+      return
+    }
+
+    const body = await readJson(req)
+    const rows = await listAllMenus()
+    const value = normalizeMenuPayload(body, { rows })
+
+    if (await get('SELECT id FROM admin_menus WHERE name = ?', value.name)) {
+      return fail(res, 409, value.type === 'button' ? '该页面下已存在相同的权限标识' : '路由名称已存在')
+    }
+
+    const now = new Date().toISOString()
+    const result = await run(
+      `INSERT INTO admin_menus
+         (parent_id, type, name, path, component, title, icon, auth_mark, sort,
+          is_hide, is_hide_tab, keep_alive, fixed_tab, link, enabled, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING id`,
+      value.parentId,
+      value.type,
+      value.name,
+      value.path,
+      value.component,
+      value.title,
+      value.icon,
+      value.authMark,
+      value.sort,
+      value.isHide,
+      value.isHideTab,
+      value.keepAlive,
+      value.fixedTab,
+      value.link,
+      value.enabled,
+      now,
+      now,
+    )
+    const newId = Number(result.lastInsertRowid)
+    const tree = buildFullMenuTree(await listAllMenus())
+    ok(res, findNode(tree, newId), '菜单创建成功')
+  })
+
+  // 编辑菜单 / 页面 / 按钮
+  router.put('/api/admin/menus/:id', async (req, res, { params }) => {
+    const auth = await requireAdmin(req, res, { page: 'Menus', button: ['Menus', 'edit'] })
+    if (!auth) {
+      return
+    }
+
+    const id = parseId(params.id)
+    const rows = await listAllMenus()
+    const existing = rows.find(row => Number(row.id) === id)
+    if (!existing) {
+      return fail(res, 404, '菜单不存在')
+    }
+
+    const body = await readJson(req)
+    const value = normalizeMenuPayload(body, { rows, existing })
+
+    if (await get('SELECT id FROM admin_menus WHERE name = ? AND id <> ?', value.name, id)) {
+      return fail(res, 409, value.type === 'button' ? '该页面下已存在相同的权限标识' : '路由名称已存在')
+    }
+
+    const now = new Date().toISOString()
+    await transaction(async () => {
+      await run(
+        `UPDATE admin_menus
+         SET parent_id = ?, type = ?, name = ?, path = ?, component = ?, title = ?, icon = ?, auth_mark = ?,
+             sort = ?, is_hide = ?, is_hide_tab = ?, keep_alive = ?, fixed_tab = ?, link = ?, enabled = ?,
+             updated_at = ?
+         WHERE id = ?`,
+        value.parentId,
+        value.type,
+        value.name,
+        value.path,
+        value.component,
+        value.title,
+        value.icon,
+        value.authMark,
+        value.sort,
+        value.isHide,
+        value.isHideTab,
+        value.keepAlive,
+        value.fixedTab,
+        value.link,
+        value.enabled,
+        now,
+        id,
+      )
+
+      // 禁用目录/页面时，级联禁用其所有后代节点
+      if (value.enabled === 0 && value.type !== 'button') {
+        const descendantIds = collectSubtreeIds(rows, id).filter(itemId => itemId !== id)
+        for (const descendantId of descendantIds) {
+          await run('UPDATE admin_menus SET enabled = 0, updated_at = ? WHERE id = ?', now, descendantId)
+        }
+      }
+    })
+
+    const tree = buildFullMenuTree(await listAllMenus())
+    ok(res, findNode(tree, id), '菜单更新成功')
+  })
+
+  // 删除菜单（子节点与角色授权关系由外键级联删除）
+  router.delete('/api/admin/menus/:id', async (req, res, { params }) => {
+    const auth = await requireAdmin(req, res, { page: 'Menus', button: ['Menus', 'delete'] })
+    if (!auth) {
+      return
+    }
+
+    const id = parseId(params.id)
+    const existing = await get('SELECT id FROM admin_menus WHERE id = ?', id)
+    if (!existing) {
+      return fail(res, 404, '菜单不存在')
+    }
+
+    await run('DELETE FROM admin_menus WHERE id = ?', id)
+    ok(res, null, '菜单删除成功')
+  })
+}

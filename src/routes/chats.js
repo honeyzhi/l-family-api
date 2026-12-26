@@ -1,1 +1,99 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBhbGwsIGdldCwgcnVuIH0gZnJvbSAnLi4vZGIuanMnCmltcG9ydCB7IG1hcE1lc3NhZ2UsIG1hcFRocmVhZCB9IGZyb20gJy4uL21hcHBlcnMuanMnCmltcG9ydCB7IEJhZFJlcXVlc3RFcnJvciwgY3JlYXRlZCwgb2ssIHJlYWRKc29uIH0gZnJvbSAnLi4vcmVzcG9uc2UuanMnCgpjb25zdCBLSU5EUyA9IFsndGV4dCcsICdpbWFnZScsICdpdGVtJywgJ3RyYW5zZmVyJywgJ2xvY2F0aW9uJ10KCmZ1bmN0aW9uIHByZXZpZXdPZihtZXNzYWdlKSB7CiAgc3dpdGNoIChtZXNzYWdlLmtpbmQpIHsKICAgIGNhc2UgJ2ltYWdlJzoKICAgICAgcmV0dXJuICdb5Zu+54mHXScKICAgIGNhc2UgJ3RyYW5zZmVyJzoKICAgICAgcmV0dXJuIGBb6L2s6LSmXSDCpSR7bWVzc2FnZS5hbW91bnQgPz8gJyd9YAogICAgY2FzZSAnbG9jYXRpb24nOgogICAgICByZXR1cm4gYFvkvY3nva5dICR7bWVzc2FnZS50ZXh0fWAKICAgIGNhc2UgJ2l0ZW0nOgogICAgICByZXR1cm4gYFvlrp3otJ1dICR7bWVzc2FnZS50ZXh0fWAKICAgIGRlZmF1bHQ6CiAgICAgIHJldHVybiBtZXNzYWdlLnRleHQKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWdpc3RlckNoYXRSb3V0ZXMocm91dGVyKSB7CiAgcm91dGVyLmdldCgnL2FwaS9jaGF0cy90aHJlYWRzJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3Qgcm93cyA9IGF3YWl0IGFsbCgnU0VMRUNUICogRlJPTSBjaGF0X3RocmVhZHMgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgY3JlYXRlZF9hdCBERVNDJywgdXNlci5pZCkKICAgIG9rKHJlcywgcm93cy5tYXAobWFwVGhyZWFkKSkKICB9KQoKICBjb25zdCByZWFkVGhyZWFkID0gYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgYXdhaXQgcnVuKCdVUERBVEUgY2hhdF90aHJlYWRzIFNFVCB1bnJlYWQgPSBmYWxzZSBXSEVSRSB1c2VyX2lkID0gPyBBTkQgc2VsbGVyID0gPycsIHVzZXIuaWQsIHBhcmFtcy5zZWxsZXIpCiAgICBjb25zdCByb3cgPSBhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gY2hhdF90aHJlYWRzIFdIRVJFIHVzZXJfaWQgPSA/IEFORCBzZWxsZXIgPSA/JywgdXNlci5pZCwgcGFyYW1zLnNlbGxlcikKICAgIG9rKHJlcywgcm93ID8gbWFwVGhyZWFkKHJvdykgOiBudWxsKQogIH0KICByb3V0ZXIucGF0Y2goJy9hcGkvY2hhdHMvdGhyZWFkcy86c2VsbGVyL3JlYWQnLCByZWFkVGhyZWFkKQogIHJvdXRlci5wb3N0KCcvYXBpL2NoYXRzL3RocmVhZHMvOnNlbGxlci9yZWFkJywgcmVhZFRocmVhZCkKCiAgcm91dGVyLmdldCgnL2FwaS9jaGF0cy86c2VsbGVyL21lc3NhZ2VzJywgYXN5bmMgKHJlcSwgcmVzLCB7IHBhcmFtcyB9KSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3Qgcm93cyA9IGF3YWl0IGFsbCgKICAgICAgJ1NFTEVDVCAqIEZST00gY2hhdF9tZXNzYWdlcyBXSEVSRSB1c2VyX2lkID0gPyBBTkQgc2VsbGVyID0gPyBPUkRFUiBCWSBjcmVhdGVkX2F0IEFTQywgaWQgQVNDJywKICAgICAgdXNlci5pZCwKICAgICAgcGFyYW1zLnNlbGxlciwKICAgICkKICAgIG9rKHJlcywgcm93cy5tYXAobWFwTWVzc2FnZSkpCiAgfSkKCiAgLy8g5Y+R6YCB5raI5oGv77yI5paH5pysIC8g5Zu+54mHIC8g5a6d6LSdIC8g6L2s6LSmIC8g5L2N572u77yJCiAgcm91dGVyLnBvc3QoJy9hcGkvY2hhdHMvOnNlbGxlci9tZXNzYWdlcycsIGFzeW5jIChyZXEsIHJlcywgeyBwYXJhbXMgfSkgPT4gewogICAgY29uc3QgdXNlciA9IGF3YWl0IHJlc29sdmVVc2VyKHJlcSkKICAgIGNvbnN0IHNlbGxlciA9IHBhcmFtcy5zZWxsZXIKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCBraW5kID0gU3RyaW5nKGJvZHkua2luZCB8fCAndGV4dCcpCiAgICBpZiAoIUtJTkRTLmluY2x1ZGVzKGtpbmQpKSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoYOa2iOaBr+exu+Wei+W/hemhu+aYr++8miR7S0lORFMuam9pbignIC8gJyl9YCkKICAgIH0KICAgIGNvbnN0IHRleHQgPSBTdHJpbmcoYm9keS50ZXh0IHx8ICcnKS50cmltKCkKICAgIGlmICghdGV4dCAmJiBraW5kID09PSAndGV4dCcpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5raI5oGv5YaF5a655LiN6IO95Li656m6JykKICAgIH0KCiAgICBjb25zdCB0aHJlYWQgPSBhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gY2hhdF90aHJlYWRzIFdIRVJFIHVzZXJfaWQgPSA/IEFORCBzZWxsZXIgPSA/JywgdXNlci5pZCwgc2VsbGVyKQogICAgaWYgKCF0aHJlYWQpIHsKICAgICAgYXdhaXQgcnVuKAogICAgICAgICdJTlNFUlQgSU5UTyBjaGF0X3RocmVhZHMgKHVzZXJfaWQsIHNlbGxlciwgYXZhdGFyLCBwcmV2aWV3LCB0aW1lLCB1bnJlYWQsIGl0ZW1faW1nKSBWQUxVRVMgKD8sID8sID8sID8sID8sIGZhbHNlLCA/KScsCiAgICAgICAgdXNlci5pZCwKICAgICAgICBzZWxsZXIsCiAgICAgICAgJycsCiAgICAgICAgJycsCiAgICAgICAgJ+WImuWImicsCiAgICAgICAgJycsCiAgICAgICkKICAgIH0KCiAgICBjb25zdCBpZCA9IGAke3NlbGxlcn0tJHtEYXRlLm5vdygpfWAKICAgIGF3YWl0IHJ1bigKICAgICAgYElOU0VSVCBJTlRPIGNoYXRfbWVzc2FnZXMgKGlkLCB1c2VyX2lkLCBzZWxsZXIsIGZyb21fcm9sZSwgdGV4dCwgdGltZSwga2luZCwgaW1nLCBpdGVtX2lkLCBhbW91bnQpCiAgICAgICBWQUxVRVMgKD8sID8sID8sICdtZScsID8sID8sID8sID8sID8sID8pYCwKICAgICAgaWQsCiAgICAgIHVzZXIuaWQsCiAgICAgIHNlbGxlciwKICAgICAgdGV4dCwKICAgICAgJ+WImuWImicsCiAgICAgIGtpbmQsCiAgICAgIFN0cmluZyhib2R5LmltZyB8fCAnJyksCiAgICAgIGJvZHkuaXRlbUlkID8/IG51bGwsCiAgICAgIGJvZHkuYW1vdW50ID8/IG51bGwsCiAgICApCiAgICBhd2FpdCBydW4oCiAgICAgICdVUERBVEUgY2hhdF90aHJlYWRzIFNFVCBwcmV2aWV3ID0gPywgdGltZSA9ID8sIHVucmVhZCA9IGZhbHNlIFdIRVJFIHVzZXJfaWQgPSA/IEFORCBzZWxsZXIgPSA/JywKICAgICAgcHJldmlld09mKHsga2luZCwgdGV4dCwgYW1vdW50OiBib2R5LmFtb3VudCB9KSwKICAgICAgJ+WImuWImicsCiAgICAgIHVzZXIuaWQsCiAgICAgIHNlbGxlciwKICAgICkKICAgIGNyZWF0ZWQocmVzLCBtYXBNZXNzYWdlKGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSBjaGF0X21lc3NhZ2VzIFdIRVJFIGlkID0gPycsIGlkKSkpCiAgfSkKfQo=
+import { resolveUser } from '../auth.js'
+import { all, get, run } from '../db.js'
+import { mapMessage, mapThread } from '../mappers.js'
+import { BadRequestError, created, ok, readJson } from '../response.js'
+
+const KINDS = ['text', 'image', 'item', 'transfer', 'location']
+
+function previewOf(message) {
+  switch (message.kind) {
+    case 'image':
+      return '[图片]'
+    case 'transfer':
+      return `[转账] ¥${message.amount ?? ''}`
+    case 'location':
+      return `[位置] ${message.text}`
+    case 'item':
+      return `[宝贝] ${message.text}`
+    default:
+      return message.text
+  }
+}
+
+export function registerChatRoutes(router) {
+  router.get('/api/chats/threads', async (req, res) => {
+    const user = await resolveUser(req)
+    const rows = await all('SELECT * FROM chat_threads WHERE user_id = ? ORDER BY created_at DESC', user.id)
+    ok(res, rows.map(mapThread))
+  })
+
+  const readThread = async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    await run('UPDATE chat_threads SET unread = false WHERE user_id = ? AND seller = ?', user.id, params.seller)
+    const row = await get('SELECT * FROM chat_threads WHERE user_id = ? AND seller = ?', user.id, params.seller)
+    ok(res, row ? mapThread(row) : null)
+  }
+  router.patch('/api/chats/threads/:seller/read', readThread)
+  router.post('/api/chats/threads/:seller/read', readThread)
+
+  router.get('/api/chats/:seller/messages', async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const rows = await all(
+      'SELECT * FROM chat_messages WHERE user_id = ? AND seller = ? ORDER BY created_at ASC, id ASC',
+      user.id,
+      params.seller,
+    )
+    ok(res, rows.map(mapMessage))
+  })
+
+  // 发送消息（文本 / 图片 / 宝贝 / 转账 / 位置）
+  router.post('/api/chats/:seller/messages', async (req, res, { params }) => {
+    const user = await resolveUser(req)
+    const seller = params.seller
+    const body = await readJson(req)
+    const kind = String(body.kind || 'text')
+    if (!KINDS.includes(kind)) {
+      throw new BadRequestError(`消息类型必须是：${KINDS.join(' / ')}`)
+    }
+    const text = String(body.text || '').trim()
+    if (!text && kind === 'text') {
+      throw new BadRequestError('消息内容不能为空')
+    }
+
+    const thread = await get('SELECT * FROM chat_threads WHERE user_id = ? AND seller = ?', user.id, seller)
+    if (!thread) {
+      await run(
+        'INSERT INTO chat_threads (user_id, seller, avatar, preview, time, unread, item_img) VALUES (?, ?, ?, ?, ?, false, ?)',
+        user.id,
+        seller,
+        '',
+        '',
+        '刚刚',
+        '',
+      )
+    }
+
+    const id = `${seller}-${Date.now()}`
+    await run(
+      `INSERT INTO chat_messages (id, user_id, seller, from_role, text, time, kind, img, item_id, amount)
+       VALUES (?, ?, ?, 'me', ?, ?, ?, ?, ?, ?)`,
+      id,
+      user.id,
+      seller,
+      text,
+      '刚刚',
+      kind,
+      String(body.img || ''),
+      body.itemId ?? null,
+      body.amount ?? null,
+    )
+    await run(
+      'UPDATE chat_threads SET preview = ?, time = ?, unread = false WHERE user_id = ? AND seller = ?',
+      previewOf({ kind, text, amount: body.amount }),
+      '刚刚',
+      user.id,
+      seller,
+    )
+    created(res, mapMessage(await get('SELECT * FROM chat_messages WHERE id = ?', id)))
+  })
+}

@@ -1,1 +1,102 @@
-aW1wb3J0IHsgYWxsLCBydW4gfSBmcm9tICcuL2RiLmpzJwppbXBvcnQgeyBDQVJEX0NBVEFMT0cgfSBmcm9tICcuL3NlZWQtY2F0YWxvZy5qcycKCi8qKgogKiDlk4HnsbvkuI7lj5HluIPooajljZXkuJPlsZ7lrZfmrrXlrprkuYnjgIIKICog5bCP56iL5bqP5Y+R5biD6aG15Y+v5oyJIGZpZWxkcyDmuLLmn5PliqjmgIHooajljZXvvJvmnI3liqHnq6/kv53lrZggYXR0cnMg5pe25oyJ5b+F5aGr6aG55qCh6aqM44CCCiAqLwpjb25zdCBNRU1CRVJTID0gWy4uLm5ldyBTZXQoQ0FSRF9DQVRBTE9HLm1hcChjYXJkID0+IGNhcmQubWVtYmVyKS5maWx0ZXIoQm9vbGVhbikpXS5zb3J0KCkKY29uc3QgQUxCVU1TID0gWy4uLm5ldyBTZXQoQ0FSRF9DQVRBTE9HLm1hcChjYXJkID0+IGNhcmQuYWxidW0pLmZpbHRlcihCb29sZWFuKSldLnNvcnQoKQoKZXhwb3J0IGNvbnN0IENBVEVHT1JJRVNfU0VFRCA9IFsKICB7CiAgICBuYW1lOiAn5bCP5Y2hJywgaWNvbjogJ3JpOmltYWdlLWxpbmUnLCBzb3J0OiAxLAogICAgZmllbGRzX2pzb246IEpTT04uc3RyaW5naWZ5KFsKICAgICAgeyBrZXk6ICdtZW1iZXInLCBsYWJlbDogJ+aIkOWRmCcsIHR5cGU6ICdzZWxlY3QnLCByZXF1aXJlZDogdHJ1ZSwgb3B0aW9uczogTUVNQkVSUyB9LAogICAgICB7IGtleTogJ2FsYnVtJywgbGFiZWw6ICfkuJPovpEgLyDns7vliJcnLCB0eXBlOiAnc2VsZWN0JywgcmVxdWlyZWQ6IGZhbHNlLCBvcHRpb25zOiBBTEJVTVMgfSwKICAgICAgeyBrZXk6ICd2ZXJzaW9uJywgbGFiZWw6ICfniYjmnKwnLCB0eXBlOiAndGV4dCcsIHJlcXVpcmVkOiBmYWxzZSB9LAogICAgICB7IGtleTogJ3NpemVfbW0nLCBsYWJlbDogJ+WwuuWvuChtbSknLCB0eXBlOiAndGV4dCcsIHJlcXVpcmVkOiBmYWxzZSB9LAogICAgICB7IGtleTogJ2NhcmRfbm8nLCBsYWJlbDogJ+e8luWPtycsIHR5cGU6ICd0ZXh0JywgcmVxdWlyZWQ6IGZhbHNlIH0sCiAgICBdKSwKICB9LAogIHsKICAgIG5hbWU6ICflpKfnjovmiYcnLCBpY29uOiAncmk6ZmFuLWxpbmUnLCBzb3J0OiAyLAogICAgZmllbGRzX2pzb246IEpTT04uc3RyaW5naWZ5KFsKICAgICAgeyBrZXk6ICdzaXplJywgbGFiZWw6ICfmiYfpnaLlsLrlr7gnLCB0eXBlOiAndGV4dCcsIHJlcXVpcmVkOiBmYWxzZSB9LAogICAgICB7IGtleTogJ2FydGlzdCcsIGxhYmVsOiAn5oiQ5ZGYJywgdHlwZTogJ3NlbGVjdCcsIHJlcXVpcmVkOiB0cnVlLCBvcHRpb25zOiBNRU1CRVJTIH0sCiAgICBdKSwKICB9LAogIHsKICAgIG5hbWU6ICfkuJPovpEnLCBpY29uOiAncmk6ZGlzYy0zLWxpbmUnLCBzb3J0OiAzLAogICAgZmllbGRzX2pzb246IEpTT04uc3RyaW5naWZ5KFsKICAgICAgeyBrZXk6ICdhcnRpc3QnLCBsYWJlbDogJ+iJuuS6uiAvIOe7hOWQiCcsIHR5cGU6ICd0ZXh0JywgcmVxdWlyZWQ6IGZhbHNlIH0sCiAgICAgIHsga2V5OiAnYWxidW0nLCBsYWJlbDogJ+S4k+i+keWQjScsIHR5cGU6ICd0ZXh0JywgcmVxdWlyZWQ6IGZhbHNlIH0sCiAgICAgIHsga2V5OiAndmVyc2lvbicsIGxhYmVsOiAn54mI5pysJywgdHlwZTogJ3RleHQnLCByZXF1aXJlZDogZmFsc2UgfSwKICAgIF0pLAogIH0sCiAgewogICAgbmFtZTogJ21pbml0ZWVuJywgaWNvbjogJ3JpOmVtb2ppLTItbGluZScsIHNvcnQ6IDQsCiAgICBmaWVsZHNfanNvbjogSlNPTi5zdHJpbmdpZnkoWwogICAgICB7IGtleTogJ21lbWJlcicsIGxhYmVsOiAn6KeS6ImyJywgdHlwZTogJ3NlbGVjdCcsIHJlcXVpcmVkOiB0cnVlLCBvcHRpb25zOiBNRU1CRVJTIH0sCiAgICAgIHsga2V5OiAnc2VyaWVzJywgbGFiZWw6ICfns7vliJcnLCB0eXBlOiAndGV4dCcsIHJlcXVpcmVkOiBmYWxzZSB9LAogICAgXSksCiAgfSwKICB7CiAgICBuYW1lOiAn5Y+R5YWJ54mpJywgaWNvbjogJ3JpOmxpZ2h0YnVsYi1saW5lJywgc29ydDogNSwKICAgIGZpZWxkc19qc29uOiBKU09OLnN0cmluZ2lmeShbCiAgICAgIHsga2V5OiAnbWVtYmVyJywgbGFiZWw6ICfmiJDlkZgnLCB0eXBlOiAnc2VsZWN0JywgcmVxdWlyZWQ6IHRydWUsIG9wdGlvbnM6IE1FTUJFUlMgfSwKICAgICAgeyBrZXk6ICdzaXplJywgbGFiZWw6ICflsLrlr7gnLCB0eXBlOiAndGV4dCcsIHJlcXVpcmVkOiBmYWxzZSB9LAogICAgICB7IGtleTogJ2JhdHRlcnknLCBsYWJlbDogJ+eUteaxoOinhOagvCcsIHR5cGU6ICd0ZXh0JywgcmVxdWlyZWQ6IGZhbHNlIH0sCiAgICBdKSwKICB9LAogIHsKICAgIG5hbWU6ICflupTmj7Tmo5InLCBpY29uOiAncmk6Zmxhc2hsaWdodC1saW5lJywgc29ydDogNiwKICAgIGZpZWxkc19qc29uOiBKU09OLnN0cmluZ2lmeShbCiAgICAgIHsga2V5OiAnYmF0Y2gnLCBsYWJlbDogJ+aJueasoScsIHR5cGU6ICd0ZXh0JywgcmVxdWlyZWQ6IGZhbHNlIH0sCiAgICAgIHsga2V5OiAnZ3JvdXAnLCBsYWJlbDogJ+e7hOWQiCcsIHR5cGU6ICd0ZXh0JywgcmVxdWlyZWQ6IGZhbHNlIH0sCiAgICBdKSwKICB9LAogIHsKICAgIG5hbWU6ICfnrqHnkIbnu4TlkajovrknLCBpY29uOiAncmk6Z2lmdC0yLWxpbmUnLCBzb3J0OiA3LAogICAgZmllbGRzX2pzb246IEpTT04uc3RyaW5naWZ5KFsKICAgICAgeyBrZXk6ICdncm91cCcsIGxhYmVsOiAn57uE5ZCIJywgdHlwZTogJ3RleHQnLCByZXF1aXJlZDogZmFsc2UgfSwKICAgICAgeyBrZXk6ICdiYXRjaCcsIGxhYmVsOiAn5om55qyhJywgdHlwZTogJ3RleHQnLCByZXF1aXJlZDogZmFsc2UgfSwKICAgIF0pLAogIH0sCiAgewogICAgbmFtZTogJ+WFtuS7licsIGljb246ICdyaTphcHBzLTItbGluZScsIHNvcnQ6IDgsCiAgICBmaWVsZHNfanNvbjogSlNPTi5zdHJpbmdpZnkoWwogICAgICB7IGtleTogJ25vdGUnLCBsYWJlbDogJ+Wkh+azqCcsIHR5cGU6ICd0ZXh0JywgcmVxdWlyZWQ6IGZhbHNlIH0sCiAgICBdKSwKICB9LApdCgovKiog5bmC562J5YaZ5YWl5ZCv55So5ZOB57G777yI5bey5a2Y5Zyo5YiZ5Y+q6KGl5YWF5a2X5q615a6a5LmJ77yM5LiN6KaG55uWIHNvcnQvaWNvbu+8iSAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZW5zdXJlQ2F0ZWdvcmllcygpIHsKICBjb25zdCBleGlzdGluZyA9IG5ldyBTZXQoKGF3YWl0IGFsbCgnU0VMRUNUIG5hbWUgRlJPTSBjYXRlZ29yaWVzJykpLm1hcChyb3cgPT4gcm93Lm5hbWUpKQogIGZvciAoY29uc3QgY2F0ZWdvcnkgb2YgQ0FURUdPUklFU19TRUVEKSB7CiAgICBpZiAoIWV4aXN0aW5nLmhhcyhjYXRlZ29yeS5uYW1lKSkgewogICAgICBhd2FpdCBydW4oCiAgICAgICAgYElOU0VSVCBJTlRPIGNhdGVnb3JpZXMgKG5hbWUsIGljb24sIGZpZWxkc19qc29uLCBzb3J0LCBlbmFibGVkKQogICAgICAgICBWQUxVRVMgKD8sID8sID8sID8sIDEpIE9OIENPTkZMSUNUIChuYW1lKSBETyBOT1RISU5HYCwKICAgICAgICBjYXRlZ29yeS5uYW1lLCBjYXRlZ29yeS5pY29uLCBjYXRlZ29yeS5maWVsZHNfanNvbiwgY2F0ZWdvcnkuc29ydCwKICAgICAgKQogICAgfQogIH0KICByZXR1cm4gQ0FURUdPUklFU19TRUVELmxlbmd0aAp9CgovKiog6K+75Y+W5ZCv55So5ZOB57G777yIZmllbGRzIOW3suino+aekOS4uuaVsOe7hO+8iSAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZ2V0RW5hYmxlZENhdGVnb3JpZXMoKSB7CiAgY29uc3Qgcm93cyA9IGF3YWl0IGFsbCgnU0VMRUNUICogRlJPTSBjYXRlZ29yaWVzIFdIRVJFIGVuYWJsZWQgPSAxIE9SREVSIEJZIHNvcnQgQVNDLCBuYW1lIEFTQycpCiAgcmV0dXJuIHJvd3MubWFwKHJvdyA9PiB7CiAgICBsZXQgZmllbGRzID0gW10KICAgIHRyeSB7CiAgICAgIGZpZWxkcyA9IEpTT04ucGFyc2Uocm93LmZpZWxkc19qc29uIHx8ICdbXScpCiAgICB9CiAgICBjYXRjaCB7CiAgICAgIGZpZWxkcyA9IFtdCiAgICB9CiAgICByZXR1cm4geyBuYW1lOiByb3cubmFtZSwgaWNvbjogcm93Lmljb24sIGZpZWxkcywgc29ydDogcm93LnNvcnQsIGVuYWJsZWQ6IHRydWUgfQogIH0pCn0K
+import { all, run } from './db.js'
+import { CARD_CATALOG } from './seed-catalog.js'
+
+/**
+ * 品类与发布表单专属字段定义。
+ * 小程序发布页可按 fields 渲染动态表单；服务端保存 attrs 时按必填项校验。
+ */
+const MEMBERS = [...new Set(CARD_CATALOG.map(card => card.member).filter(Boolean))].sort()
+const ALBUMS = [...new Set(CARD_CATALOG.map(card => card.album).filter(Boolean))].sort()
+
+export const CATEGORIES_SEED = [
+  {
+    name: '小卡', icon: 'ri:image-line', sort: 1,
+    fields_json: JSON.stringify([
+      { key: 'member', label: '成员', type: 'select', required: true, options: MEMBERS },
+      { key: 'album', label: '专辑 / 系列', type: 'select', required: false, options: ALBUMS },
+      { key: 'version', label: '版本', type: 'text', required: false },
+      { key: 'size_mm', label: '尺寸(mm)', type: 'text', required: false },
+      { key: 'card_no', label: '编号', type: 'text', required: false },
+    ]),
+  },
+  {
+    name: '大王扇', icon: 'ri:fan-line', sort: 2,
+    fields_json: JSON.stringify([
+      { key: 'size', label: '扇面尺寸', type: 'text', required: false },
+      { key: 'artist', label: '成员', type: 'select', required: true, options: MEMBERS },
+    ]),
+  },
+  {
+    name: '专辑', icon: 'ri:disc-3-line', sort: 3,
+    fields_json: JSON.stringify([
+      { key: 'artist', label: '艺人 / 组合', type: 'text', required: false },
+      { key: 'album', label: '专辑名', type: 'text', required: false },
+      { key: 'version', label: '版本', type: 'text', required: false },
+    ]),
+  },
+  {
+    name: 'miniteen', icon: 'ri:emoji-2-line', sort: 4,
+    fields_json: JSON.stringify([
+      { key: 'member', label: '角色', type: 'select', required: true, options: MEMBERS },
+      { key: 'series', label: '系列', type: 'text', required: false },
+    ]),
+  },
+  {
+    name: '发光物', icon: 'ri:lightbulb-line', sort: 5,
+    fields_json: JSON.stringify([
+      { key: 'member', label: '成员', type: 'select', required: true, options: MEMBERS },
+      { key: 'size', label: '尺寸', type: 'text', required: false },
+      { key: 'battery', label: '电池规格', type: 'text', required: false },
+    ]),
+  },
+  {
+    name: '应援棒', icon: 'ri:flashlight-line', sort: 6,
+    fields_json: JSON.stringify([
+      { key: 'batch', label: '批次', type: 'text', required: false },
+      { key: 'group', label: '组合', type: 'text', required: false },
+    ]),
+  },
+  {
+    name: '管理组周边', icon: 'ri:gift-2-line', sort: 7,
+    fields_json: JSON.stringify([
+      { key: 'group', label: '组合', type: 'text', required: false },
+      { key: 'batch', label: '批次', type: 'text', required: false },
+    ]),
+  },
+  {
+    name: '其他', icon: 'ri:apps-2-line', sort: 8,
+    fields_json: JSON.stringify([
+      { key: 'note', label: '备注', type: 'text', required: false },
+    ]),
+  },
+]
+
+/** 幂等写入启用品类（已存在则只补充字段定义，不覆盖 sort/icon） */
+export async function ensureCategories() {
+  const existing = new Set((await all('SELECT name FROM categories')).map(row => row.name))
+  for (const category of CATEGORIES_SEED) {
+    if (!existing.has(category.name)) {
+      await run(
+        `INSERT INTO categories (name, icon, fields_json, sort, enabled)
+         VALUES (?, ?, ?, ?, 1) ON CONFLICT (name) DO NOTHING`,
+        category.name, category.icon, category.fields_json, category.sort,
+      )
+    }
+  }
+  return CATEGORIES_SEED.length
+}
+
+/** 读取启用品类（fields 已解析为数组） */
+export async function getEnabledCategories() {
+  const rows = await all('SELECT * FROM categories WHERE enabled = 1 ORDER BY sort ASC, name ASC')
+  return rows.map(row => {
+    let fields = []
+    try {
+      fields = JSON.parse(row.fields_json || '[]')
+    }
+    catch {
+      fields = []
+    }
+    return { name: row.name, icon: row.icon, fields, sort: row.sort, enabled: true }
+  })
+}

@@ -1,1 +1,103 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgZGlybmFtZSwgam9pbiB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgeyBjcmVhdGVQb3N0Z3Jlc0RyaXZlciB9IGZyb20gJy4vZHJpdmVycy9wb3N0Z3Jlcy5qcycKaW1wb3J0IHsgY3JlYXRlU3FsaXRlRHJpdmVyIH0gZnJvbSAnLi9kcml2ZXJzL3NxbGl0ZS5qcycKCmNvbnN0IF9fZGlybmFtZSA9IGRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKQoKLyoqCiAqIOaVsOaNrua6kOmAieaLqe+8mgogKiAtIOmFjee9ruS6hiBTVVBBQkFTRV9EQl9VUkwgLyBEQVRBQkFTRV9VUkwg4oaSIOi/nuaOpSBTdXBhYmFzZSBQb3N0Z3JlcwogKiAtIOWQpuWImSDihpIg5pys5ZywIFNRTGl0Ze+8iOemu+e6v+W8gOWPkSAvIOa1i+ivle+8iQogKi8KY29uc3QgY29ubmVjdGlvblN0cmluZyA9IHByb2Nlc3MuZW52LlNVUEFCQVNFX0RCX1VSTCB8fCBwcm9jZXNzLmVudi5EQVRBQkFTRV9VUkwgfHwgJycKCmV4cG9ydCBjb25zdCBkcml2ZXIgPSBjb25uZWN0aW9uU3RyaW5nCiAgPyBjcmVhdGVQb3N0Z3Jlc0RyaXZlcihjb25uZWN0aW9uU3RyaW5nKQogIDogY3JlYXRlU3FsaXRlRHJpdmVyKCkKCmV4cG9ydCBjb25zdCBkaWFsZWN0ID0gZHJpdmVyLmRpYWxlY3QKCmV4cG9ydCBmdW5jdGlvbiBhbGwoc3FsLCAuLi5wYXJhbXMpIHsKICByZXR1cm4gZHJpdmVyLmFsbChzcWwsIC4uLnBhcmFtcykKfQoKZXhwb3J0IGZ1bmN0aW9uIGdldChzcWwsIC4uLnBhcmFtcykgewogIHJldHVybiBkcml2ZXIuZ2V0KHNxbCwgLi4ucGFyYW1zKQp9CgpleHBvcnQgZnVuY3Rpb24gcnVuKHNxbCwgLi4ucGFyYW1zKSB7CiAgcmV0dXJuIGRyaXZlci5ydW4oc3FsLCAuLi5wYXJhbXMpCn0KCmV4cG9ydCBmdW5jdGlvbiB0cmFuc2FjdGlvbihmbikgewogIHJldHVybiBkcml2ZXIudHJhbnNhY3Rpb24oZm4pCn0KCmV4cG9ydCBmdW5jdGlvbiBjbG9zZSgpIHsKICByZXR1cm4gZHJpdmVyLmNsb3NlKCkKfQoKLyoqIFNRTGl0ZSDmqKHlvI/mnKzlnLDlu7rooajvvJtQb3N0Z3JlcyDnmoTooajnu5PmnoTnlLEgc3VwYWJhc2UvbWlncmF0aW9ucyDnrqHnkIYgKi8KZXhwb3J0IGZ1bmN0aW9uIGluaXRTY2hlbWEoKSB7CiAgaWYgKGRpYWxlY3QgIT09ICdzcWxpdGUnKSB7CiAgICByZXR1cm4KICB9CiAgY29uc3Qgc2NoZW1hID0gcmVhZEZpbGVTeW5jKGpvaW4oX19kaXJuYW1lLCAnc2NoZW1hLnNxbCcpLCAndXRmOCcpCiAgZHJpdmVyLmV4ZWMoc2NoZW1hKQoKICAvLyDlhbzlrrnml6fniYjmnKzlnLDmlbDmja7lupPvvJrooaXkuIrlkI7mnaXmlrDlop7nmoTmjpLluo/liJcKICAvLyDvvIhBTFRFUiBUQUJMRSDlj6rmlK/mjIHluLjph4/pu5jorqTlgLzvvIzml6fmlbDmja7nlLEgc2VlZDpyZXNldCDph43mlrDnlJ/miJDvvIkKICBjb25zdCBtaWdyYXRpb25zID0gWwogICAgJ0FMVEVSIFRBQkxFIGFyY2hpdmVfY2FyZHMgQUREIENPTFVNTiBjcmVhdGVkX2F0IFRFWFQgTk9UIE5VTEwgREVGQVVMVCBcJzIwMjYtMDEtMDEgMDA6MDA6MDBcJycsCiAgICAnQUxURVIgVEFCTEUgY2hhdF90aHJlYWRzIEFERCBDT0xVTU4gY3JlYXRlZF9hdCBURVhUIE5PVCBOVUxMIERFRkFVTFQgXCcyMDI2LTAxLTAxIDAwOjAwOjAwXCcnLAogICAgJ0FMVEVSIFRBQkxFIGl0ZW1zIEFERCBDT0xVTU4gY2F0YWxvZ19pZCBURVhUJywKICAgICdBTFRFUiBUQUJMRSBpdGVtcyBBREQgQ09MVU1OIGNvbmRpdGlvbiBURVhUIE5PVCBOVUxMIERFRkFVTFQgXCdcJycsCiAgICAnQUxURVIgVEFCTEUgaXRlbXMgQUREIENPTFVNTiBhdHRycyBURVhUIE5PVCBOVUxMIERFRkFVTFQgXCd7fVwnJywKICAgICdBTFRFUiBUQUJMRSBpdGVtcyBBREQgQ09MVU1OIGltYWdlcyBURVhUIE5PVCBOVUxMIERFRkFVTFQgXCdbXVwnJywKICBdCiAgZm9yIChjb25zdCBzcWwgb2YgbWlncmF0aW9ucykgewogICAgdHJ5IHsKICAgICAgZHJpdmVyLmV4ZWMoc3FsKQogICAgfQogICAgY2F0Y2ggewogICAgICAvLyDliJflt7LlrZjlnKjml7blv73nlaUKICAgIH0KICB9CgogIC8vIOaXp+eJiCBhcmNoaXZlX2NhcmRzIOeahCBDSEVDSyDkuI3lkKsgZHVwbGljYXRlIOS4lOayoeaciSBjYXRhbG9nX2lk77yM6ZyA6KaB6YeN5bu66KGoCiAgLy8g77yIU1FMaXRlIOS4jeaUr+aMgSBBTFRFUiBDSEVDS++8jOmHjeW7uuaXtuS/neeVmeWOn+acieS4quS6uuWNoeaVsOaNruS4juaXpyBpZCDmoLzlvI/vvIkKICBjb25zdCB0YWJsZVJvdyA9IGRyaXZlci5hbGwoIlNFTEVDVCBzcWwgRlJPTSBzcWxpdGVfbWFzdGVyIFdIRVJFIHR5cGUgPSAndGFibGUnIEFORCBuYW1lID0gJ2FyY2hpdmVfY2FyZHMnIilbMF0KICBpZiAodGFibGVSb3cgJiYgKCF0YWJsZVJvdy5zcWwuaW5jbHVkZXMoIidkdXBsaWNhdGUnIikgfHwgIXRhYmxlUm93LnNxbC5pbmNsdWRlcygnY2F0YWxvZ19pZCcpKSkgewogICAgZHJpdmVyLmV4ZWMoJ0JFR0lOJykKICAgIHRyeSB7CiAgICAgIGRyaXZlci5leGVjKGAKICAgICAgICBDUkVBVEUgVEFCTEUgYXJjaGl2ZV9jYXJkc19uZXcgKAogICAgICAgICAgaWQgVEVYVCBQUklNQVJZIEtFWSwKICAgICAgICAgIG93bmVyX2lkIElOVEVHRVIgTk9UIE5VTEwgUkVGRVJFTkNFUyB1c2VycyhpZCkgT04gREVMRVRFIENBU0NBREUsCiAgICAgICAgICBjYXRhbG9nX2lkIFRFWFQgUkVGRVJFTkNFUyBjYXJkX2NhdGFsb2coaWQpIE9OIERFTEVURSBTRVQgTlVMTCwKICAgICAgICAgIG5hbWUgVEVYVCBOT1QgTlVMTCwKICAgICAgICAgIG1lbWJlciBURVhUIE5PVCBOVUxMLAogICAgICAgICAgYWxidW0gVEVYVCBOT1QgTlVMTCwKICAgICAgICAgIG1ldGEgVEVYVCBOT1QgTlVMTCBERUZBVUxUICcnLAogICAgICAgICAgaW1nIFRFWFQgTk9UIE5VTEwgREVGQVVMVCAnJywKICAgICAgICAgIHN0YXRlIFRFWFQgTk9UIE5VTEwgREVGQVVMVCAnbm9uZScgQ0hFQ0sgKHN0YXRlIElOICgnb3duZWQnLCAnd2FudGVkJywgJ2R1cGxpY2F0ZScsICdub25lJykpLAogICAgICAgICAgY3JlYXRlZF9hdCBURVhUIE5PVCBOVUxMIERFRkFVTFQgKGRhdGV0aW1lKCdub3cnKSkKICAgICAgICApCiAgICAgIGApCiAgICAgIGRyaXZlci5leGVjKGAKICAgICAgICBJTlNFUlQgSU5UTyBhcmNoaXZlX2NhcmRzX25ldyAoaWQsIG93bmVyX2lkLCBjYXRhbG9nX2lkLCBuYW1lLCBtZW1iZXIsIGFsYnVtLCBtZXRhLCBpbWcsIHN0YXRlLCBjcmVhdGVkX2F0KQogICAgICAgIFNFTEVDVCBpZCwgb3duZXJfaWQsIE5VTEwsIG5hbWUsIG1lbWJlciwgYWxidW0sIG1ldGEsIGltZywgc3RhdGUsIGNyZWF0ZWRfYXQgRlJPTSBhcmNoaXZlX2NhcmRzCiAgICAgIGApCiAgICAgIGRyaXZlci5leGVjKCdEUk9QIFRBQkxFIGFyY2hpdmVfY2FyZHMnKQogICAgICBkcml2ZXIuZXhlYygnQUxURVIgVEFCTEUgYXJjaGl2ZV9jYXJkc19uZXcgUkVOQU1FIFRPIGFyY2hpdmVfY2FyZHMnKQogICAgICBkcml2ZXIuZXhlYygnQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgaWR4X2FyY2hpdmVfY2FyZHNfb3duZXJfY2F0YWxvZyBPTiBhcmNoaXZlX2NhcmRzIChvd25lcl9pZCwgY2F0YWxvZ19pZCknKQogICAgICBkcml2ZXIuZXhlYygnQ09NTUlUJykKICAgIH0KICAgIGNhdGNoIChlcnJvcikgewogICAgICBkcml2ZXIuZXhlYygnUk9MTEJBQ0snKQogICAgICB0aHJvdyBlcnJvcgogICAgfQogIH0KfQo=
+import { readFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { createPostgresDriver } from './drivers/postgres.js'
+import { createSqliteDriver } from './drivers/sqlite.js'
+
+const __dirname = dirname(fileURLToPath(import.meta.url))
+
+/**
+ * 数据源选择：
+ * - 配置了 SUPABASE_DB_URL / DATABASE_URL → 连接 Supabase Postgres
+ * - 否则 → 本地 SQLite（离线开发 / 测试）
+ */
+const connectionString = process.env.SUPABASE_DB_URL || process.env.DATABASE_URL || ''
+
+export const driver = connectionString
+  ? createPostgresDriver(connectionString)
+  : createSqliteDriver()
+
+export const dialect = driver.dialect
+
+export function all(sql, ...params) {
+  return driver.all(sql, ...params)
+}
+
+export function get(sql, ...params) {
+  return driver.get(sql, ...params)
+}
+
+export function run(sql, ...params) {
+  return driver.run(sql, ...params)
+}
+
+export function transaction(fn) {
+  return driver.transaction(fn)
+}
+
+export function close() {
+  return driver.close()
+}
+
+/** SQLite 模式本地建表；Postgres 的表结构由 supabase/migrations 管理 */
+export function initSchema() {
+  if (dialect !== 'sqlite') {
+    return
+  }
+  const schema = readFileSync(join(__dirname, 'schema.sql'), 'utf8')
+  driver.exec(schema)
+
+  // 兼容旧版本地数据库：补上后来新增的排序列
+  // （ALTER TABLE 只支持常量默认值，旧数据由 seed:reset 重新生成）
+  const migrations = [
+    'ALTER TABLE archive_cards ADD COLUMN created_at TEXT NOT NULL DEFAULT \'2026-01-01 00:00:00\'',
+    'ALTER TABLE chat_threads ADD COLUMN created_at TEXT NOT NULL DEFAULT \'2026-01-01 00:00:00\'',
+    'ALTER TABLE items ADD COLUMN catalog_id TEXT',
+    'ALTER TABLE items ADD COLUMN condition TEXT NOT NULL DEFAULT \'\'',
+    'ALTER TABLE items ADD COLUMN attrs TEXT NOT NULL DEFAULT \'{}\'',
+    'ALTER TABLE items ADD COLUMN images TEXT NOT NULL DEFAULT \'[]\'',
+  ]
+  for (const sql of migrations) {
+    try {
+      driver.exec(sql)
+    }
+    catch {
+      // 列已存在时忽略
+    }
+  }
+
+  // 旧版 archive_cards 的 CHECK 不含 duplicate 且没有 catalog_id，需要重建表
+  // （SQLite 不支持 ALTER CHECK，重建时保留原有个人卡数据与旧 id 格式）
+  const tableRow = driver.all("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'archive_cards'")[0]
+  if (tableRow && (!tableRow.sql.includes("'duplicate'") || !tableRow.sql.includes('catalog_id'))) {
+    driver.exec('BEGIN')
+    try {
+      driver.exec(`
+        CREATE TABLE archive_cards_new (
+          id TEXT PRIMARY KEY,
+          owner_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+          catalog_id TEXT REFERENCES card_catalog(id) ON DELETE SET NULL,
+          name TEXT NOT NULL,
+          member TEXT NOT NULL,
+          album TEXT NOT NULL,
+          meta TEXT NOT NULL DEFAULT '',
+          img TEXT NOT NULL DEFAULT '',
+          state TEXT NOT NULL DEFAULT 'none' CHECK (state IN ('owned', 'wanted', 'duplicate', 'none')),
+          created_at TEXT NOT NULL DEFAULT (datetime('now'))
+        )
+      `)
+      driver.exec(`
+        INSERT INTO archive_cards_new (id, owner_id, catalog_id, name, member, album, meta, img, state, created_at)
+        SELECT id, owner_id, NULL, name, member, album, meta, img, state, created_at FROM archive_cards
+      `)
+      driver.exec('DROP TABLE archive_cards')
+      driver.exec('ALTER TABLE archive_cards_new RENAME TO archive_cards')
+      driver.exec('CREATE INDEX IF NOT EXISTS idx_archive_cards_owner_catalog ON archive_cards (owner_id, catalog_id)')
+      driver.exec('COMMIT')
+    }
+    catch (error) {
+      driver.exec('ROLLBACK')
+      throw error
+    }
+  }
+}

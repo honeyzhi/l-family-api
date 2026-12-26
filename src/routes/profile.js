@@ -1,1 +1,34 @@
-aW1wb3J0IHsgcHVibGljVXNlciwgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBub3JtYWxpemVBdmF0YXIgfSBmcm9tICcuLi9hdmF0YXIuanMnCmltcG9ydCB7IHJ1biB9IGZyb20gJy4uL2RiLmpzJwppbXBvcnQgeyBCYWRSZXF1ZXN0RXJyb3IsIG9rLCByZWFkSnNvbiB9IGZyb20gJy4uL3Jlc3BvbnNlLmpzJwppbXBvcnQgeyBzeW5jQXBwUHJvZmlsZVRvQWRtaW4gfSBmcm9tICcuLi9zeW5jLWFjY291bnQuanMnCgpleHBvcnQgZnVuY3Rpb24gcmVnaXN0ZXJQcm9maWxlUm91dGVzKHJvdXRlcikgewogIHJvdXRlci5nZXQoJy9hcGkvcHJvZmlsZScsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgb2socmVzLCBwdWJsaWNVc2VyKGF3YWl0IHJlc29sdmVVc2VyKHJlcSkpKQogIH0pCgogIHJvdXRlci5wdXQoJy9hcGkvcHJvZmlsZScsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgY29uc3QgdXNlciA9IGF3YWl0IHJlc29sdmVVc2VyKHJlcSkKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCBuYW1lID0gYm9keS5uYW1lICE9PSB1bmRlZmluZWQgPyBTdHJpbmcoYm9keS5uYW1lKS50cmltKCkgOiB1c2VyLm5hbWUKICAgIGNvbnN0IGJpbyA9IGJvZHkuYmlvICE9PSB1bmRlZmluZWQgPyBTdHJpbmcoYm9keS5iaW8pLnRyaW0oKSA6IHVzZXIuYmlvCiAgICBjb25zdCBhdmF0YXIgPSBib2R5LmF2YXRhciAhPT0gdW5kZWZpbmVkID8gYXdhaXQgbm9ybWFsaXplQXZhdGFyKGJvZHkuYXZhdGFyKSA6IHVzZXIuYXZhdGFyCiAgICBpZiAoIW5hbWUpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign5pi156ew5LiN6IO95Li656m6JykKICAgIH0KICAgIGlmIChuYW1lLmxlbmd0aCA+IDI0KSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+aYteensOacgOWkmiAyNCDkuKrlrZcnKQogICAgfQogICAgaWYgKGJpby5sZW5ndGggPiA4MCkgewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfkuKrmgKfnrb7lkI3mnIDlpJogODAg5Liq5a2XJykKICAgIH0KICAgIGF3YWl0IHJ1bignVVBEQVRFIHVzZXJzIFNFVCBuYW1lID0gPywgYmlvID0gPywgYXZhdGFyID0gPyBXSEVSRSBpZCA9ID8nLCBuYW1lLCBiaW8sIGF2YXRhciwgdXNlci5pZCkKICAgIC8vIOWQjeS4i+aJgOacieWVhuWTgeeahOWNluWutuWQjei3n+maj+aYteensOabtOaWsO+8iHNlbGxlciDlv4XpobvkuI4gb3duZXJfaWQg5LiA6Ie077yJCiAgICBhd2FpdCBydW4oJ1VQREFURSBpdGVtcyBTRVQgc2VsbGVyID0gPyBXSEVSRSBvd25lcl9pZCA9ID8nLCBuYW1lLCB1c2VyLmlkKQogICAgLy8g5ZCM5q2l5aS05YOP5LiO5pi156ew5Yiw5ZCM6YKu566x55qE5ZCO5Y+w6LSm5Y+3CiAgICBhd2FpdCBzeW5jQXBwUHJvZmlsZVRvQWRtaW4odXNlci5lbWFpbCwgbmFtZSwgYXZhdGFyKQogICAgb2socmVzLCBwdWJsaWNVc2VyKHsgLi4udXNlciwgbmFtZSwgYmlvLCBhdmF0YXIgfSkpCiAgfSkKfQo=
+import { publicUser, resolveUser } from '../auth.js'
+import { normalizeAvatar } from '../avatar.js'
+import { run } from '../db.js'
+import { BadRequestError, ok, readJson } from '../response.js'
+import { syncAppProfileToAdmin } from '../sync-account.js'
+
+export function registerProfileRoutes(router) {
+  router.get('/api/profile', async (req, res) => {
+    ok(res, publicUser(await resolveUser(req)))
+  })
+
+  router.put('/api/profile', async (req, res) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    const name = body.name !== undefined ? String(body.name).trim() : user.name
+    const bio = body.bio !== undefined ? String(body.bio).trim() : user.bio
+    const avatar = body.avatar !== undefined ? await normalizeAvatar(body.avatar) : user.avatar
+    if (!name) {
+      throw new BadRequestError('昵称不能为空')
+    }
+    if (name.length > 24) {
+      throw new BadRequestError('昵称最多 24 个字')
+    }
+    if (bio.length > 80) {
+      throw new BadRequestError('个性签名最多 80 个字')
+    }
+    await run('UPDATE users SET name = ?, bio = ?, avatar = ? WHERE id = ?', name, bio, avatar, user.id)
+    // 名下所有商品的卖家名跟随昵称更新（seller 必须与 owner_id 一致）
+    await run('UPDATE items SET seller = ? WHERE owner_id = ?', name, user.id)
+    // 同步头像与昵称到同邮箱的后台账号
+    await syncAppProfileToAdmin(user.email, name, avatar)
+    ok(res, publicUser({ ...user, name, bio, avatar }))
+  })
+}

@@ -1,1 +1,31 @@
-LyoqCiAqIOWQjOatpeeuoeeQhuWQjuWPsCBSQkFDIOWIsOW9k+WJjeaVsOaNruW6k++8iFNRTGl0ZSAvIFN1cGFiYXNlIFBvc3RncmVz77yJ77yaCiAqIDEuIOmHjeW7uuS4juWwj+eoi+W6j+S4muWKoeWvuem9kOeahOiPnOWNleS4juinkuiJsuaOiOadg++8jOenu+mZpOaooeadv+iPnOWNlQogKiAyLiDlsIblsI/nqIvluo/nnJ/lrp7ms6jlhoznlKjmiLfvvIhPV05FUl9FTUFJTO+8ieiuvuS4uui2hee6p+euoeeQhuWRmO+8jOWvhueggeWQjOatpQogKiAzLiDmuIXnkIYgQGwtZmFtaWx5LmxvY2FsIOa8lOekuuWQjuWPsOi0puWPt++8iOS7heecn+WunuW6k+aJp+ihjO+8iQogKgogKiDnlKjms5XvvJpub2RlIC0tZW52LWZpbGUtaWYtZXhpc3RzPS5lbnYgc2NyaXB0cy9zeW5jLWFkbWluLmpzCiAqLwppbXBvcnQgeyBjbG9zZSwgZ2V0LCBydW4gfSBmcm9tICcuLi9zcmMvZGIuanMnCmltcG9ydCB7IGVuc3VyZU93bmVyQWRtaW4sIE9XTkVSX0VNQUlMLCBzeW5jQWRtaW5NZW51cyB9IGZyb20gJy4uL3NyYy9hZG1pbi9zZWVkLmpzJwoKY29uc3QgeyBtZW51SWRCeUtleSwgcm9sZUlkQnlLZXkgfSA9IGF3YWl0IHN5bmNBZG1pbk1lbnVzKCkKY29uc3Qgb3duZXIgPSBhd2FpdCBlbnN1cmVPd25lckFkbWluKCkKCmNvbnN0IGRlbW9Sb3dzID0gYXdhaXQgZ2V0KAogICJTRUxFQ1QgQ09VTlQoKikgQVMgY291bnQgRlJPTSBhZG1pbl91c2VycyBXSEVSRSBlbWFpbCBMSUtFICclQGwtZmFtaWx5LmxvY2FsJyIsCikKY29uc3QgZGVtb0NvdW50ID0gTnVtYmVyKGRlbW9Sb3dzPy5jb3VudCB8fCAwKQppZiAoZGVtb0NvdW50ID4gMCkgewogIGF3YWl0IHJ1bigiREVMRVRFIEZST00gYWRtaW5fdXNlcnMgV0hFUkUgZW1haWwgTElLRSAnJUBsLWZhbWlseS5sb2NhbCciKQp9Cgpjb25zdCBhZG1pbkNvdW50ID0gYXdhaXQgZ2V0KCdTRUxFQ1QgQ09VTlQoKikgQVMgY291bnQgRlJPTSBhZG1pbl91c2VycycpCmNvbnN0IG1lbnVDb3VudCA9IGF3YWl0IGdldCgnU0VMRUNUIENPVU5UKCopIEFTIGNvdW50IEZST00gYWRtaW5fbWVudXMnKQoKY29uc29sZS5sb2coJ+euoeeQhuWQjuWPsOWQjOatpeWujOaIkO+8micpCmNvbnNvbGUubG9nKGAgIOiPnOWNle+8miR7bWVudUlkQnlLZXkuc2l6ZX0g6aG577yM6KeS6Imy77yaJHtyb2xlSWRCeUtleS5zaXplfSDkuKpgKQpjb25zb2xlLmxvZyhgICDotoXnuqfnrqHnkIblkZjvvJoke293bmVyID8gYCR7b3duZXIudXNlcm5hbWV9ICgke293bmVyLmVtYWlsfSlgIDogJ+acquaJvuWIsCAnICsgT1dORVJfRU1BSUwgKyAnIOWvueW6lOeahOWwj+eoi+W6j+eUqOaItyd9YCkKY29uc29sZS5sb2coYCAg5bey5riF55CG5ryU56S65ZCO5Y+w6LSm5Y+377yaJHtkZW1vQ291bnR9IOS4qu+8jOW9k+WJjeWQjuWPsOi0puWPt+aAu+aVsO+8miR7YWRtaW5Db3VudD8uY291bnR9YCkKCmF3YWl0IGNsb3NlKCkK
+/**
+ * 同步管理后台 RBAC 到当前数据库（SQLite / Supabase Postgres）：
+ * 1. 重建与小程序业务对齐的菜单与角色授权，移除模板菜单
+ * 2. 将小程序真实注册用户（OWNER_EMAIL）设为超级管理员，密码同步
+ * 3. 清理 @l-family.local 演示后台账号（仅真实库执行）
+ *
+ * 用法：node --env-file-if-exists=.env scripts/sync-admin.js
+ */
+import { close, get, run } from '../src/db.js'
+import { ensureOwnerAdmin, OWNER_EMAIL, syncAdminMenus } from '../src/admin/seed.js'
+
+const { menuIdByKey, roleIdByKey } = await syncAdminMenus()
+const owner = await ensureOwnerAdmin()
+
+const demoRows = await get(
+  "SELECT COUNT(*) AS count FROM admin_users WHERE email LIKE '%@l-family.local'",
+)
+const demoCount = Number(demoRows?.count || 0)
+if (demoCount > 0) {
+  await run("DELETE FROM admin_users WHERE email LIKE '%@l-family.local'")
+}
+
+const adminCount = await get('SELECT COUNT(*) AS count FROM admin_users')
+const menuCount = await get('SELECT COUNT(*) AS count FROM admin_menus')
+
+console.log('管理后台同步完成：')
+console.log(`  菜单：${menuIdByKey.size} 项，角色：${roleIdByKey.size} 个`)
+console.log(`  超级管理员：${owner ? `${owner.username} (${owner.email})` : '未找到 ' + OWNER_EMAIL + ' 对应的小程序用户'}`)
+console.log(`  已清理演示后台账号：${demoCount} 个，当前后台账号总数：${adminCount?.count}`)
+
+await close()

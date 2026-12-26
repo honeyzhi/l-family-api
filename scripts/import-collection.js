@@ -1,1 +1,178 @@
-LyoqCiAqIOaKiuOAjOWbvueJhy/jgI3ph4zmlLbpm4bnmoTlm77niYflhajpg6jlr7zlhaXliY3nq6/lm77pibTvvJoKICogIDEuIOmAkuW9kuaJq+aPjyDlm77niYcv77yI5oyJ5oiQ5ZGY44CB5ZOB57G75YiG55uu5b2V77yJCiAqICAyLiDljrvph43jgIHljovnvKnliLAgNTYwcHgg5a6955qEIEpQRUfvvIzovpPlh7rliLAgZnJvbmRfZW5kL3NyYy9zdGF0aWMvaW1hZ2VzL2xmL2NvbGxlY3Rpb24vCiAqICAzLiDnlJ/miJDliY3nq6/nm67lvZUgZnJvbmRfZW5kL3NyYy9kYXRhL2NvbGxlY3Rpb24udHMKICogICAgIOWSjOWQjuerr+enjeWtkCBiYWNrX2VuZF9hcGkvc3JjL3NlZWQtY29sbGVjdGlvbi5qcwogKgogKiAgIG5vZGUgc2NyaXB0cy9pbXBvcnQtY29sbGVjdGlvbi5qcwogKi8KaW1wb3J0IHsgY3JlYXRlSGFzaCB9IGZyb20gJ25vZGU6Y3J5cHRvJwppbXBvcnQgeyBleGlzdHNTeW5jLCBta2RpclN5bmMsIHJlYWRkaXJTeW5jLCByZWFkRmlsZVN5bmMsIHJtU3luYywgc3RhdFN5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBkaXJuYW1lLCBleHRuYW1lLCBqb2luLCByZWxhdGl2ZSB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgc2hhcnAgZnJvbSAnc2hhcnAnCgpjb25zdCBfX2Rpcm5hbWUgPSBkaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSkKY29uc3QgQkFDS0VORF9ESVIgPSBqb2luKF9fZGlybmFtZSwgJy4uJykKY29uc3QgUkVQT19ESVIgPSBqb2luKEJBQ0tFTkRfRElSLCAnLi4nKQpjb25zdCBTT1VSQ0VfRElSID0gam9pbihSRVBPX0RJUiwgJ+WbvueJhycpCmNvbnN0IE9VVFBVVF9ESVIgPSBqb2luKFJFUE9fRElSLCAnZnJvbmRfZW5kJywgJ3NyYycsICdzdGF0aWMnLCAnaW1hZ2VzJywgJ2xmJywgJ2NvbGxlY3Rpb24nKQpjb25zdCBGUk9OVEVORF9DQVRBTE9HID0gam9pbihSRVBPX0RJUiwgJ2Zyb25kX2VuZCcsICdzcmMnLCAnZGF0YScsICdjb2xsZWN0aW9uLnRzJykKY29uc3QgQkFDS0VORF9DQVRBTE9HID0gam9pbihCQUNLRU5EX0RJUiwgJ3NyYycsICdzZWVkLWNvbGxlY3Rpb24uanMnKQoKY29uc3QgSU1BR0VfRVhUUyA9IG5ldyBTZXQoWycuanBnJywgJy5qcGVnJywgJy5wbmcnLCAnLndlYnAnXSkKY29uc3QgQ0FURUdPUklFUyA9IFsn5bCP5Y2hJywgJ+Wkp+eOi+aJhycsICflj5HlhYnniaknLCAn5bqU5o+05qOSJ10KCmNvbnN0IE1FTUJFUl9TTFVHUyA9IHsKICDltJTog5zmvog6ICdzY291cHMnLAogIOWwueWHgOaxiTogJ2plb25naGFuJywKICDmtKrnn6Xnp4A6ICdqb3NodWEnLAogIOaWh+S/iui+iTogJ2p1bicsCiAg5p2D6aG66I2jOiAnaG9zaGknLAogIOWFqOWchuS9kTogJ3dvbndvbycsCiAg5p2O55+l5YuLOiAnd29vemknLAogIOW+kOaYjua1qTogJ21pbmdoYW8nLAogIOmHkeePieWljjogJ21pbmd5dScsCiAg5p2O56GV54+JOiAnZGsnLAogIOWkq+iDnOWuvTogJ3NldW5na3dhbicsCiAg5bSU54Ca546HOiAndmVybm9uJywKICDmnY7ngb86ICdkaW5vJywKICDmqbnnqYY6ICdsdW11JywKICDlm6LkvZM6ICdncm91cCcsCn0KCmNvbnN0IENBVEVHT1JZX1NMVUdTID0gewogIOWwj+WNoTogJ2NhcmQnLAogIOWkp+eOi+aJhzogJ2ZhbicsCiAg5Y+R5YWJ54mpOiAnbGlnaHQnLAogIOW6lOaPtOajkjogJ2JvbmcnLAp9CgpmdW5jdGlvbiB3YWxrKGRpcikgewogIGNvbnN0IHJlc3VsdCA9IFtdCiAgZm9yIChjb25zdCBlbnRyeSBvZiByZWFkZGlyU3luYyhkaXIsIHsgd2l0aEZpbGVUeXBlczogdHJ1ZSB9KSkgewogICAgY29uc3QgZnVsbCA9IGpvaW4oZGlyLCBlbnRyeS5uYW1lKQogICAgaWYgKGVudHJ5LmlzRGlyZWN0b3J5KCkpIHsKICAgICAgcmVzdWx0LnB1c2goLi4ud2FsayhmdWxsKSkKICAgIH0KICAgIGVsc2UgaWYgKElNQUdFX0VYVFMuaGFzKGV4dG5hbWUoZW50cnkubmFtZSkudG9Mb3dlckNhc2UoKSkpIHsKICAgICAgcmVzdWx0LnB1c2goZnVsbCkKICAgIH0KICB9CiAgcmV0dXJuIHJlc3VsdAp9CgovKiog5LuO5paH5Lu25ZCN5riF55CG5Ye65bGV56S65ZCNICovCmZ1bmN0aW9uIGNsZWFuTmFtZShmaWxlbmFtZSkgewogIGxldCBuYW1lID0gZmlsZW5hbWUucmVwbGFjZSgvXC5bXi5dKyQvLCAnJykKICBuYW1lID0gbmFtZS5yZXBsYWNlKC9f5bCP57qi5LmmLiokL3UsICcnKQogIG5hbWUgPSBuYW1lLnJlcGxhY2UoL+Wwj+e6ouS5pi4qJC91LCAnJykKICBuYW1lID0gbmFtZS5yZXBsYWNlKC9fXGQrX1teX10qJC91LCAnJykKICBuYW1lID0gbmFtZS5yZXBsYWNlKC9fXGQrJC91LCAnJykKICBuYW1lID0gbmFtZS5yZXBsYWNlKC9ccypcKFxkK1wpXHMqJC91LCAnJykKICBuYW1lID0gbmFtZS5yZXBsYWNlKC9bXy1dKyQvdSwgJycpCiAgbmFtZSA9IG5hbWUucmVwbGFjZSgvXHMrL2csICcgJykudHJpbSgpCiAgcmV0dXJuIChuYW1lIHx8ICfmnKrlkb3lkI3mlLbol48nKS5zbGljZSgwLCA0MCkKfQoKZnVuY3Rpb24gcGFyc2VMb2NhdGlvbihyZWxQYXRoKSB7CiAgY29uc3QgcGFydHMgPSByZWxQYXRoLnNwbGl0KC9bXFwvXS8pCiAgY29uc3QgY2F0SW5kZXggPSBwYXJ0cy5maW5kSW5kZXgocGFydCA9PiBDQVRFR09SSUVTLmluY2x1ZGVzKHBhcnQpKQogIGNvbnN0IGNhdGVnb3J5ID0gY2F0SW5kZXggPj0gMCA/IHBhcnRzW2NhdEluZGV4XSA6ICflsI/ljaEnCgogIGxldCBtZW1iZXIgPSAn5Zui5L2TJwogIGlmIChwYXJ0c1swXSA9PT0gJ+apueephicpIHsKICAgIG1lbWJlciA9ICfmqbnnqYYnCiAgfQogIGVsc2UgaWYgKGNhdEluZGV4ID49IDApIHsKICAgIGNvbnN0IGNhbmRpZGF0ZSA9IHBhcnRzW2NhdEluZGV4ICsgMV0gfHwgJycKICAgIGNvbnN0IGlzRmlsZSA9IElNQUdFX0VYVFMuaGFzKGV4dG5hbWUoY2FuZGlkYXRlKS50b0xvd2VyQ2FzZSgpKQogICAgLy8g44CM5Zui5omH44CN5Lul5Y+K5bqU5o+05qOS55uu5b2V5LiL55qE5pWj5Zu+6YO95b2S5Li65Zui5L2TCiAgICBtZW1iZXIgPSAhaXNGaWxlICYmIE1FTUJFUl9TTFVHU1tjYW5kaWRhdGVdID8gY2FuZGlkYXRlIDogJ+WbouS9kycKICB9CiAgcmV0dXJuIHsgbWVtYmVyLCBjYXRlZ29yeSB9Cn0KCmFzeW5jIGZ1bmN0aW9uIG1haW4oKSB7CiAgaWYgKCFleGlzdHNTeW5jKFNPVVJDRV9ESVIpKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoYOWbvueJh+ebruW9leS4jeWtmOWcqO+8miR7U09VUkNFX0RJUn1gKQogIH0KCiAgcm1TeW5jKE9VVFBVVF9ESVIsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KQogIG1rZGlyU3luYyhPVVRQVVRfRElSLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogIG1rZGlyU3luYyhkaXJuYW1lKEZST05URU5EX0NBVEFMT0cpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQoKICBjb25zdCBmaWxlcyA9IHdhbGsoU09VUkNFX0RJUikuc29ydCgoYSwgYikgPT4gYS5sb2NhbGVDb21wYXJlKGIsICd6aC1IYW5zLUNOJykpCiAgY29uc3QgZW50cmllcyA9IFtdCiAgY29uc3Qgc2Vlbkhhc2hlcyA9IG5ldyBTZXQoKQogIGxldCBkdXBsaWNhdGVzID0gMAogIGxldCBmYWlsZWQgPSAwCiAgbGV0IG91dHB1dEJ5dGVzID0gMAoKICBmb3IgKGNvbnN0IHNvdXJjZSBvZiBmaWxlcykgewogICAgY29uc3QgcmVsUGF0aCA9IHJlbGF0aXZlKFNPVVJDRV9ESVIsIHNvdXJjZSkKICAgIHRyeSB7CiAgICAgIGNvbnN0IGhhc2ggPSBjcmVhdGVIYXNoKCdzaGExJykudXBkYXRlKHJlYWRGaWxlU3luYyhzb3VyY2UpKS5kaWdlc3QoJ2hleCcpCiAgICAgIGlmIChzZWVuSGFzaGVzLmhhcyhoYXNoKSkgewogICAgICAgIGR1cGxpY2F0ZXMgKz0gMQogICAgICAgIGNvbnRpbnVlCiAgICAgIH0KICAgICAgc2Vlbkhhc2hlcy5hZGQoaGFzaCkKCiAgICAgIGNvbnN0IHsgbWVtYmVyLCBjYXRlZ29yeSB9ID0gcGFyc2VMb2NhdGlvbihyZWxQYXRoKQogICAgICBjb25zdCBtZW1iZXJTbHVnID0gTUVNQkVSX1NMVUdTW21lbWJlcl0gfHwgJ2V0YycKICAgICAgY29uc3QgY2F0ZWdvcnlTbHVnID0gQ0FURUdPUllfU0xVR1NbY2F0ZWdvcnldIHx8ICdjYXJkJwogICAgICBjb25zdCBpbmRleCA9IGVudHJpZXMubGVuZ3RoICsgMQogICAgICBjb25zdCBmaWxlbmFtZSA9IGBjb2wtJHttZW1iZXJTbHVnfS0ke2NhdGVnb3J5U2x1Z30tJHtTdHJpbmcoaW5kZXgpLnBhZFN0YXJ0KDMsICcwJyl9LmpwZ2AKICAgICAgY29uc3QgdGFyZ2V0ID0gam9pbihPVVRQVVRfRElSLCBmaWxlbmFtZSkKCiAgICAgIGF3YWl0IHNoYXJwKHNvdXJjZSkKICAgICAgICAucm90YXRlKCkKICAgICAgICAucmVzaXplKHsgd2lkdGg6IDU2MCwgd2l0aG91dEVubGFyZ2VtZW50OiB0cnVlIH0pCiAgICAgICAgLmpwZWcoeyBxdWFsaXR5OiA3MiwgbW96anBlZzogdHJ1ZSB9KQogICAgICAgIC50b0ZpbGUodGFyZ2V0KQoKICAgICAgb3V0cHV0Qnl0ZXMgKz0gc3RhdFN5bmModGFyZ2V0KS5zaXplCiAgICAgIC8vIOiuqeWbvumJtOS/neeVmeOAjOaDs+aUtiAvIOacquaLpeacieOAjeeKtuaAge+8mui/m+W6puS4jeS8muWbuuWumuS4uiAxMDAlCiAgICAgIGNvbnN0IHN0YXRlID0gaW5kZXggJSAxMyA9PT0gMCA/ICdub25lJyA6IGluZGV4ICUgOSA9PT0gMCA/ICd3YW50ZWQnIDogJ293bmVkJwogICAgICBlbnRyaWVzLnB1c2goewogICAgICAgIGlkOiBgayR7U3RyaW5nKGluZGV4KS5wYWRTdGFydCgzLCAnMCcpfWAsCiAgICAgICAgbmFtZTogY2xlYW5OYW1lKGpvaW4ocmVsUGF0aCkuc3BsaXQoL1tcXC9dLykucG9wKCkgfHwgJycpLAogICAgICAgIG1lbWJlciwKICAgICAgICBhbGJ1bTogY2F0ZWdvcnksCiAgICAgICAgbWV0YTogYCR7Y2F0ZWdvcnl9IMK3IOaUtuiXj+WunuaLjWAsCiAgICAgICAgaW1nOiBgL3N0YXRpYy9pbWFnZXMvbGYvY29sbGVjdGlvbi8ke2ZpbGVuYW1lfWAsCiAgICAgICAgc3RhdGUsCiAgICAgIH0pCiAgICB9CiAgICBjYXRjaCAoZXJyb3IpIHsKICAgICAgZmFpbGVkICs9IDEKICAgICAgY29uc29sZS53YXJuKGBbc2tpcF0gJHtyZWxQYXRofTogJHtlcnJvci5tZXNzYWdlfWApCiAgICB9CiAgfQoKICBjb25zdCBmcm9udGVuZENvbnRlbnQgPSBgLy8g55SxIGJhY2tfZW5kX2FwaS9zY3JpcHRzL2ltcG9ydC1jb2xsZWN0aW9uLmpzIOiHquWKqOeUn+aIkO+8jOivt+WLv+aJi+aUuQovKiBlc2xpbnQtZGlzYWJsZSAqLwppbXBvcnQgdHlwZSB7IExmQXJjaGl2ZUNhcmQgfSBmcm9tICdAL3N0b3JlL2xmJwoKZXhwb3J0IGNvbnN0IENPTExFQ1RJT05fQ0FSRFM6IExmQXJjaGl2ZUNhcmRbXSA9ICR7SlNPTi5zdHJpbmdpZnkoZW50cmllcywgbnVsbCwgMil9CmAKICB3cml0ZUZpbGVTeW5jKEZST05URU5EX0NBVEFMT0csIGZyb250ZW5kQ29udGVudCwgJ3V0ZjgnKQoKICBjb25zdCBiYWNrZW5kQ29udGVudCA9IGAvLyDnlLEgc2NyaXB0cy9pbXBvcnQtY29sbGVjdGlvbi5qcyDoh6rliqjnlJ/miJDvvIzor7fli7/miYvmlLkKZXhwb3J0IGNvbnN0IENPTExFQ1RJT05fQ0FSRFMgPSAke0pTT04uc3RyaW5naWZ5KGVudHJpZXMsIG51bGwsIDIpfQpgCiAgd3JpdGVGaWxlU3luYyhCQUNLRU5EX0NBVEFMT0csIGJhY2tlbmRDb250ZW50LCAndXRmOCcpCgogIGNvbnNvbGUubG9nKGDmupDlm77niYfvvJoke2ZpbGVzLmxlbmd0aH0g5bygYCkKICBjb25zb2xlLmxvZyhg5Y676YeN5ZCO77yaJHtlbnRyaWVzLmxlbmd0aH0g5byg77yI6YeN5aSNICR7ZHVwbGljYXRlc33vvIzlpLHotKUgJHtmYWlsZWR977yJYCkKICBjb25zb2xlLmxvZyhg5Y6L57yp5ZCO5L2T56ev77yaJHsob3V0cHV0Qnl0ZXMgLyAxMDI0IC8gMTAyNCkudG9GaXhlZCgyKX0gTUJgKQogIGNvbnNvbGUubG9nKGDliY3nq6/nm67lvZXvvJoke0ZST05URU5EX0NBVEFMT0d9YCkKICBjb25zb2xlLmxvZyhg5ZCO56uv56eN5a2Q77yaJHtCQUNLRU5EX0NBVEFMT0d9YCkKfQoKbWFpbigpLmNhdGNoKChlcnJvcikgPT4gewogIGNvbnNvbGUuZXJyb3IoZXJyb3IpCiAgcHJvY2Vzcy5leGl0KDEpCn0pCg==
+/**
+ * 把「图片/」里收集的图片全部导入前端图鉴：
+ *  1. 递归扫描 图片/（按成员、品类分目录）
+ *  2. 去重、压缩到 560px 宽的 JPEG，输出到 frond_end/src/static/images/lf/collection/
+ *  3. 生成前端目录 frond_end/src/data/collection.ts
+ *     和后端种子 back_end_api/src/seed-collection.js
+ *
+ *   node scripts/import-collection.js
+ */
+import { createHash } from 'node:crypto'
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { dirname, extname, join, relative } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import sharp from 'sharp'
+
+const __dirname = dirname(fileURLToPath(import.meta.url))
+const BACKEND_DIR = join(__dirname, '..')
+const REPO_DIR = join(BACKEND_DIR, '..')
+const SOURCE_DIR = join(REPO_DIR, '图片')
+const OUTPUT_DIR = join(REPO_DIR, 'frond_end', 'src', 'static', 'images', 'lf', 'collection')
+const FRONTEND_CATALOG = join(REPO_DIR, 'frond_end', 'src', 'data', 'collection.ts')
+const BACKEND_CATALOG = join(BACKEND_DIR, 'src', 'seed-collection.js')
+
+const IMAGE_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp'])
+const CATEGORIES = ['小卡', '大王扇', '发光物', '应援棒']
+
+const MEMBER_SLUGS = {
+  崔胜澈: 'scoups',
+  尹净汉: 'jeonghan',
+  洪知秀: 'joshua',
+  文俊辉: 'jun',
+  权顺荣: 'hoshi',
+  全圆佑: 'wonwoo',
+  李知勋: 'woozi',
+  徐明浩: 'minghao',
+  金珉奎: 'mingyu',
+  李硕珉: 'dk',
+  夫胜宽: 'seungkwan',
+  崔瀚率: 'vernon',
+  李灿: 'dino',
+  橹穆: 'lumu',
+  团体: 'group',
+}
+
+const CATEGORY_SLUGS = {
+  小卡: 'card',
+  大王扇: 'fan',
+  发光物: 'light',
+  应援棒: 'bong',
+}
+
+function walk(dir) {
+  const result = []
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const full = join(dir, entry.name)
+    if (entry.isDirectory()) {
+      result.push(...walk(full))
+    }
+    else if (IMAGE_EXTS.has(extname(entry.name).toLowerCase())) {
+      result.push(full)
+    }
+  }
+  return result
+}
+
+/** 从文件名清理出展示名 */
+function cleanName(filename) {
+  let name = filename.replace(/\.[^.]+$/, '')
+  name = name.replace(/_小红书.*$/u, '')
+  name = name.replace(/小红书.*$/u, '')
+  name = name.replace(/_\d+_[^_]*$/u, '')
+  name = name.replace(/_\d+$/u, '')
+  name = name.replace(/\s*\(\d+\)\s*$/u, '')
+  name = name.replace(/[_-]+$/u, '')
+  name = name.replace(/\s+/g, ' ').trim()
+  return (name || '未命名收藏').slice(0, 40)
+}
+
+function parseLocation(relPath) {
+  const parts = relPath.split(/[\\/]/)
+  const catIndex = parts.findIndex(part => CATEGORIES.includes(part))
+  const category = catIndex >= 0 ? parts[catIndex] : '小卡'
+
+  let member = '团体'
+  if (parts[0] === '橹穆') {
+    member = '橹穆'
+  }
+  else if (catIndex >= 0) {
+    const candidate = parts[catIndex + 1] || ''
+    const isFile = IMAGE_EXTS.has(extname(candidate).toLowerCase())
+    // 「团扇」以及应援棒目录下的散图都归为团体
+    member = !isFile && MEMBER_SLUGS[candidate] ? candidate : '团体'
+  }
+  return { member, category }
+}
+
+async function main() {
+  if (!existsSync(SOURCE_DIR)) {
+    throw new Error(`图片目录不存在：${SOURCE_DIR}`)
+  }
+
+  rmSync(OUTPUT_DIR, { recursive: true, force: true })
+  mkdirSync(OUTPUT_DIR, { recursive: true })
+  mkdirSync(dirname(FRONTEND_CATALOG), { recursive: true })
+
+  const files = walk(SOURCE_DIR).sort((a, b) => a.localeCompare(b, 'zh-Hans-CN'))
+  const entries = []
+  const seenHashes = new Set()
+  let duplicates = 0
+  let failed = 0
+  let outputBytes = 0
+
+  for (const source of files) {
+    const relPath = relative(SOURCE_DIR, source)
+    try {
+      const hash = createHash('sha1').update(readFileSync(source)).digest('hex')
+      if (seenHashes.has(hash)) {
+        duplicates += 1
+        continue
+      }
+      seenHashes.add(hash)
+
+      const { member, category } = parseLocation(relPath)
+      const memberSlug = MEMBER_SLUGS[member] || 'etc'
+      const categorySlug = CATEGORY_SLUGS[category] || 'card'
+      const index = entries.length + 1
+      const filename = `col-${memberSlug}-${categorySlug}-${String(index).padStart(3, '0')}.jpg`
+      const target = join(OUTPUT_DIR, filename)
+
+      await sharp(source)
+        .rotate()
+        .resize({ width: 560, withoutEnlargement: true })
+        .jpeg({ quality: 72, mozjpeg: true })
+        .toFile(target)
+
+      outputBytes += statSync(target).size
+      // 让图鉴保留「想收 / 未拥有」状态：进度不会固定为 100%
+      const state = index % 13 === 0 ? 'none' : index % 9 === 0 ? 'wanted' : 'owned'
+      entries.push({
+        id: `k${String(index).padStart(3, '0')}`,
+        name: cleanName(join(relPath).split(/[\\/]/).pop() || ''),
+        member,
+        album: category,
+        meta: `${category} · 收藏实拍`,
+        img: `/static/images/lf/collection/${filename}`,
+        state,
+      })
+    }
+    catch (error) {
+      failed += 1
+      console.warn(`[skip] ${relPath}: ${error.message}`)
+    }
+  }
+
+  const frontendContent = `// 由 back_end_api/scripts/import-collection.js 自动生成，请勿手改
+/* eslint-disable */
+import type { LfArchiveCard } from '@/store/lf'
+
+export const COLLECTION_CARDS: LfArchiveCard[] = ${JSON.stringify(entries, null, 2)}
+`
+  writeFileSync(FRONTEND_CATALOG, frontendContent, 'utf8')
+
+  const backendContent = `// 由 scripts/import-collection.js 自动生成，请勿手改
+export const COLLECTION_CARDS = ${JSON.stringify(entries, null, 2)}
+`
+  writeFileSync(BACKEND_CATALOG, backendContent, 'utf8')
+
+  console.log(`源图片：${files.length} 张`)
+  console.log(`去重后：${entries.length} 张（重复 ${duplicates}，失败 ${failed}）`)
+  console.log(`压缩后体积：${(outputBytes / 1024 / 1024).toFixed(2)} MB`)
+  console.log(`前端目录：${FRONTEND_CATALOG}`)
+  console.log(`后端种子：${BACKEND_CATALOG}`)
+}
+
+main().catch((error) => {
+  console.error(error)
+  process.exit(1)
+})

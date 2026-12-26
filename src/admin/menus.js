@@ -1,1 +1,219 @@
-aW1wb3J0IHsgYWxsIH0gZnJvbSAnLi4vZGIuanMnCmltcG9ydCB7IGZvcm1hdERhdGVUaW1lIH0gZnJvbSAnLi9zZWN1cml0eS5qcycKCmV4cG9ydCBmdW5jdGlvbiB0b0Jvb2wodmFsdWUpIHsKICByZXR1cm4gTnVtYmVyKHZhbHVlKSA9PT0gMSB8fCB2YWx1ZSA9PT0gdHJ1ZQp9CgpmdW5jdGlvbiBzb3J0Um93cyhyb3dzKSB7CiAgcmV0dXJuIFsuLi5yb3dzXS5zb3J0KChhLCBiKSA9PiBOdW1iZXIoYS5zb3J0KSAtIE51bWJlcihiLnNvcnQpIHx8IE51bWJlcihhLmlkKSAtIE51bWJlcihiLmlkKSkKfQoKLyoqIOivu+WPluWFqOmDqOiPnOWNlS/mjInpkq7vvIjlkKvnpoHnlKjvvInvvIzmjIkgc29ydOOAgWlkIOaOkuW6jyAqLwpleHBvcnQgZnVuY3Rpb24gbGlzdEFsbE1lbnVzKCkgewogIHJldHVybiBhbGwoJ1NFTEVDVCAqIEZST00gYWRtaW5fbWVudXMgT1JERVIgQlkgc29ydCBBU0MsIGlkIEFTQycpCn0KCi8qKgogKiDnlJ/miJDliY3nq6/ot6/nlLHkvb/nlKjnmoToj5zljZXmoJHvvIjlj6rljIXlkKsgZGlyIC8gbWVude+8jOaMiemSruaMguWcqOaJgOWxnumhtemdoueahCBtZXRhLmF1dGhMaXN077yJ44CCCiAqIC0g55uu5b2V6IqC54K55bimIGNoaWxkcmVu77yb6aG16Z2i6IqC54K55LiN5bimIGNoaWxkcmVuIOWtl+autQogKiAtIOayoeacieS7u+S9leWPr+ingeWtkOiKgueCueeahOebruW9leS8muiiq+enu+mZpAogKi8KZXhwb3J0IGZ1bmN0aW9uIGJ1aWxkVXNlck1lbnVUcmVlKHJvd3MpIHsKICBjb25zdCBzb3J0ZWQgPSBzb3J0Um93cyhyb3dzKQogIGNvbnN0IG5vZGVzID0gbmV3IE1hcCgpCgogIGZvciAoY29uc3Qgcm93IG9mIHNvcnRlZCkgewogICAgaWYgKHJvdy50eXBlID09PSAnYnV0dG9uJykgewogICAgICBjb250aW51ZQogICAgfQogICAgY29uc3QgbWV0YSA9IHsKICAgICAgdGl0bGU6IHJvdy50aXRsZSwKICAgICAgaWNvbjogcm93Lmljb24gfHwgJycsCiAgICAgIGtlZXBBbGl2ZTogdG9Cb29sKHJvdy5rZWVwX2FsaXZlKSwKICAgICAgaXNIaWRlOiB0b0Jvb2wocm93LmlzX2hpZGUpLAogICAgICBpc0hpZGVUYWI6IHRvQm9vbChyb3cuaXNfaGlkZV90YWIpLAogICAgICBmaXhlZFRhYjogdG9Cb29sKHJvdy5maXhlZF90YWIpLAogICAgfQogICAgaWYgKHJvdy5saW5rKSB7CiAgICAgIG1ldGEubGluayA9IHJvdy5saW5rCiAgICB9CiAgICBub2Rlcy5zZXQoTnVtYmVyKHJvdy5pZCksIHsKICAgICAgaWQ6IE51bWJlcihyb3cuaWQpLAogICAgICBuYW1lOiByb3cubmFtZSwKICAgICAgcGF0aDogcm93LnBhdGgsCiAgICAgIGNvbXBvbmVudDogcm93LmNvbXBvbmVudCwKICAgICAgbWV0YSwKICAgIH0pCiAgfQoKICBmb3IgKGNvbnN0IHJvdyBvZiBzb3J0ZWQpIHsKICAgIGlmIChyb3cudHlwZSAhPT0gJ2J1dHRvbicpIHsKICAgICAgY29udGludWUKICAgIH0KICAgIGNvbnN0IHBhcmVudCA9IG5vZGVzLmdldChOdW1iZXIocm93LnBhcmVudF9pZCkpCiAgICBpZiAoIXBhcmVudCkgewogICAgICBjb250aW51ZQogICAgfQogICAgaWYgKCFwYXJlbnQubWV0YS5hdXRoTGlzdCkgewogICAgICBwYXJlbnQubWV0YS5hdXRoTGlzdCA9IFtdCiAgICB9CiAgICBwYXJlbnQubWV0YS5hdXRoTGlzdC5wdXNoKHsKICAgICAgaWQ6IE51bWJlcihyb3cuaWQpLAogICAgICB0aXRsZTogcm93LnRpdGxlLAogICAgICBhdXRoTWFyazogcm93LmF1dGhfbWFyaywKICAgIH0pCiAgfQoKICBjb25zdCByb290cyA9IFtdCiAgZm9yIChjb25zdCByb3cgb2Ygc29ydGVkKSB7CiAgICBpZiAocm93LnR5cGUgPT09ICdidXR0b24nKSB7CiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICBjb25zdCBub2RlID0gbm9kZXMuZ2V0KE51bWJlcihyb3cuaWQpKQogICAgY29uc3QgcGFyZW50ID0gcm93LnBhcmVudF9pZCA/IG5vZGVzLmdldChOdW1iZXIocm93LnBhcmVudF9pZCkpIDogbnVsbAogICAgaWYgKHBhcmVudCAmJiBwYXJlbnQgIT09IG5vZGUpIHsKICAgICAgaWYgKCFwYXJlbnQuY2hpbGRyZW4pIHsKICAgICAgICBwYXJlbnQuY2hpbGRyZW4gPSBbXQogICAgICB9CiAgICAgIHBhcmVudC5jaGlsZHJlbi5wdXNoKG5vZGUpCiAgICB9CiAgICBlbHNlIHsKICAgICAgcm9vdHMucHVzaChub2RlKQogICAgfQogIH0KCiAgY29uc3QgcHJ1bmUgPSBsaXN0ID0+IGxpc3QuZmlsdGVyKChub2RlKSA9PiB7CiAgICBpZiAobm9kZS5jaGlsZHJlbikgewogICAgICBub2RlLmNoaWxkcmVuID0gcHJ1bmUobm9kZS5jaGlsZHJlbikKICAgICAgaWYgKG5vZGUuY2hpbGRyZW4ubGVuZ3RoID09PSAwKSB7CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgIH0KICAgIH0KICAgIHJldHVybiB0cnVlCiAgfSkKCiAgcmV0dXJuIHBydW5lKHJvb3RzKQp9CgovKioKICog55Sf5oiQ6I+c5Y2V566h55CGIC8g6KeS6Imy5o6I5p2D5L2/55So55qE5a6M5pW05qCR77yI5ZCr56aB55So6aG55LiO5oyJ6ZKu77yJ44CCCiAqIOaMiemSruS9nOS4uuaJgOWxnumhtemdoueahOWtkOiKgueCueWHuueOsO+8jOWQjOaXtuaxh+aAu+WIsOeItuiKgueCueeahCBtZXRhLmF1dGhMaXN044CCCiAqLwpleHBvcnQgZnVuY3Rpb24gYnVpbGRGdWxsTWVudVRyZWUocm93cykgewogIGNvbnN0IHNvcnRlZCA9IHNvcnRSb3dzKHJvd3MpCiAgY29uc3Qgbm9kZXMgPSBuZXcgTWFwKCkKCiAgZm9yIChjb25zdCByb3cgb2Ygc29ydGVkKSB7CiAgICBjb25zdCBtZXRhID0gewogICAgICB0aXRsZTogcm93LnRpdGxlLAogICAgICBpY29uOiByb3cuaWNvbiB8fCAnJywKICAgICAga2VlcEFsaXZlOiB0b0Jvb2wocm93LmtlZXBfYWxpdmUpLAogICAgICBpc0hpZGU6IHRvQm9vbChyb3cuaXNfaGlkZSksCiAgICAgIGlzSGlkZVRhYjogdG9Cb29sKHJvdy5pc19oaWRlX3RhYiksCiAgICAgIGZpeGVkVGFiOiB0b0Jvb2wocm93LmZpeGVkX3RhYiksCiAgICAgIGVuYWJsZWQ6IHRvQm9vbChyb3cuZW5hYmxlZCksCiAgICAgIHNvcnQ6IE51bWJlcihyb3cuc29ydCksCiAgICB9CiAgICBpZiAocm93LmxpbmspIHsKICAgICAgbWV0YS5saW5rID0gcm93LmxpbmsKICAgIH0KICAgIGlmIChyb3cudHlwZSA9PT0gJ2J1dHRvbicpIHsKICAgICAgbWV0YS5hdXRoTWFyayA9IHJvdy5hdXRoX21hcmsKICAgIH0KICAgIG5vZGVzLnNldChOdW1iZXIocm93LmlkKSwgewogICAgICBpZDogTnVtYmVyKHJvdy5pZCksCiAgICAgIHBhcmVudElkOiByb3cucGFyZW50X2lkID8gTnVtYmVyKHJvdy5wYXJlbnRfaWQpIDogbnVsbCwKICAgICAgdHlwZTogcm93LnR5cGUsCiAgICAgIG5hbWU6IHJvdy5uYW1lLAogICAgICBwYXRoOiByb3cucGF0aCwKICAgICAgY29tcG9uZW50OiByb3cuY29tcG9uZW50LAogICAgICBtZXRhLAogICAgICBjcmVhdGVUaW1lOiBmb3JtYXREYXRlVGltZShyb3cuY3JlYXRlZF9hdCksCiAgICAgIHVwZGF0ZVRpbWU6IGZvcm1hdERhdGVUaW1lKHJvdy51cGRhdGVkX2F0KSwKICAgIH0pCiAgfQoKICBmb3IgKGNvbnN0IHJvdyBvZiBzb3J0ZWQpIHsKICAgIGlmIChyb3cudHlwZSAhPT0gJ2J1dHRvbicpIHsKICAgICAgY29udGludWUKICAgIH0KICAgIGNvbnN0IHBhcmVudCA9IG5vZGVzLmdldChOdW1iZXIocm93LnBhcmVudF9pZCkpCiAgICBpZiAoIXBhcmVudCkgewogICAgICBjb250aW51ZQogICAgfQogICAgaWYgKCFwYXJlbnQubWV0YS5hdXRoTGlzdCkgewogICAgICBwYXJlbnQubWV0YS5hdXRoTGlzdCA9IFtdCiAgICB9CiAgICBwYXJlbnQubWV0YS5hdXRoTGlzdC5wdXNoKHsKICAgICAgaWQ6IE51bWJlcihyb3cuaWQpLAogICAgICB0aXRsZTogcm93LnRpdGxlLAogICAgICBhdXRoTWFyazogcm93LmF1dGhfbWFyaywKICAgICAgZW5hYmxlZDogdG9Cb29sKHJvdy5lbmFibGVkKSwKICAgICAgc29ydDogTnVtYmVyKHJvdy5zb3J0KSwKICAgIH0pCiAgfQoKICBjb25zdCByb290cyA9IFtdCiAgZm9yIChjb25zdCByb3cgb2Ygc29ydGVkKSB7CiAgICBjb25zdCBub2RlID0gbm9kZXMuZ2V0KE51bWJlcihyb3cuaWQpKQogICAgY29uc3QgcGFyZW50ID0gcm93LnBhcmVudF9pZCA/IG5vZGVzLmdldChOdW1iZXIocm93LnBhcmVudF9pZCkpIDogbnVsbAogICAgaWYgKHBhcmVudCAmJiBwYXJlbnQgIT09IG5vZGUpIHsKICAgICAgaWYgKCFwYXJlbnQuY2hpbGRyZW4pIHsKICAgICAgICBwYXJlbnQuY2hpbGRyZW4gPSBbXQogICAgICB9CiAgICAgIHBhcmVudC5jaGlsZHJlbi5wdXNoKG5vZGUpCiAgICB9CiAgICBlbHNlIHsKICAgICAgcm9vdHMucHVzaChub2RlKQogICAgfQogIH0KCiAgcmV0dXJuIHJvb3RzCn0KCi8qKiDov5Tlm57oioLngrnoh6rouqvlj4rlhbblhajpg6jlkI7ku6MgaWTvvIjmlbDlrZfmlbDnu4TvvIkgKi8KZXhwb3J0IGZ1bmN0aW9uIGNvbGxlY3RTdWJ0cmVlSWRzKHJvd3MsIGlkKSB7CiAgY29uc3QgdGFyZ2V0SWQgPSBOdW1iZXIoaWQpCiAgY29uc3QgY2hpbGRyZW5CeVBhcmVudCA9IG5ldyBNYXAoKQogIGZvciAoY29uc3Qgcm93IG9mIHJvd3MpIHsKICAgIGNvbnN0IHBhcmVudElkID0gcm93LnBhcmVudF9pZCA9PT0gbnVsbCB8fCByb3cucGFyZW50X2lkID09PSB1bmRlZmluZWQgPyBudWxsIDogTnVtYmVyKHJvdy5wYXJlbnRfaWQpCiAgICBpZiAocGFyZW50SWQgPT09IG51bGwpIHsKICAgICAgY29udGludWUKICAgIH0KICAgIGlmICghY2hpbGRyZW5CeVBhcmVudC5oYXMocGFyZW50SWQpKSB7CiAgICAgIGNoaWxkcmVuQnlQYXJlbnQuc2V0KHBhcmVudElkLCBbXSkKICAgIH0KICAgIGNoaWxkcmVuQnlQYXJlbnQuZ2V0KHBhcmVudElkKS5wdXNoKE51bWJlcihyb3cuaWQpKQogIH0KCiAgY29uc3QgcmVzdWx0ID0gW10KICBjb25zdCBzdGFjayA9IFt0YXJnZXRJZF0KICBjb25zdCBzZWVuID0gbmV3IFNldCgpCiAgd2hpbGUgKHN0YWNrLmxlbmd0aCA+IDApIHsKICAgIGNvbnN0IGN1cnJlbnQgPSBzdGFjay5wb3AoKQogICAgaWYgKHNlZW4uaGFzKGN1cnJlbnQpKSB7CiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICBzZWVuLmFkZChjdXJyZW50KQogICAgcmVzdWx0LnB1c2goY3VycmVudCkKICAgIGZvciAoY29uc3QgY2hpbGRJZCBvZiBjaGlsZHJlbkJ5UGFyZW50LmdldChjdXJyZW50KSB8fCBbXSkgewogICAgICBzdGFjay5wdXNoKGNoaWxkSWQpCiAgICB9CiAgfQogIHJldHVybiByZXN1bHQKfQoKLyoqIOi/lOWbnuiKgueCueeahOaJgOacieelluWFiCBpZO+8iOS4jeWQq+iHqui6q++8jOS7jueItuWIsOague+8iSAqLwpleHBvcnQgZnVuY3Rpb24gY29sbGVjdEFuY2VzdG9ySWRzKHJvd3MsIGlkKSB7CiAgY29uc3QgcGFyZW50QnlJZCA9IG5ldyBNYXAocm93cy5tYXAocm93ID0+IFtOdW1iZXIocm93LmlkKSwgcm93LnBhcmVudF9pZCA9PT0gbnVsbCB8fCByb3cucGFyZW50X2lkID09PSB1bmRlZmluZWQgPyBudWxsIDogTnVtYmVyKHJvdy5wYXJlbnRfaWQpXSkpCiAgY29uc3QgcmVzdWx0ID0gW10KICBjb25zdCBzZWVuID0gbmV3IFNldChbTnVtYmVyKGlkKV0pCiAgbGV0IGN1cnJlbnQgPSBwYXJlbnRCeUlkLmdldChOdW1iZXIoaWQpKQogIHdoaWxlIChjdXJyZW50ICE9PSBudWxsICYmIGN1cnJlbnQgIT09IHVuZGVmaW5lZCAmJiAhc2Vlbi5oYXMoY3VycmVudCkpIHsKICAgIHNlZW4uYWRkKGN1cnJlbnQpCiAgICByZXN1bHQucHVzaChjdXJyZW50KQogICAgY3VycmVudCA9IHBhcmVudEJ5SWQuZ2V0KGN1cnJlbnQpCiAgfQogIHJldHVybiByZXN1bHQKfQo=
+import { all } from '../db.js'
+import { formatDateTime } from './security.js'
+
+export function toBool(value) {
+  return Number(value) === 1 || value === true
+}
+
+function sortRows(rows) {
+  return [...rows].sort((a, b) => Number(a.sort) - Number(b.sort) || Number(a.id) - Number(b.id))
+}
+
+/** 读取全部菜单/按钮（含禁用），按 sort、id 排序 */
+export function listAllMenus() {
+  return all('SELECT * FROM admin_menus ORDER BY sort ASC, id ASC')
+}
+
+/**
+ * 生成前端路由使用的菜单树（只包含 dir / menu，按钮挂在所属页面的 meta.authList）。
+ * - 目录节点带 children；页面节点不带 children 字段
+ * - 没有任何可见子节点的目录会被移除
+ */
+export function buildUserMenuTree(rows) {
+  const sorted = sortRows(rows)
+  const nodes = new Map()
+
+  for (const row of sorted) {
+    if (row.type === 'button') {
+      continue
+    }
+    const meta = {
+      title: row.title,
+      icon: row.icon || '',
+      keepAlive: toBool(row.keep_alive),
+      isHide: toBool(row.is_hide),
+      isHideTab: toBool(row.is_hide_tab),
+      fixedTab: toBool(row.fixed_tab),
+    }
+    if (row.link) {
+      meta.link = row.link
+    }
+    nodes.set(Number(row.id), {
+      id: Number(row.id),
+      name: row.name,
+      path: row.path,
+      component: row.component,
+      meta,
+    })
+  }
+
+  for (const row of sorted) {
+    if (row.type !== 'button') {
+      continue
+    }
+    const parent = nodes.get(Number(row.parent_id))
+    if (!parent) {
+      continue
+    }
+    if (!parent.meta.authList) {
+      parent.meta.authList = []
+    }
+    parent.meta.authList.push({
+      id: Number(row.id),
+      title: row.title,
+      authMark: row.auth_mark,
+    })
+  }
+
+  const roots = []
+  for (const row of sorted) {
+    if (row.type === 'button') {
+      continue
+    }
+    const node = nodes.get(Number(row.id))
+    const parent = row.parent_id ? nodes.get(Number(row.parent_id)) : null
+    if (parent && parent !== node) {
+      if (!parent.children) {
+        parent.children = []
+      }
+      parent.children.push(node)
+    }
+    else {
+      roots.push(node)
+    }
+  }
+
+  const prune = list => list.filter((node) => {
+    if (node.children) {
+      node.children = prune(node.children)
+      if (node.children.length === 0) {
+        return false
+      }
+    }
+    return true
+  })
+
+  return prune(roots)
+}
+
+/**
+ * 生成菜单管理 / 角色授权使用的完整树（含禁用项与按钮）。
+ * 按钮作为所属页面的子节点出现，同时汇总到父节点的 meta.authList。
+ */
+export function buildFullMenuTree(rows) {
+  const sorted = sortRows(rows)
+  const nodes = new Map()
+
+  for (const row of sorted) {
+    const meta = {
+      title: row.title,
+      icon: row.icon || '',
+      keepAlive: toBool(row.keep_alive),
+      isHide: toBool(row.is_hide),
+      isHideTab: toBool(row.is_hide_tab),
+      fixedTab: toBool(row.fixed_tab),
+      enabled: toBool(row.enabled),
+      sort: Number(row.sort),
+    }
+    if (row.link) {
+      meta.link = row.link
+    }
+    if (row.type === 'button') {
+      meta.authMark = row.auth_mark
+    }
+    nodes.set(Number(row.id), {
+      id: Number(row.id),
+      parentId: row.parent_id ? Number(row.parent_id) : null,
+      type: row.type,
+      name: row.name,
+      path: row.path,
+      component: row.component,
+      meta,
+      createTime: formatDateTime(row.created_at),
+      updateTime: formatDateTime(row.updated_at),
+    })
+  }
+
+  for (const row of sorted) {
+    if (row.type !== 'button') {
+      continue
+    }
+    const parent = nodes.get(Number(row.parent_id))
+    if (!parent) {
+      continue
+    }
+    if (!parent.meta.authList) {
+      parent.meta.authList = []
+    }
+    parent.meta.authList.push({
+      id: Number(row.id),
+      title: row.title,
+      authMark: row.auth_mark,
+      enabled: toBool(row.enabled),
+      sort: Number(row.sort),
+    })
+  }
+
+  const roots = []
+  for (const row of sorted) {
+    const node = nodes.get(Number(row.id))
+    const parent = row.parent_id ? nodes.get(Number(row.parent_id)) : null
+    if (parent && parent !== node) {
+      if (!parent.children) {
+        parent.children = []
+      }
+      parent.children.push(node)
+    }
+    else {
+      roots.push(node)
+    }
+  }
+
+  return roots
+}
+
+/** 返回节点自身及其全部后代 id（数字数组） */
+export function collectSubtreeIds(rows, id) {
+  const targetId = Number(id)
+  const childrenByParent = new Map()
+  for (const row of rows) {
+    const parentId = row.parent_id === null || row.parent_id === undefined ? null : Number(row.parent_id)
+    if (parentId === null) {
+      continue
+    }
+    if (!childrenByParent.has(parentId)) {
+      childrenByParent.set(parentId, [])
+    }
+    childrenByParent.get(parentId).push(Number(row.id))
+  }
+
+  const result = []
+  const stack = [targetId]
+  const seen = new Set()
+  while (stack.length > 0) {
+    const current = stack.pop()
+    if (seen.has(current)) {
+      continue
+    }
+    seen.add(current)
+    result.push(current)
+    for (const childId of childrenByParent.get(current) || []) {
+      stack.push(childId)
+    }
+  }
+  return result
+}
+
+/** 返回节点的所有祖先 id（不含自身，从父到根） */
+export function collectAncestorIds(rows, id) {
+  const parentById = new Map(rows.map(row => [Number(row.id), row.parent_id === null || row.parent_id === undefined ? null : Number(row.parent_id)]))
+  const result = []
+  const seen = new Set([Number(id)])
+  let current = parentById.get(Number(id))
+  while (current !== null && current !== undefined && !seen.has(current)) {
+    seen.add(current)
+    result.push(current)
+    current = parentById.get(current)
+  }
+  return result
+}

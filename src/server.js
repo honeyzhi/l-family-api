@@ -1,1 +1,105 @@
-aW1wb3J0IHsgY3JlYXRlU2VydmVyIH0gZnJvbSAnbm9kZTpodHRwJwppbXBvcnQgeyBjbG9zZSwgZGlhbGVjdCB9IGZyb20gJy4vZGIuanMnCmltcG9ydCB7IENPUlNfSEVBREVSUywgZmFpbCB9IGZyb20gJy4vcmVzcG9uc2UuanMnCmltcG9ydCB7IG5vcm1hbGl6ZUl0ZW1TZWxsZXJzIH0gZnJvbSAnLi9ub3JtYWxpemUtc2VsbGVycy5qcycKaW1wb3J0IHsgY3JlYXRlUm91dGVyIH0gZnJvbSAnLi9yb3V0ZXIuanMnCmltcG9ydCB7IHNlZWRJZkVtcHR5IH0gZnJvbSAnLi9zZWVkLmpzJwppbXBvcnQgeyByZWdpc3RlckFkbWluQXV0aFJvdXRlcyB9IGZyb20gJy4vcm91dGVzL2FkbWluLWF1dGguanMnCmltcG9ydCB7IHJlZ2lzdGVyQWRtaW5CdXNpbmVzc1JvdXRlcyB9IGZyb20gJy4vcm91dGVzL2FkbWluLWJ1c2luZXNzLmpzJwppbXBvcnQgeyByZWdpc3RlckFkbWluTWVudVJvdXRlcyB9IGZyb20gJy4vcm91dGVzL2FkbWluLW1lbnVzLmpzJwppbXBvcnQgeyByZWdpc3RlckFkbWluUm9sZVJvdXRlcyB9IGZyb20gJy4vcm91dGVzL2FkbWluLXJvbGVzLmpzJwppbXBvcnQgeyByZWdpc3RlckFkbWluVXNlclJvdXRlcyB9IGZyb20gJy4vcm91dGVzL2FkbWluLXVzZXJzLmpzJwppbXBvcnQgeyByZWdpc3RlckFkZHJlc3NSb3V0ZXMgfSBmcm9tICcuL3JvdXRlcy9hZGRyZXNzZXMuanMnCmltcG9ydCB7IHJlZ2lzdGVyQXJjaGl2ZVJvdXRlcyB9IGZyb20gJy4vcm91dGVzL2FyY2hpdmUuanMnCmltcG9ydCB7IHJlZ2lzdGVyQXV0aFJvdXRlcyB9IGZyb20gJy4vcm91dGVzL2F1dGguanMnCmltcG9ydCB7IHJlZ2lzdGVyQm9vdHN0cmFwUm91dGUgfSBmcm9tICcuL3JvdXRlcy9ib290c3RyYXAuanMnCmltcG9ydCB7IHJlZ2lzdGVyQ2F0ZWdvcnlSb3V0ZXMgfSBmcm9tICcuL3JvdXRlcy9jYXRlZ29yaWVzLmpzJwppbXBvcnQgeyByZWdpc3RlckNoYXRSb3V0ZXMgfSBmcm9tICcuL3JvdXRlcy9jaGF0cy5qcycKaW1wb3J0IHsgcmVnaXN0ZXJJdGVtUm91dGVzIH0gZnJvbSAnLi9yb3V0ZXMvaXRlbXMuanMnCmltcG9ydCB7IHJlZ2lzdGVyT3JkZXJSb3V0ZXMgfSBmcm9tICcuL3JvdXRlcy9vcmRlcnMuanMnCmltcG9ydCB7IHJlZ2lzdGVyUG9zdFJvdXRlcyB9IGZyb20gJy4vcm91dGVzL3Bvc3RzLmpzJwppbXBvcnQgeyByZWdpc3RlclByb2ZpbGVSb3V0ZXMgfSBmcm9tICcuL3JvdXRlcy9wcm9maWxlLmpzJwppbXBvcnQgeyByZWdpc3RlclJlcG9ydFJvdXRlcyB9IGZyb20gJy4vcm91dGVzL3JlcG9ydHMuanMnCmltcG9ydCB7IHJlZ2lzdGVyUmV2aWV3Um91dGVzIH0gZnJvbSAnLi9yb3V0ZXMvcmV2aWV3cy5qcycKaW1wb3J0IHsgcmVnaXN0ZXJTZWFyY2hSb3V0ZXMgfSBmcm9tICcuL3JvdXRlcy9zZWFyY2guanMnCmltcG9ydCB7IHJlZ2lzdGVyVXBsb2FkUm91dGVzIH0gZnJvbSAnLi9yb3V0ZXMvdXBsb2FkLmpzJwppbXBvcnQgeyByZWdpc3RlclVzZXJSb3V0ZXMgfSBmcm9tICcuL3JvdXRlcy91c2Vycy5qcycKCi8vIOmmluasoeWQr+WKqOiHquWKqOW7uuihqCArIOWGmeWFpeWIneWni+aVsOaNru+8iFBvc3RncmVzIOaooeW8j+WPquihpeaVsOaNru+8jOS4jeW7uuihqO+8iQphd2FpdCBzZWVkSWZFbXB0eSgpCi8vIOS/ruato+WOhuWPsua8lOekuuaVsOaNrumHjOaui+eVmeeahOiZmuaLn+WNluWutuWQje+8jOS/neivgSBzZWxsZXIg5LiOIG93bmVyX2lkIOS4gOiHtAphd2FpdCBub3JtYWxpemVJdGVtU2VsbGVycygpCgpjb25zdCByb3V0ZXIgPSBjcmVhdGVSb3V0ZXIoKQoKcm91dGVyLmdldCgnL2FwaS9oZWFsdGgnLCAocmVxLCByZXMpID0+IHsKICByZXMud3JpdGVIZWFkKDIwMCwgeyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLTgnLCAuLi5DT1JTX0hFQURFUlMgfSkKICByZXMuZW5kKEpTT04uc3RyaW5naWZ5KHsgY29kZTogMjAwLCBtc2c6ICdvaycsIGRhdGE6IHsgc3RhdHVzOiAnb2snLCBkYjogZGlhbGVjdCwgdGltZTogbmV3IERhdGUoKS50b0lTT1N0cmluZygpIH0gfSkpCn0pCgpyZWdpc3RlckF1dGhSb3V0ZXMocm91dGVyKQpyZWdpc3RlckJvb3RzdHJhcFJvdXRlKHJvdXRlcikKcmVnaXN0ZXJQcm9maWxlUm91dGVzKHJvdXRlcikKcmVnaXN0ZXJVc2VyUm91dGVzKHJvdXRlcikKcmVnaXN0ZXJJdGVtUm91dGVzKHJvdXRlcikKcmVnaXN0ZXJDYXRlZ29yeVJvdXRlcyhyb3V0ZXIpCnJlZ2lzdGVyQXJjaGl2ZVJvdXRlcyhyb3V0ZXIpCnJlZ2lzdGVyT3JkZXJSb3V0ZXMocm91dGVyKQpyZWdpc3RlckFkZHJlc3NSb3V0ZXMocm91dGVyKQpyZWdpc3RlckNoYXRSb3V0ZXMocm91dGVyKQpyZWdpc3RlclNlYXJjaFJvdXRlcyhyb3V0ZXIpCnJlZ2lzdGVyUG9zdFJvdXRlcyhyb3V0ZXIpCnJlZ2lzdGVyUmV2aWV3Um91dGVzKHJvdXRlcikKcmVnaXN0ZXJSZXBvcnRSb3V0ZXMocm91dGVyKQpyZWdpc3RlclVwbG9hZFJvdXRlcyhyb3V0ZXIpCgovLyDnrqHnkIblkI7lj7DvvIhBcnQgRGVzaWduIFByb++8iVJCQUMg5o6l5Y+jCnJlZ2lzdGVyQWRtaW5BdXRoUm91dGVzKHJvdXRlcikKcmVnaXN0ZXJBZG1pblVzZXJSb3V0ZXMocm91dGVyKQpyZWdpc3RlckFkbWluUm9sZVJvdXRlcyhyb3V0ZXIpCnJlZ2lzdGVyQWRtaW5NZW51Um91dGVzKHJvdXRlcikKcmVnaXN0ZXJBZG1pbkJ1c2luZXNzUm91dGVzKHJvdXRlcikKCmNvbnN0IHNlcnZlciA9IGNyZWF0ZVNlcnZlcihhc3luYyAocmVxLCByZXMpID0+IHsKICAvLyBDT1JTIOmihOajgAogIGlmIChyZXEubWV0aG9kID09PSAnT1BUSU9OUycpIHsKICAgIHJlcy53cml0ZUhlYWQoMjA0LCBDT1JTX0hFQURFUlMpCiAgICByZXMuZW5kKCkKICAgIHJldHVybgogIH0KCiAgY29uc3QgdXJsID0gbmV3IFVSTChyZXEudXJsIHx8ICcvJywgYGh0dHA6Ly8ke3JlcS5oZWFkZXJzLmhvc3QgfHwgJ2xvY2FsaG9zdCd9YCkKICBjb25zdCBtYXRjaGVkID0gcm91dGVyLm1hdGNoKHJlcS5tZXRob2QgfHwgJ0dFVCcsIHVybC5wYXRobmFtZSkKCiAgaWYgKCFtYXRjaGVkKSB7CiAgICBmYWlsKHJlcywgNDA0LCBg5o6l5Y+j5LiN5a2Y5Zyo77yaJHtyZXEubWV0aG9kfSAke3VybC5wYXRobmFtZX1gKQogICAgcmV0dXJuCiAgfQoKICB0cnkgewogICAgYXdhaXQgbWF0Y2hlZC5oYW5kbGVyKHJlcSwgcmVzLCB7IHBhcmFtczogbWF0Y2hlZC5wYXJhbXMsIHVybCB9KQogIH0KICBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoYFske3JlcS5tZXRob2R9ICR7dXJsLnBhdGhuYW1lfV1gLCBlcnJvcikKICAgIGlmIChyZXMuaGVhZGVyc1NlbnQpIHsKICAgICAgcmVzLmVuZCgpCiAgICAgIHJldHVybgogICAgfQogICAgZmFpbChyZXMsIGVycm9yLnN0YXR1cyB8fCA1MDAsIGVycm9yLm1lc3NhZ2UgfHwgJ+acjeWKoeWZqOWGhemDqOmUmeivrycpCiAgfQp9KQoKY29uc3QgcG9ydCA9IE51bWJlcihwcm9jZXNzLmVudi5QT1JUIHx8IDMwMDApCnNlcnZlci5saXN0ZW4ocG9ydCwgJzAuMC4wLjAnLCAoKSA9PiB7CiAgY29uc29sZS5sb2coYEwtRkFNSUxZIEFQSSDlt7LlkK/liqjvvJogaHR0cDovLzEyNy4wLjAuMToke3BvcnR9IO+8iOaVsOaNruW6k++8miR7ZGlhbGVjdH3vvIlgKQogIGNvbnNvbGUubG9nKGDlgaXlurfmo4Dmn6XvvJogaHR0cDovLzEyNy4wLjAuMToke3BvcnR9L2FwaS9oZWFsdGhgKQp9KQoKZm9yIChjb25zdCBzaWduYWwgb2YgWydTSUdJTlQnLCAnU0lHVEVSTSddKSB7CiAgcHJvY2Vzcy5vbihzaWduYWwsICgpID0+IHsKICAgIHNlcnZlci5jbG9zZShhc3luYyAoKSA9PiB7CiAgICAgIGF3YWl0IGNsb3NlKCkKICAgICAgcHJvY2Vzcy5leGl0KDApCiAgICB9KQogIH0pCn0K
+import { createServer } from 'node:http'
+import { close, dialect } from './db.js'
+import { CORS_HEADERS, fail } from './response.js'
+import { normalizeItemSellers } from './normalize-sellers.js'
+import { createRouter } from './router.js'
+import { seedIfEmpty } from './seed.js'
+import { registerAdminAuthRoutes } from './routes/admin-auth.js'
+import { registerAdminBusinessRoutes } from './routes/admin-business.js'
+import { registerAdminMenuRoutes } from './routes/admin-menus.js'
+import { registerAdminRoleRoutes } from './routes/admin-roles.js'
+import { registerAdminUserRoutes } from './routes/admin-users.js'
+import { registerAddressRoutes } from './routes/addresses.js'
+import { registerArchiveRoutes } from './routes/archive.js'
+import { registerAuthRoutes } from './routes/auth.js'
+import { registerBootstrapRoute } from './routes/bootstrap.js'
+import { registerCategoryRoutes } from './routes/categories.js'
+import { registerChatRoutes } from './routes/chats.js'
+import { registerItemRoutes } from './routes/items.js'
+import { registerOrderRoutes } from './routes/orders.js'
+import { registerPostRoutes } from './routes/posts.js'
+import { registerProfileRoutes } from './routes/profile.js'
+import { registerReportRoutes } from './routes/reports.js'
+import { registerReviewRoutes } from './routes/reviews.js'
+import { registerSearchRoutes } from './routes/search.js'
+import { registerUploadRoutes } from './routes/upload.js'
+import { registerUserRoutes } from './routes/users.js'
+
+// 首次启动自动建表 + 写入初始数据（Postgres 模式只补数据，不建表）
+await seedIfEmpty()
+// 修正历史演示数据里残留的虚拟卖家名，保证 seller 与 owner_id 一致
+await normalizeItemSellers()
+
+const router = createRouter()
+
+router.get('/api/health', (req, res) => {
+  res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', ...CORS_HEADERS })
+  res.end(JSON.stringify({ code: 200, msg: 'ok', data: { status: 'ok', db: dialect, time: new Date().toISOString() } }))
+})
+
+registerAuthRoutes(router)
+registerBootstrapRoute(router)
+registerProfileRoutes(router)
+registerUserRoutes(router)
+registerItemRoutes(router)
+registerCategoryRoutes(router)
+registerArchiveRoutes(router)
+registerOrderRoutes(router)
+registerAddressRoutes(router)
+registerChatRoutes(router)
+registerSearchRoutes(router)
+registerPostRoutes(router)
+registerReviewRoutes(router)
+registerReportRoutes(router)
+registerUploadRoutes(router)
+
+// 管理后台（Art Design Pro）RBAC 接口
+registerAdminAuthRoutes(router)
+registerAdminUserRoutes(router)
+registerAdminRoleRoutes(router)
+registerAdminMenuRoutes(router)
+registerAdminBusinessRoutes(router)
+
+const server = createServer(async (req, res) => {
+  // CORS 预检
+  if (req.method === 'OPTIONS') {
+    res.writeHead(204, CORS_HEADERS)
+    res.end()
+    return
+  }
+
+  const url = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`)
+  const matched = router.match(req.method || 'GET', url.pathname)
+
+  if (!matched) {
+    fail(res, 404, `接口不存在：${req.method} ${url.pathname}`)
+    return
+  }
+
+  try {
+    await matched.handler(req, res, { params: matched.params, url })
+  }
+  catch (error) {
+    console.error(`[${req.method} ${url.pathname}]`, error)
+    if (res.headersSent) {
+      res.end()
+      return
+    }
+    fail(res, error.status || 500, error.message || '服务器内部错误')
+  }
+})
+
+const port = Number(process.env.PORT || 3000)
+server.listen(port, '0.0.0.0', () => {
+  console.log(`L-FAMILY API 已启动： http://127.0.0.1:${port} （数据库：${dialect}）`)
+  console.log(`健康检查： http://127.0.0.1:${port}/api/health`)
+})
+
+for (const signal of ['SIGINT', 'SIGTERM']) {
+  process.on(signal, () => {
+    server.close(async () => {
+      await close()
+      process.exit(0)
+    })
+  })
+}

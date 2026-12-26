@@ -1,1 +1,236 @@
-aW1wb3J0IHsgY3JlYXRlU2Vzc2lvbiwgZGVzdHJveVNlc3Npb24sIGdldEF1dGhVc2VyLCBwdWJsaWNVc2VyLCByZXNvbHZlVXNlciB9IGZyb20gJy4uL2F1dGguanMnCmltcG9ydCB7IGhhc2hQYXNzd29yZCwgdmVyaWZ5UGFzc3dvcmQgfSBmcm9tICcuLi9hZG1pbi9zZWN1cml0eS5qcycKaW1wb3J0IHsgZW5zdXJlVXNlckFyY2hpdmVDYXJkcyB9IGZyb20gJy4uL2FyY2hpdmUtaW5pdC5qcycKaW1wb3J0IHsgZ2V0LCBydW4gfSBmcm9tICcuLi9kYi5qcycKaW1wb3J0IHsgaXNNYWlsQ29uZmlndXJlZCwgc2VuZFZlcmlmaWNhdGlvbkVtYWlsIH0gZnJvbSAnLi4vbWFpbGVyLmpzJwppbXBvcnQgeyBCYWRSZXF1ZXN0RXJyb3IsIGZhaWwsIG9rLCByZWFkSnNvbiB9IGZyb20gJy4uL3Jlc3BvbnNlLmpzJwppbXBvcnQgeyBzeW5jQXBwUGFzc3dvcmRUb0FkbWluIH0gZnJvbSAnLi4vc3luYy1hY2NvdW50LmpzJwppbXBvcnQgeyBjb2RlRXJyb3JNZXNzYWdlLCBERU1PX0NPREUsIGlzc3VlVmVyaWZpY2F0aW9uQ29kZSwgdmVyaWZ5VmVyaWZpY2F0aW9uQ29kZSB9IGZyb20gJy4uL3ZlcmlmaWNhdGlvbi5qcycKCmV4cG9ydCB7IERFTU9fQ09ERSB9CmNvbnN0IEVNQUlMX1JFID0gL15bXlxzQF0rQFteXHNAXStcLlteXHNAXSskLwpjb25zdCBERUZBVUxUX0FWQVRBUiA9ICcvc3RhdGljL2ltYWdlcy9sZi9hdmF0YXItdXNlci5zdmcnCmNvbnN0IFNDUllQVF9NQVJLID0gJ3NjcnlwdCQnCgovLyDnmbvlvZXlpLHotKXpmZDmtYHvvJrlkIzkuIAgSVAgKyDotKblj7cgMTAg5YiG6ZKf5YaF5pyA5aSa5aSx6LSlIDUg5qyhCmNvbnN0IExPR0lOX1dJTkRPV19NUyA9IDEwICogNjAgKiAxMDAwCmNvbnN0IExPR0lOX01BWF9GQUlMUyA9IDUKY29uc3QgbG9naW5GYWlscyA9IG5ldyBNYXAoKQoKZnVuY3Rpb24gZmFpbEtleShyZXEsIGFjY291bnQpIHsKICByZXR1cm4gYCR7cmVxLnNvY2tldD8ucmVtb3RlQWRkcmVzcyB8fCAnJ306JHtTdHJpbmcoYWNjb3VudCkudG9Mb3dlckNhc2UoKX1gCn0KCmZ1bmN0aW9uIGlzTG9naW5CbG9ja2VkKGtleSkgewogIGNvbnN0IHJlY29yZCA9IGxvZ2luRmFpbHMuZ2V0KGtleSkKICBpZiAoIXJlY29yZCkgcmV0dXJuIGZhbHNlCiAgaWYgKERhdGUubm93KCkgLSByZWNvcmQuZmlyc3RBdCA+IExPR0lOX1dJTkRPV19NUykgewogICAgbG9naW5GYWlscy5kZWxldGUoa2V5KQogICAgcmV0dXJuIGZhbHNlCiAgfQogIHJldHVybiByZWNvcmQuY291bnQgPj0gTE9HSU5fTUFYX0ZBSUxTCn0KCmZ1bmN0aW9uIHJlY29yZExvZ2luRmFpbChrZXkpIHsKICBjb25zdCBub3cgPSBEYXRlLm5vdygpCiAgY29uc3QgcmVjb3JkID0gbG9naW5GYWlscy5nZXQoa2V5KQogIGlmICghcmVjb3JkIHx8IG5vdyAtIHJlY29yZC5maXJzdEF0ID4gTE9HSU5fV0lORE9XX01TKSB7CiAgICBsb2dpbkZhaWxzLnNldChrZXksIHsgY291bnQ6IDEsIGZpcnN0QXQ6IG5vdyB9KQogIH0KICBlbHNlIHsKICAgIHJlY29yZC5jb3VudCArPSAxCiAgfQogIGlmIChsb2dpbkZhaWxzLnNpemUgPiA1MDAwKSB7CiAgICBmb3IgKGNvbnN0IFtpdGVtS2V5LCBpdGVtXSBvZiBsb2dpbkZhaWxzKSB7CiAgICAgIGlmIChub3cgLSBpdGVtLmZpcnN0QXQgPiBMT0dJTl9XSU5ET1dfTVMpIGxvZ2luRmFpbHMuZGVsZXRlKGl0ZW1LZXkpCiAgICB9CiAgfQp9CgovKiog5qCh6aqM5bCP56iL5bqP55So5oi35a+G56CB77ya5YW85a655pen5piO5paH6LSm5Y+377yM55m75b2V5oiQ5Yqf5pe25oOw5oCn5Y2H57qn5Li6IHNjcnlwdCDlk4jluIwgKi8KYXN5bmMgZnVuY3Rpb24gY2hlY2tBcHBQYXNzd29yZCh1c2VyLCBwbGFpbikgewogIGNvbnN0IGlucHV0ID0gU3RyaW5nKHBsYWluKQogIGlmICh2ZXJpZnlQYXNzd29yZChpbnB1dCwgdXNlci5wYXNzd29yZCkpIHsKICAgIHJldHVybiB0cnVlCiAgfQogIGlmICghU3RyaW5nKHVzZXIucGFzc3dvcmQgfHwgJycpLnN0YXJ0c1dpdGgoU0NSWVBUX01BUkspICYmIHVzZXIucGFzc3dvcmQgPT09IGlucHV0KSB7CiAgICBhd2FpdCBydW4oJ1VQREFURSB1c2VycyBTRVQgcGFzc3dvcmQgPSA/IFdIRVJFIGlkID0gPycsIGhhc2hQYXNzd29yZChpbnB1dCksIHVzZXIuaWQpCiAgICByZXR1cm4gdHJ1ZQogIH0KICByZXR1cm4gZmFsc2UKfQoKYXN5bmMgZnVuY3Rpb24gbG9naW5QYXlsb2FkKHVzZXIpIHsKICAvLyDms6jlhozmiJDlip/kuI7mr4/mrKHnmbvlvZXpg73lhZzlupXliJ3lp4vljJbkuKrkurrlm77pibTvvIjluYLnrYnvvIzkv53or4HmlrDotKblj7fnq4vliLvmnInlrozmlbTljaHmsaDvvIkKICBhd2FpdCBlbnN1cmVVc2VyQXJjaGl2ZUNhcmRzKHVzZXIuaWQpCiAgcmV0dXJuIHsKICAgIHRva2VuOiBhd2FpdCBjcmVhdGVTZXNzaW9uKHVzZXIuaWQpLAogICAgZXhwaXJlc0luOiA3ICogMjQgKiAzNjAwLAogICAgdXNlcjogcHVibGljVXNlcih1c2VyKSwKICB9Cn0KCi8qKiDmoLnmja7pgq7nrrHnlJ/miJDkuI3ph43lpI3nmoTnlKjmiLflkI0gKi8KYXN5bmMgZnVuY3Rpb24gdW5pcXVlVXNlcm5hbWUoYmFzZSkgewogIGNvbnN0IGNsZWFuZWQgPSBiYXNlLnJlcGxhY2UoL1teXHcuLV0vZywgJycpLnNsaWNlKDAsIDIwKSB8fCAndXNlcicKICBsZXQgdXNlcm5hbWUgPSBjbGVhbmVkCiAgbGV0IHN1ZmZpeCA9IDEKICB3aGlsZSAoYXdhaXQgZ2V0KCdTRUxFQ1QgaWQgRlJPTSB1c2VycyBXSEVSRSB1c2VybmFtZSA9ID8nLCB1c2VybmFtZSkpIHsKICAgIHN1ZmZpeCArPSAxCiAgICB1c2VybmFtZSA9IGAke2NsZWFuZWR9JHtzdWZmaXh9YAogIH0KICByZXR1cm4gdXNlcm5hbWUKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlZ2lzdGVyQXV0aFJvdXRlcyhyb3V0ZXIpIHsKICByb3V0ZXIucG9zdCgnL2FwaS9hdXRoL2xvZ2luJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb24ocmVxKQogICAgY29uc3QgZW1haWwgPSBTdHJpbmcoYm9keS5lbWFpbCB8fCAnJykudHJpbSgpLnRvTG93ZXJDYXNlKCkKCiAgICAvLyDpgq7nrrEgKyDlr4bnoIHnmbvlvZUKICAgIGlmIChlbWFpbCAmJiBib2R5LnBhc3N3b3JkKSB7CiAgICAgIGNvbnN0IGtleSA9IGZhaWxLZXkocmVxLCBlbWFpbCkKICAgICAgaWYgKGlzTG9naW5CbG9ja2VkKGtleSkpIHsKICAgICAgICByZXR1cm4gZmFpbChyZXMsIDQyOSwgJ+eZu+W9leWksei0peasoeaVsOi/h+Wkmu+8jOivtyAxMCDliIbpkp/lkI7lho3or5UnKQogICAgICB9CiAgICAgIGNvbnN0IHVzZXIgPSBhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gdXNlcnMgV0hFUkUgZW1haWwgPSA/JywgZW1haWwpCiAgICAgIGlmICghdXNlciB8fCAhYXdhaXQgY2hlY2tBcHBQYXNzd29yZCh1c2VyLCBib2R5LnBhc3N3b3JkKSkgewogICAgICAgIHJlY29yZExvZ2luRmFpbChrZXkpCiAgICAgICAgLy8g55SoIDQwMCDogIzkuI3mmK8gNDAx77ya5YmN56uv5oqKIDQwMSDlvZPkvZznmbvlvZXmgIHov4fmnJ/vvIzkvJrmuIUgdG9rZW4g5bm26Lez55m75b2V6aG1CiAgICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDAsICfpgq7nrrHmiJblr4bnoIHplJnor68nKQogICAgICB9CiAgICAgIGxvZ2luRmFpbHMuZGVsZXRlKGtleSkKICAgICAgcmV0dXJuIG9rKHJlcywgYXdhaXQgbG9naW5QYXlsb2FkKHVzZXIpKQogICAgfQoKICAgIC8vIOeUqOaIt+WQjSArIOWvhueggeeZu+W9le+8iOa8lOekuui0puWPtyBkZW1v77yJCiAgICBpZiAoYm9keS51c2VybmFtZSAmJiBib2R5LnBhc3N3b3JkKSB7CiAgICAgIGNvbnN0IGFjY291bnQgPSBTdHJpbmcoYm9keS51c2VybmFtZSkKICAgICAgY29uc3Qga2V5ID0gZmFpbEtleShyZXEsIGFjY291bnQpCiAgICAgIGlmIChpc0xvZ2luQmxvY2tlZChrZXkpKSB7CiAgICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MjksICfnmbvlvZXlpLHotKXmrKHmlbDov4flpJrvvIzor7cgMTAg5YiG6ZKf5ZCO5YaN6K+VJykKICAgICAgfQogICAgICBjb25zdCB1c2VyID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIHVzZXJzIFdIRVJFIHVzZXJuYW1lID0gPycsIGFjY291bnQpCiAgICAgIGlmICghdXNlciB8fCAhYXdhaXQgY2hlY2tBcHBQYXNzd29yZCh1c2VyLCBib2R5LnBhc3N3b3JkKSkgewogICAgICAgIHJlY29yZExvZ2luRmFpbChrZXkpCiAgICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDAsICfnlKjmiLflkI3miJblr4bnoIHplJnor68nKQogICAgICB9CiAgICAgIGxvZ2luRmFpbHMuZGVsZXRlKGtleSkKICAgICAgcmV0dXJuIG9rKHJlcywgYXdhaXQgbG9naW5QYXlsb2FkKHVzZXIpKQogICAgfQoKICAgIC8vIOmCrueusSArIOmqjOivgeeggeeZu+W9lQogICAgY29uc3QgYWNjb3VudCA9IFN0cmluZyhib2R5LmVtYWlsIHx8IGJvZHkuYWNjb3VudCB8fCAnJykudHJpbSgpLnRvTG93ZXJDYXNlKCkKICAgIGNvbnN0IGNvZGUgPSBTdHJpbmcoYm9keS5jb2RlIHx8ICcnKS50cmltKCkKICAgIGlmICghYWNjb3VudCkgewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfor7fovpPlhaXpgq7nrrEnKQogICAgfQogICAgaWYgKCFFTUFJTF9SRS50ZXN0KGFjY291bnQpKSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+ivt+i+k+WFpeato+ehrueahOmCrueusScpCiAgICB9CiAgICBjb25zdCB1c2VyID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIHVzZXJzIFdIRVJFIGxvd2VyKGVtYWlsKSA9ID8nLCBhY2NvdW50KQogICAgaWYgKCF1c2VyKSB7CiAgICAgIHJldHVybiBmYWlsKHJlcywgNDAwLCAn6K+l6YKu566x5bCa5pyq5rOo5YaM77yM6K+35YWI5rOo5YaMJykKICAgIH0KICAgIGlmICghdmVyaWZ5VmVyaWZpY2F0aW9uQ29kZShhY2NvdW50LCBjb2RlKSkgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwMCwgY29kZUVycm9yTWVzc2FnZSgpKQogICAgfQogICAgb2socmVzLCBhd2FpdCBsb2dpblBheWxvYWQodXNlcikpCiAgfSkKCiAgLy8g5Y+R6YCB6YKu566x6aqM6K+B56CB77ya6YWN572u5LqGIFNNVFAg5pe255yf5a6e5Y+R5L+h77yM5ZCm5YiZ6L+U5Zue5ryU56S656CBCiAgcm91dGVyLnBvc3QoJy9hcGkvYXV0aC9zZW5kLWNvZGUnLCBhc3luYyAocmVxLCByZXMpID0+IHsKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbihyZXEpCiAgICBjb25zdCBlbWFpbCA9IFN0cmluZyhib2R5LmVtYWlsIHx8ICcnKS50cmltKCkudG9Mb3dlckNhc2UoKQogICAgaWYgKCFFTUFJTF9SRS50ZXN0KGVtYWlsKSkgewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCfpgq7nrrHmoLzlvI/kuI3mraPnoa4nKQogICAgfQogICAgY29uc3QgY29kZSA9IGlzc3VlVmVyaWZpY2F0aW9uQ29kZShlbWFpbCkKICAgIGlmICghaXNNYWlsQ29uZmlndXJlZCgpKSB7CiAgICAgIHJldHVybiBvayhyZXMsIHsgZW1haWwsIGNvZGUsIGV4cGlyZXNJbjogMzAwLCBkZW1vOiB0cnVlIH0sICfpqozor4HnoIHlt7Llj5HpgIHvvIjmvJTnpLrnjq/looPnm7TmjqXov5Tlm57vvIknKQogICAgfQogICAgdHJ5IHsKICAgICAgYXdhaXQgc2VuZFZlcmlmaWNhdGlvbkVtYWlsKGVtYWlsLCBjb2RlKQogICAgfQogICAgY2F0Y2ggKGVycm9yKSB7CiAgICAgIGNvbnNvbGUuZXJyb3IoJ1tzZW5kLWNvZGVdIOmqjOivgeeggemCruS7tuWPkemAgeWksei0pTonLCBlcnJvcikKICAgICAgcmV0dXJuIGZhaWwocmVzLCA1MDIsICfpqozor4HnoIHpgq7ku7blj5HpgIHlpLHotKXvvIzor7fnqI3lkI7ph43or5UnKQogICAgfQogICAgb2socmVzLCB7IGVtYWlsLCBleHBpcmVzSW46IDMwMCwgZGVtbzogZmFsc2UgfSwgJ+mqjOivgeeggeW3suWPkemAge+8jOivt+afpeaUtumCrueusScpCiAgfSkKCiAgLy8g5rOo5YaM77ya5LuF5pSv5oyB6YKu566x5rOo5YaM77yIZW1haWwgKyBjb2RlICsgcGFzc3dvcmTvvIkKICByb3V0ZXIucG9zdCgnL2FwaS9hdXRoL3JlZ2lzdGVyJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb24ocmVxKQogICAgY29uc3QgZW1haWwgPSBTdHJpbmcoYm9keS5lbWFpbCB8fCAnJykudHJpbSgpLnRvTG93ZXJDYXNlKCkKICAgIGNvbnN0IHBhc3N3b3JkID0gU3RyaW5nKGJvZHkucGFzc3dvcmQgfHwgJycpCiAgICBsZXQgbmFtZSA9IFN0cmluZyhib2R5Lm5hbWUgfHwgJycpLnRyaW0oKQoKICAgIGlmICghZW1haWwpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6K+35aGr5YaZ6YKu566xJykKICAgIH0KICAgIGlmICghRU1BSUxfUkUudGVzdChlbWFpbCkpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcign6YKu566x5qC85byP5LiN5q2j56GuJykKICAgIH0KICAgIGlmIChhd2FpdCBnZXQoJ1NFTEVDVCBpZCBGUk9NIHVzZXJzIFdIRVJFIGVtYWlsID0gPycsIGVtYWlsKSkgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwOSwgJ+ivpemCrueuseW3suazqOWGjO+8jOivt+ebtOaOpeeZu+W9lScpCiAgICB9CiAgICBpZiAoIXZlcmlmeVZlcmlmaWNhdGlvbkNvZGUoZW1haWwsIGJvZHkuY29kZSkpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDAsIGNvZGVFcnJvck1lc3NhZ2UoKSkKICAgIH0KICAgIGlmIChwYXNzd29yZC5sZW5ndGggPCA2IHx8IHBhc3N3b3JkLmxlbmd0aCA+IDY0KSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+WvhueggemVv+W6pumcgOS4uiA2LTY0IOS9jScpCiAgICB9CiAgICBpZiAoIW5hbWUpIHsKICAgICAgbmFtZSA9IGVtYWlsLnNwbGl0KCdAJylbMF0KICAgIH0KICAgIGlmIChuYW1lLmxlbmd0aCA+IDI0KSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+aYteensOacgOWkmiAyNCDkuKrlrZcnKQogICAgfQoKICAgIGNvbnN0IHVzZXJuYW1lID0gYXdhaXQgdW5pcXVlVXNlcm5hbWUoZW1haWwuc3BsaXQoJ0AnKVswXSkKICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJ1bigKICAgICAgYElOU0VSVCBJTlRPIHVzZXJzICh1c2VybmFtZSwgcGFzc3dvcmQsIG5hbWUsIGJpbywgYXZhdGFyLCBlbWFpbCkKICAgICAgIFZBTFVFUyAoPywgPywgPywgJycsID8sID8pIFJFVFVSTklORyBpZGAsCiAgICAgIHVzZXJuYW1lLAogICAgICBoYXNoUGFzc3dvcmQocGFzc3dvcmQpLAogICAgICBuYW1lLAogICAgICBERUZBVUxUX0FWQVRBUiwKICAgICAgZW1haWwsCiAgICApCiAgICBjb25zdCB1c2VyID0gYXdhaXQgZ2V0KCdTRUxFQ1QgKiBGUk9NIHVzZXJzIFdIRVJFIGlkID0gPycsIE51bWJlcihyZXN1bHQubGFzdEluc2VydFJvd2lkKSkKICAgIG9rKHJlcywgYXdhaXQgbG9naW5QYXlsb2FkKHVzZXIpLCAn5rOo5YaM5oiQ5YqfJykKICB9KQoKICByb3V0ZXIucG9zdCgnL2FwaS9hdXRoL3Jlc2V0LXBhc3N3b3JkJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb24ocmVxKQogICAgY29uc3QgZW1haWwgPSBTdHJpbmcoYm9keS5lbWFpbCB8fCAnJykudHJpbSgpLnRvTG93ZXJDYXNlKCkKICAgIGNvbnN0IHBhc3N3b3JkID0gU3RyaW5nKGJvZHkucGFzc3dvcmQgfHwgJycpCiAgICBpZiAoIUVNQUlMX1JFLnRlc3QoZW1haWwpKSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+mCrueuseagvOW8j+S4jeato+ehricpCiAgICB9CiAgICBpZiAocGFzc3dvcmQubGVuZ3RoIDwgNiB8fCBwYXNzd29yZC5sZW5ndGggPiA2NCkgewogICAgICB0aHJvdyBuZXcgQmFkUmVxdWVzdEVycm9yKCflr4bnoIHplb/luqbpnIDkuLogNi02NCDkvY0nKQogICAgfQogICAgY29uc3QgdXNlciA9IGF3YWl0IGdldCgnU0VMRUNUICogRlJPTSB1c2VycyBXSEVSRSBlbWFpbCA9ID8nLCBlbWFpbCkKICAgIGlmICghdXNlcikgewogICAgICByZXR1cm4gZmFpbChyZXMsIDQwNCwgJ+ivpemCrueuseWwmuacquazqOWGjCcpCiAgICB9CiAgICBpZiAoIXZlcmlmeVZlcmlmaWNhdGlvbkNvZGUoZW1haWwsIGJvZHkuY29kZSkpIHsKICAgICAgcmV0dXJuIGZhaWwocmVzLCA0MDAsIGNvZGVFcnJvck1lc3NhZ2UoKSkKICAgIH0KICAgIGF3YWl0IHJ1bignVVBEQVRFIHVzZXJzIFNFVCBwYXNzd29yZCA9ID8gV0hFUkUgaWQgPSA/JywgaGFzaFBhc3N3b3JkKHBhc3N3b3JkKSwgdXNlci5pZCkKICAgIGF3YWl0IHN5bmNBcHBQYXNzd29yZFRvQWRtaW4odXNlci5lbWFpbCwgdXNlci5wYXNzd29yZCwgcGFzc3dvcmQpCiAgICBvayhyZXMsIG51bGwsICflr4bnoIHlt7Lph43nva7vvIzor7fph43mlrDnmbvlvZUnKQogIH0pCgogIHJvdXRlci5nZXQoJy9hcGkvYXV0aC9tZScsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgY29uc3QgYXV0aFVzZXIgPSBhd2FpdCBnZXRBdXRoVXNlcihyZXEpCiAgICBvayhyZXMsIGF1dGhVc2VyID8gcHVibGljVXNlcihhdXRoVXNlcikgOiBwdWJsaWNVc2VyKGF3YWl0IHJlc29sdmVVc2VyKHJlcSkpKQogIH0pCgogIHJvdXRlci5wb3N0KCcvYXBpL2F1dGgvbG9nb3V0JywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBhd2FpdCBkZXN0cm95U2Vzc2lvbihyZXEpCiAgICBvayhyZXMsIG51bGwsICflt7LpgIDlh7rnmbvlvZUnKQogIH0pCn0K
+import { createSession, destroySession, getAuthUser, publicUser, resolveUser } from '../auth.js'
+import { hashPassword, verifyPassword } from '../admin/security.js'
+import { ensureUserArchiveCards } from '../archive-init.js'
+import { get, run } from '../db.js'
+import { isMailConfigured, sendVerificationEmail } from '../mailer.js'
+import { BadRequestError, fail, ok, readJson } from '../response.js'
+import { syncAppPasswordToAdmin } from '../sync-account.js'
+import { codeErrorMessage, DEMO_CODE, issueVerificationCode, verifyVerificationCode } from '../verification.js'
+
+export { DEMO_CODE }
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const DEFAULT_AVATAR = '/static/images/lf/avatar-user.svg'
+const SCRYPT_MARK = 'scrypt$'
+
+// 登录失败限流：同一 IP + 账号 10 分钟内最多失败 5 次
+const LOGIN_WINDOW_MS = 10 * 60 * 1000
+const LOGIN_MAX_FAILS = 5
+const loginFails = new Map()
+
+function failKey(req, account) {
+  return `${req.socket?.remoteAddress || ''}:${String(account).toLowerCase()}`
+}
+
+function isLoginBlocked(key) {
+  const record = loginFails.get(key)
+  if (!record) return false
+  if (Date.now() - record.firstAt > LOGIN_WINDOW_MS) {
+    loginFails.delete(key)
+    return false
+  }
+  return record.count >= LOGIN_MAX_FAILS
+}
+
+function recordLoginFail(key) {
+  const now = Date.now()
+  const record = loginFails.get(key)
+  if (!record || now - record.firstAt > LOGIN_WINDOW_MS) {
+    loginFails.set(key, { count: 1, firstAt: now })
+  }
+  else {
+    record.count += 1
+  }
+  if (loginFails.size > 5000) {
+    for (const [itemKey, item] of loginFails) {
+      if (now - item.firstAt > LOGIN_WINDOW_MS) loginFails.delete(itemKey)
+    }
+  }
+}
+
+/** 校验小程序用户密码：兼容旧明文账号，登录成功时惰性升级为 scrypt 哈希 */
+async function checkAppPassword(user, plain) {
+  const input = String(plain)
+  if (verifyPassword(input, user.password)) {
+    return true
+  }
+  if (!String(user.password || '').startsWith(SCRYPT_MARK) && user.password === input) {
+    await run('UPDATE users SET password = ? WHERE id = ?', hashPassword(input), user.id)
+    return true
+  }
+  return false
+}
+
+async function loginPayload(user) {
+  // 注册成功与每次登录都兜底初始化个人图鉴（幂等，保证新账号立刻有完整卡池）
+  await ensureUserArchiveCards(user.id)
+  return {
+    token: await createSession(user.id),
+    expiresIn: 7 * 24 * 3600,
+    user: publicUser(user),
+  }
+}
+
+/** 根据邮箱生成不重复的用户名 */
+async function uniqueUsername(base) {
+  const cleaned = base.replace(/[^\w.-]/g, '').slice(0, 20) || 'user'
+  let username = cleaned
+  let suffix = 1
+  while (await get('SELECT id FROM users WHERE username = ?', username)) {
+    suffix += 1
+    username = `${cleaned}${suffix}`
+  }
+  return username
+}
+
+export function registerAuthRoutes(router) {
+  router.post('/api/auth/login', async (req, res) => {
+    const body = await readJson(req)
+    const email = String(body.email || '').trim().toLowerCase()
+
+    // 邮箱 + 密码登录
+    if (email && body.password) {
+      const key = failKey(req, email)
+      if (isLoginBlocked(key)) {
+        return fail(res, 429, '登录失败次数过多，请 10 分钟后再试')
+      }
+      const user = await get('SELECT * FROM users WHERE email = ?', email)
+      if (!user || !await checkAppPassword(user, body.password)) {
+        recordLoginFail(key)
+        // 用 400 而不是 401：前端把 401 当作登录态过期，会清 token 并跳登录页
+        return fail(res, 400, '邮箱或密码错误')
+      }
+      loginFails.delete(key)
+      return ok(res, await loginPayload(user))
+    }
+
+    // 用户名 + 密码登录（演示账号 demo）
+    if (body.username && body.password) {
+      const account = String(body.username)
+      const key = failKey(req, account)
+      if (isLoginBlocked(key)) {
+        return fail(res, 429, '登录失败次数过多，请 10 分钟后再试')
+      }
+      const user = await get('SELECT * FROM users WHERE username = ?', account)
+      if (!user || !await checkAppPassword(user, body.password)) {
+        recordLoginFail(key)
+        return fail(res, 400, '用户名或密码错误')
+      }
+      loginFails.delete(key)
+      return ok(res, await loginPayload(user))
+    }
+
+    // 邮箱 + 验证码登录
+    const account = String(body.email || body.account || '').trim().toLowerCase()
+    const code = String(body.code || '').trim()
+    if (!account) {
+      throw new BadRequestError('请输入邮箱')
+    }
+    if (!EMAIL_RE.test(account)) {
+      throw new BadRequestError('请输入正确的邮箱')
+    }
+    const user = await get('SELECT * FROM users WHERE lower(email) = ?', account)
+    if (!user) {
+      return fail(res, 400, '该邮箱尚未注册，请先注册')
+    }
+    if (!verifyVerificationCode(account, code)) {
+      return fail(res, 400, codeErrorMessage())
+    }
+    ok(res, await loginPayload(user))
+  })
+
+  // 发送邮箱验证码：配置了 SMTP 时真实发信，否则返回演示码
+  router.post('/api/auth/send-code', async (req, res) => {
+    const body = await readJson(req)
+    const email = String(body.email || '').trim().toLowerCase()
+    if (!EMAIL_RE.test(email)) {
+      throw new BadRequestError('邮箱格式不正确')
+    }
+    const code = issueVerificationCode(email)
+    if (!isMailConfigured()) {
+      return ok(res, { email, code, expiresIn: 300, demo: true }, '验证码已发送（演示环境直接返回）')
+    }
+    try {
+      await sendVerificationEmail(email, code)
+    }
+    catch (error) {
+      console.error('[send-code] 验证码邮件发送失败:', error)
+      return fail(res, 502, '验证码邮件发送失败，请稍后重试')
+    }
+    ok(res, { email, expiresIn: 300, demo: false }, '验证码已发送，请查收邮箱')
+  })
+
+  // 注册：仅支持邮箱注册（email + code + password）
+  router.post('/api/auth/register', async (req, res) => {
+    const body = await readJson(req)
+    const email = String(body.email || '').trim().toLowerCase()
+    const password = String(body.password || '')
+    let name = String(body.name || '').trim()
+
+    if (!email) {
+      throw new BadRequestError('请填写邮箱')
+    }
+    if (!EMAIL_RE.test(email)) {
+      throw new BadRequestError('邮箱格式不正确')
+    }
+    if (await get('SELECT id FROM users WHERE email = ?', email)) {
+      return fail(res, 409, '该邮箱已注册，请直接登录')
+    }
+    if (!verifyVerificationCode(email, body.code)) {
+      return fail(res, 400, codeErrorMessage())
+    }
+    if (password.length < 6 || password.length > 64) {
+      throw new BadRequestError('密码长度需为 6-64 位')
+    }
+    if (!name) {
+      name = email.split('@')[0]
+    }
+    if (name.length > 24) {
+      throw new BadRequestError('昵称最多 24 个字')
+    }
+
+    const username = await uniqueUsername(email.split('@')[0])
+    const result = await run(
+      `INSERT INTO users (username, password, name, bio, avatar, email)
+       VALUES (?, ?, ?, '', ?, ?) RETURNING id`,
+      username,
+      hashPassword(password),
+      name,
+      DEFAULT_AVATAR,
+      email,
+    )
+    const user = await get('SELECT * FROM users WHERE id = ?', Number(result.lastInsertRowid))
+    ok(res, await loginPayload(user), '注册成功')
+  })
+
+  router.post('/api/auth/reset-password', async (req, res) => {
+    const body = await readJson(req)
+    const email = String(body.email || '').trim().toLowerCase()
+    const password = String(body.password || '')
+    if (!EMAIL_RE.test(email)) {
+      throw new BadRequestError('邮箱格式不正确')
+    }
+    if (password.length < 6 || password.length > 64) {
+      throw new BadRequestError('密码长度需为 6-64 位')
+    }
+    const user = await get('SELECT * FROM users WHERE email = ?', email)
+    if (!user) {
+      return fail(res, 404, '该邮箱尚未注册')
+    }
+    if (!verifyVerificationCode(email, body.code)) {
+      return fail(res, 400, codeErrorMessage())
+    }
+    await run('UPDATE users SET password = ? WHERE id = ?', hashPassword(password), user.id)
+    await syncAppPasswordToAdmin(user.email, user.password, password)
+    ok(res, null, '密码已重置，请重新登录')
+  })
+
+  router.get('/api/auth/me', async (req, res) => {
+    const authUser = await getAuthUser(req)
+    ok(res, authUser ? publicUser(authUser) : publicUser(await resolveUser(req)))
+  })
+
+  router.post('/api/auth/logout', async (req, res) => {
+    await destroySession(req)
+    ok(res, null, '已退出登录')
+  })
+}

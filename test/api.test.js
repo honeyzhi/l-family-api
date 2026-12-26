@@ -1,1 +1,480 @@
-aW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnCmltcG9ydCB7IHNwYXduIH0gZnJvbSAnbm9kZTpjaGlsZF9wcm9jZXNzJwppbXBvcnQgeyBybVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBqb2luIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgeyBhZnRlciwgYmVmb3JlLCBkZXNjcmliZSwgaXQgfSBmcm9tICdub2RlOnRlc3QnCmltcG9ydCBzaGFycCBmcm9tICdzaGFycCcKCmNvbnN0IFBPUlQgPSAzOTk4CmNvbnN0IEJBU0UgPSBgaHR0cDovLzEyNy4wLjAuMToke1BPUlR9YApjb25zdCBEQl9GSUxFID0gam9pbihwcm9jZXNzLmN3ZCgpLCAnZGF0YScsIGB0ZXN0LSR7cHJvY2Vzcy5waWR9LmRiYCkKCmxldCBjaGlsZAoKYXN5bmMgZnVuY3Rpb24gcmVxdWVzdChwYXRoLCBvcHRpb25zKSB7CiAgY29uc3QgcmVzID0gYXdhaXQgZmV0Y2goQkFTRSArIHBhdGgsIG9wdGlvbnMpCiAgY29uc3QganNvbiA9IGF3YWl0IHJlcy5qc29uKCkKICByZXR1cm4geyBzdGF0dXM6IHJlcy5zdGF0dXMsIGpzb24gfQp9CgpmdW5jdGlvbiBzZW5kKHBhdGgsIG1ldGhvZCwgYm9keSkgewogIHJldHVybiByZXF1ZXN0KHBhdGgsIHsKICAgIG1ldGhvZCwKICAgIGhlYWRlcnM6IHsgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgYm9keTogYm9keSA9PT0gdW5kZWZpbmVkID8gdW5kZWZpbmVkIDogSlNPTi5zdHJpbmdpZnkoYm9keSksCiAgfSkKfQoKY29uc3QgcG9zdCA9IChwYXRoLCBib2R5KSA9PiBzZW5kKHBhdGgsICdQT1NUJywgYm9keSkKY29uc3QgcHV0ID0gKHBhdGgsIGJvZHkpID0+IHNlbmQocGF0aCwgJ1BVVCcsIGJvZHkpCgpiZWZvcmUoYXN5bmMgKCkgPT4gewogIGNoaWxkID0gc3Bhd24ocHJvY2Vzcy5leGVjUGF0aCwgWydzcmMvc2VydmVyLmpzJ10sIHsKICAgIGN3ZDogcHJvY2Vzcy5jd2QoKSwKICAgIGVudjogeyAuLi5wcm9jZXNzLmVudiwgUE9SVDogU3RyaW5nKFBPUlQpLCBEQl9GSUxFLCBTTVRQX0hPU1Q6ICcnLCBTTVRQX1VTRVI6ICcnLCBTTVRQX1BBU1M6ICcnIH0sCiAgICBzdGRpbzogJ2lnbm9yZScsCiAgfSkKICBmb3IgKGxldCBpID0gMDsgaSA8IDUwOyBpKyspIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKGAke0JBU0V9L2FwaS9oZWFsdGhgKQogICAgICBpZiAocmVzLm9rKSB7CiAgICAgICAgcmV0dXJuCiAgICAgIH0KICAgIH0KICAgIGNhdGNoIHsKICAgICAgLy8g562J5b6F5pyN5Yqh5ZCv5YqoCiAgICB9CiAgICBhd2FpdCBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgMjAwKSkKICB9CiAgdGhyb3cgbmV3IEVycm9yKCdBUEkg5pyN5Yqh5pyq6IO95ZCv5YqoJykKfSkKCmFmdGVyKCgpID0+IHsKICBjaGlsZD8ua2lsbCgpCiAgZm9yIChjb25zdCBzdWZmaXggb2YgWycnLCAnLXdhbCcsICctc2htJ10pIHsKICAgIHRyeSB7CiAgICAgIHJtU3luYyhEQl9GSUxFICsgc3VmZml4KQogICAgfQogICAgY2F0Y2ggewogICAgICAvLyDmlofku7bkuI3lrZjlnKjml7blv73nlaUKICAgIH0KICB9Cn0pCgpkZXNjcmliZSgnTC1GQU1JTFkgQVBJJywgKCkgPT4gewogIGl0KCflgaXlurfmo4Dmn6Xov5Tlm54gc3FsaXRlIOaooeW8jycsIGFzeW5jICgpID0+IHsKICAgIGNvbnN0IHsgc3RhdHVzLCBqc29uIH0gPSBhd2FpdCByZXF1ZXN0KCcvYXBpL2hlYWx0aCcpCiAgICBhc3NlcnQuZXF1YWwoc3RhdHVzLCAyMDApCiAgICBhc3NlcnQuZXF1YWwoanNvbi5jb2RlLCAyMDApCiAgICBhc3NlcnQuZXF1YWwoanNvbi5kYXRhLmRiLCAnc3FsaXRlJykKICB9KQoKICBpdCgnYm9vdHN0cmFwIOi/lOWbnuenjeWtkOaVsOaNruS4lOmhuuW6j+eos+WumicsIGFzeW5jICgpID0+IHsKICAgIGNvbnN0IHsganNvbiB9ID0gYXdhaXQgcmVxdWVzdCgnL2FwaS9ib290c3RyYXAnKQogICAgYXNzZXJ0LmVxdWFsKGpzb24uZGF0YS5pdGVtcy5sZW5ndGgsIDY4KQogICAgYXNzZXJ0LmVxdWFsKGpzb24uZGF0YS5pdGVtc1swXS5pZCwgMTAwMSkKICAgIGFzc2VydC5lcXVhbChqc29uLmRhdGEuYXJjaGl2ZUNhcmRzLmxlbmd0aCwgMzIxKQogICAgYXNzZXJ0LmVxdWFsKGpzb24uZGF0YS5hcmNoaXZlQ2FyZHNbMF0uaWQsICdrMDAxJykKICAgIGFzc2VydC5lcXVhbChqc29uLmRhdGEuY2hhdFRocmVhZHMubGVuZ3RoLCA0KQogICAgYXNzZXJ0LmRlZXBFcXVhbChqc29uLmRhdGEuYnJvd3NlSGlzdG9yeUlkcywgWzEsIDMsIDIsIDVdKQogIH0pCgogIGl0KCflnLDlnYDooajljZXvvJrmlrDlop7jgIHnvJbovpHjgIHorr7pu5jorqTjgIHliKDpmaQnLCBhc3luYyAoKSA9PiB7CiAgICBjb25zdCBjcmVhdGVkID0gYXdhaXQgcG9zdCgnL2FwaS9hZGRyZXNzZXMnLCB7IG5hbWU6ICfmtYvor5XnlKjmiLcnLCBwaG9uZTogJzEzODAwMDAwMDAwJywgZGV0YWlsOiAn5bm/5bee5biC5aSp5rKz5Yy65L2T6IKy6KW/6LevIDg4IOWPtycsIGlzRGVmYXVsdDogdHJ1ZSB9KQogICAgYXNzZXJ0LmVxdWFsKGNyZWF0ZWQuc3RhdHVzLCAyMDEpCiAgICBhc3NlcnQuZXF1YWwoY3JlYXRlZC5qc29uLmRhdGEuaXNEZWZhdWx0LCB0cnVlKQogICAgY29uc3QgaWQgPSBjcmVhdGVkLmpzb24uZGF0YS5pZAoKICAgIGNvbnN0IHVwZGF0ZWQgPSBhd2FpdCBwdXQoYC9hcGkvYWRkcmVzc2VzLyR7aWR9YCwgeyBuYW1lOiAn5rWL6K+V55So5oi3MicsIHBob25lOiAnMTM5MDAwMDAwMDAnLCBkZXRhaWw6ICfmt7HlnLPluILljZflsbHljLrnp5HmioDlm60gMSDlj7cnIH0pCiAgICBhc3NlcnQuZXF1YWwodXBkYXRlZC5qc29uLmRhdGEubmFtZSwgJ+a1i+ivleeUqOaItzInKQogICAgYXNzZXJ0LmVxdWFsKHVwZGF0ZWQuanNvbi5kYXRhLnNob3J0LCAn5rex5Zyz5biC5Y2X5bGx5Yy6JykKCiAgICBjb25zdCBkZWxldGVkID0gYXdhaXQgcmVxdWVzdChgL2FwaS9hZGRyZXNzZXMvJHtpZH1gLCB7IG1ldGhvZDogJ0RFTEVURScgfSkKICAgIGFzc2VydC5lcXVhbChkZWxldGVkLmpzb24uY29kZSwgMjAwKQogIH0pCgogIGl0KCflj5HluIPllYblk4HlkI7lj6/nvJbovpHjgIHmg7PopoHjgIHkuIvmnrYnLCBhc3luYyAoKSA9PiB7CiAgICBjb25zdCBjcmVhdGVkID0gYXdhaXQgcG9zdCgnL2FwaS9pdGVtcycsIHsgdGl0bGU6ICfmtYvor5Xlh7rniaknLCBjYXQ6ICflsI/ljaEnLCBwcmljZTogNjYsIHN3YXA6IHRydWUsIHNoaXBwaW5nOiAn5YyF6YKuJywgaW1nOiAnL3guanBnJyB9KQogICAgYXNzZXJ0LmVxdWFsKGNyZWF0ZWQuc3RhdHVzLCAyMDEpCiAgICBjb25zdCBpZCA9IGNyZWF0ZWQuanNvbi5kYXRhLmlkCiAgICBhc3NlcnQuZXF1YWwoY3JlYXRlZC5qc29uLmRhdGEuc2VsbGVyLCAn6JOd57KJ5Y2h5YaM5Li7JykKCiAgICBjb25zdCB1cGRhdGVkID0gYXdhaXQgcHV0KGAvYXBpL2l0ZW1zLyR7aWR9YCwgeyBwcmljZTogODgsIHRpdGxlOiAn5pS55Lu35ZCO55qE5Ye654mpJyB9KQogICAgYXNzZXJ0LmVxdWFsKHVwZGF0ZWQuanNvbi5kYXRhLnByaWNlLCA4OCkKCiAgICBjb25zdCB3YW50ZWQgPSBhd2FpdCBwb3N0KGAvYXBpL2l0ZW1zLyR7aWR9L3dhbnRlZGAsIHsgd2FudGVkOiB0cnVlIH0pCiAgICBhc3NlcnQuZXF1YWwod2FudGVkLmpzb24uZGF0YS53YW50ZWQsIHRydWUpCgogICAgY29uc3QgbGlzdCA9IGF3YWl0IHJlcXVlc3QoJy9hcGkvaXRlbXM/bWluZT0xJykKICAgIGFzc2VydC5vayhsaXN0Lmpzb24uZGF0YS5zb21lKGl0ZW0gPT4gaXRlbS5pZCA9PT0gaWQpKQoKICAgIGNvbnN0IGRlbGV0ZWQgPSBhd2FpdCByZXF1ZXN0KGAvYXBpL2l0ZW1zLyR7aWR9YCwgeyBtZXRob2Q6ICdERUxFVEUnIH0pCiAgICBhc3NlcnQuZXF1YWwoZGVsZXRlZC5qc29uLmNvZGUsIDIwMCkKICAgIGNvbnN0IGRldGFpbCA9IGF3YWl0IHJlcXVlc3QoYC9hcGkvaXRlbXMvJHtpZH1gKQogICAgYXNzZXJ0LmVxdWFsKGRldGFpbC5zdGF0dXMsIDQwNCkKICB9KQoKICBpdCgn5pCc57Si5Y6G5Y+y5Y676YeN572u6aG2JywgYXN5bmMgKCkgPT4gewogICAgYXdhaXQgcG9zdCgnL2FwaS9zZWFyY2gtaGlzdG9yeScsIHsga2V5d29yZDogJ+apueephicgfSkKICAgIGF3YWl0IHBvc3QoJy9hcGkvc2VhcmNoLWhpc3RvcnknLCB7IGtleXdvcmQ6ICflsLnlh4DmsYknIH0pCiAgICBjb25zdCByZXMgPSBhd2FpdCBwb3N0KCcvYXBpL3NlYXJjaC1oaXN0b3J5JywgeyBrZXl3b3JkOiAn5qm556mGJyB9KQogICAgYXNzZXJ0LmVxdWFsKHJlcy5qc29uLmRhdGFbMF0sICfmqbnnqYYnKQogICAgYXNzZXJ0LmVxdWFsKHJlcy5qc29uLmRhdGEuZmlsdGVyKGtleXdvcmQgPT4ga2V5d29yZCA9PT0gJ+apueephicpLmxlbmd0aCwgMSkKICB9KQoKICBpdCgn5rWP6KeI6K6w5b2V5Y676YeN5LiU5pyA5paw55qE5o6S5Zyo5pyA5YmN6Z2iJywgYXN5bmMgKCkgPT4gewogICAgYXdhaXQgcG9zdCgnL2FwaS9icm93c2UtaGlzdG9yeScsIHsgaXRlbUlkOiA0IH0pCiAgICBjb25zdCByZXMgPSBhd2FpdCBwb3N0KCcvYXBpL2Jyb3dzZS1oaXN0b3J5JywgeyBpdGVtSWQ6IDEgfSkKICAgIGFzc2VydC5lcXVhbChyZXMuanNvbi5kYXRhWzBdLCAxKQogICAgYXNzZXJ0LmVxdWFsKG5ldyBTZXQocmVzLmpzb24uZGF0YSkuc2l6ZSwgcmVzLmpzb24uZGF0YS5sZW5ndGgpCiAgfSkKCiAgaXQoJ+iuouWNleivhOS7t+S8muWGmeWFpeivhOS7t+W5tuWujOaIkOiuouWNlScsIGFzeW5jICgpID0+IHsKICAgIGNvbnN0IHJlcyA9IGF3YWl0IHBvc3QoJy9hcGkvb3JkZXJzL28yL3JldmlldycsIHsgcmF0aW5nOiA1LCBjb250ZW50OiAn5YyF6KOF5b6I5aW9JyB9KQogICAgYXNzZXJ0LmVxdWFsKHJlcy5qc29uLmRhdGEub3JkZXIuc3RhdHVzLCAn5bey5a6M5oiQJykKICAgIGFzc2VydC5lcXVhbChyZXMuanNvbi5kYXRhLnJldmlldy50ZXh0LCAn5YyF6KOF5b6I5aW9JykKCiAgICBjb25zdCByZXZpZXdzID0gYXdhaXQgcmVxdWVzdCgnL2FwaS9yZXZpZXdzJykKICAgIGFzc2VydC5vayhyZXZpZXdzLmpzb24uZGF0YS5zb21lKHJldmlldyA9PiByZXZpZXcudGV4dCA9PT0gJ+WMheijheW+iOWlvScpKQogIH0pCgogIGl0KCfogYrlpKnmtojmga/okL3lupPlubbmm7TmlrDkvJror53pooTop4gnLCBhc3luYyAoKSA9PiB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBwb3N0KGAvYXBpL2NoYXRzLyR7ZW5jb2RlVVJJQ29tcG9uZW50KCflsI/ljaHmlLbnurPkuK0nKX0vbWVzc2FnZXNgLCB7IHRleHQ6ICflnKjlkJcnIH0pCiAgICBhc3NlcnQuZXF1YWwocmVzLmpzb24uZGF0YS50ZXh0LCAn5Zyo5ZCXJykKICAgIGNvbnN0IHRocmVhZHMgPSBhd2FpdCByZXF1ZXN0KCcvYXBpL2NoYXRzL3RocmVhZHMnKQogICAgY29uc3QgdGhyZWFkID0gdGhyZWFkcy5qc29uLmRhdGEuZmluZChpdGVtID0+IGl0ZW0uc2VsbGVyID09PSAn5bCP5Y2h5pS257qz5LitJykKICAgIGFzc2VydC5lcXVhbCh0aHJlYWQucHJldmlldywgJ+WcqOWQlycpCiAgfSkKCiAgaXQoJ+mCrueuseazqOWGjOWQjuWPr+eZu+W9le+8jOmHjeWkjemCrueuseiiq+aLkue7nScsIGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGVtYWlsID0gYGZhbiR7RGF0ZS5ub3coKX1AZXhhbXBsZS5jb21gCiAgICBjb25zdCByZWdpc3RlcmVkID0gYXdhaXQgcG9zdCgnL2FwaS9hdXRoL3JlZ2lzdGVyJywgewogICAgICBlbWFpbCwKICAgICAgY29kZTogJzg4ODY2NicsCiAgICAgIHBhc3N3b3JkOiAnc2VjcmV0NjYnLAogICAgICBuYW1lOiAn5paw5YWL5ouJJywKICAgIH0pCiAgICBhc3NlcnQuZXF1YWwocmVnaXN0ZXJlZC5zdGF0dXMsIDIwMCkKICAgIGFzc2VydC5lcXVhbChyZWdpc3RlcmVkLmpzb24uZGF0YS51c2VyLmVtYWlsLCBlbWFpbCkKICAgIGFzc2VydC5vayhyZWdpc3RlcmVkLmpzb24uZGF0YS50b2tlbikKCiAgICBjb25zdCBkdXBsaWNhdGUgPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvcmVnaXN0ZXInLCB7CiAgICAgIGVtYWlsLAogICAgICBjb2RlOiAnODg4NjY2JywKICAgICAgcGFzc3dvcmQ6ICdzZWNyZXQ2NicsCiAgICAgIG5hbWU6ICfmlrDlhYvmi4knLAogICAgfSkKICAgIGFzc2VydC5lcXVhbChkdXBsaWNhdGUuc3RhdHVzLCA0MDkpCgogICAgY29uc3QgbG9naW4gPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvbG9naW4nLCB7IGVtYWlsLCBwYXNzd29yZDogJ3NlY3JldDY2JyB9KQogICAgYXNzZXJ0LmVxdWFsKGxvZ2luLnN0YXR1cywgMjAwKQogICAgYXNzZXJ0Lm9rKGxvZ2luLmpzb24uZGF0YS50b2tlbikKCiAgICBjb25zdCB3cm9uZ0NvZGUgPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvcmVnaXN0ZXInLCB7CiAgICAgIGVtYWlsOiBgeCR7RGF0ZS5ub3coKX1AZXhhbXBsZS5jb21gLAogICAgICBjb2RlOiAnMDAwMDAwJywKICAgICAgcGFzc3dvcmQ6ICdzZWNyZXQ2NicsCiAgICAgIG5hbWU6ICd4JywKICAgIH0pCiAgICBhc3NlcnQuZXF1YWwod3JvbmdDb2RlLnN0YXR1cywgNDAwKQogIH0pCgogIGl0KCfpgq7nrrHpqozor4HnoIHlj6/ku6Xph43nva7lr4bnoIEnLCBhc3luYyAoKSA9PiB7CiAgICBjb25zdCBlbWFpbCA9IGByZXNldCR7RGF0ZS5ub3coKX1AZXhhbXBsZS5jb21gCiAgICBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvcmVnaXN0ZXInLCB7IGVtYWlsLCBjb2RlOiAnODg4NjY2JywgcGFzc3dvcmQ6ICdmaXJzdDY2JywgbmFtZTogJ+mHjee9rua1i+ivlScgfSkKCiAgICBjb25zdCByZXNldCA9IGF3YWl0IHBvc3QoJy9hcGkvYXV0aC9yZXNldC1wYXNzd29yZCcsIHsgZW1haWwsIGNvZGU6ICc4ODg2NjYnLCBwYXNzd29yZDogJ3NlY29uZDY2JyB9KQogICAgYXNzZXJ0LmVxdWFsKHJlc2V0LnN0YXR1cywgMjAwKQoKICAgIGNvbnN0IG9sZExvZ2luID0gYXdhaXQgcG9zdCgnL2FwaS9hdXRoL2xvZ2luJywgeyBlbWFpbCwgcGFzc3dvcmQ6ICdmaXJzdDY2JyB9KQogICAgYXNzZXJ0LmVxdWFsKG9sZExvZ2luLnN0YXR1cywgNDAwKQogICAgY29uc3QgbmV3TG9naW4gPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvbG9naW4nLCB7IGVtYWlsLCBwYXNzd29yZDogJ3NlY29uZDY2JyB9KQogICAgYXNzZXJ0LmVxdWFsKG5ld0xvZ2luLnN0YXR1cywgMjAwKQoKICAgIGNvbnN0IHdyb25nQ29kZSA9IGF3YWl0IHBvc3QoJy9hcGkvYXV0aC9yZXNldC1wYXNzd29yZCcsIHsgZW1haWwsIGNvZGU6ICcwMDAwMDAnLCBwYXNzd29yZDogJ3RoaXJkNjY2JyB9KQogICAgYXNzZXJ0LmVxdWFsKHdyb25nQ29kZS5zdGF0dXMsIDQwMCkKICB9KQoKICBpdCgn5Y+q5pSv5oyB6YKu566x5rOo5YaM77yM6YKu566x6aqM6K+B56CB5Y+v55m75b2VJywgYXN5bmMgKCkgPT4gewogICAgY29uc3Qgbm9FbWFpbCA9IGF3YWl0IHBvc3QoJy9hcGkvYXV0aC9yZWdpc3RlcicsIHsgdXNlcm5hbWU6ICdub2VtYWlsJywgY29kZTogJzg4ODY2NicsIHBhc3N3b3JkOiAnc2VjcmV0NjYnIH0pCiAgICBhc3NlcnQuZXF1YWwobm9FbWFpbC5zdGF0dXMsIDQwMCkKCiAgICBjb25zdCBlbWFpbCA9IGBjb2RlbG9naW4ke0RhdGUubm93KCl9QGV4YW1wbGUuY29tYAogICAgYXdhaXQgcG9zdCgnL2FwaS9hdXRoL3JlZ2lzdGVyJywgeyBlbWFpbCwgY29kZTogJzg4ODY2NicsIHBhc3N3b3JkOiAnc2VjcmV0NjYnLCBuYW1lOiAn6aqM6K+B56CB55m75b2VJyB9KQoKICAgIGNvbnN0IHNlbnQgPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvc2VuZC1jb2RlJywgeyBlbWFpbCB9KQogICAgYXNzZXJ0LmVxdWFsKHNlbnQuc3RhdHVzLCAyMDApCiAgICBhc3NlcnQuZXF1YWwoc2VudC5qc29uLmRhdGEuY29kZSwgJzg4ODY2NicpCgogICAgY29uc3QgYmFkRW1haWwgPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvc2VuZC1jb2RlJywgeyBlbWFpbDogJzEzODAwMDAxMDA0JyB9KQogICAgYXNzZXJ0LmVxdWFsKGJhZEVtYWlsLnN0YXR1cywgNDAwKQoKICAgIGNvbnN0IGNvZGVMb2dpbiA9IGF3YWl0IHBvc3QoJy9hcGkvYXV0aC9sb2dpbicsIHsgZW1haWwsIGNvZGU6ICc4ODg2NjYnIH0pCiAgICBhc3NlcnQuZXF1YWwoY29kZUxvZ2luLnN0YXR1cywgMjAwKQogICAgYXNzZXJ0Lm9rKGNvZGVMb2dpbi5qc29uLmRhdGEudG9rZW4pCgogICAgY29uc3QgdW5rbm93biA9IGF3YWl0IHBvc3QoJy9hcGkvYXV0aC9sb2dpbicsIHsgZW1haWw6IGB1bmtub3duJHtEYXRlLm5vdygpfUBleGFtcGxlLmNvbWAsIGNvZGU6ICc4ODg2NjYnIH0pCiAgICBhc3NlcnQuZXF1YWwodW5rbm93bi5zdGF0dXMsIDQwMCkKICB9KQoKICBpdCgn5paw5rOo5YaM6LSm5Y+35Yid5aeL5YyW5a6M5pW05Zu+6Ym077yI5YWo6YOoIG5vbmXvvInkuJTnu5/orqHmjqXlj6Plj6/nlKgnLCBhc3luYyAoKSA9PiB7CiAgICBjb25zdCBlbWFpbCA9IGBjYXRhbG9nJHtEYXRlLm5vdygpfUBleGFtcGxlLmNvbWAKICAgIGNvbnN0IHJlZ2lzdGVyZWQgPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvcmVnaXN0ZXInLCB7CiAgICAgIGVtYWlsLCBjb2RlOiAnODg4NjY2JywgcGFzc3dvcmQ6ICdzZWNyZXQ2NicsIG5hbWU6ICfljaHmsaDmlrDkuronLAogICAgfSkKICAgIGFzc2VydC5lcXVhbChyZWdpc3RlcmVkLnN0YXR1cywgMjAwKQogICAgY29uc3QgdG9rZW4gPSByZWdpc3RlcmVkLmpzb24uZGF0YS50b2tlbgogICAgY29uc3QgdXNlcklkID0gcmVnaXN0ZXJlZC5qc29uLmRhdGEudXNlci5pZAogICAgY29uc3QgYXV0aCA9IHsgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBgQmVhcmVyICR7dG9rZW59YCB9IH0KCiAgICBjb25zdCBib290c3RyYXAgPSBhd2FpdCByZXF1ZXN0KCcvYXBpL2Jvb3RzdHJhcCcsIGF1dGgpCiAgICBhc3NlcnQuZXF1YWwoYm9vdHN0cmFwLnN0YXR1cywgMjAwKQogICAgY29uc3QgY2FyZHMgPSBib290c3RyYXAuanNvbi5kYXRhLmFyY2hpdmVDYXJkcwogICAgYXNzZXJ0LmVxdWFsKGNhcmRzLmxlbmd0aCwgMzIxKQogICAgYXNzZXJ0Lm9rKGNhcmRzLmV2ZXJ5KGNhcmQgPT4gY2FyZC5zdGF0ZSA9PT0gJ25vbmUnKSkKICAgIGFzc2VydC5vayhjYXJkcy5ldmVyeShjYXJkID0+IGNhcmQuY2F0YWxvZ0lkKSkKICAgIGFzc2VydC5vayhjYXJkcy5ldmVyeShjYXJkID0+IGNhcmQuaWQuc3RhcnRzV2l0aChgJHt1c2VySWR9X2ApKSkKCiAgICAvLyDph43lpI3nmbvlvZXml7bliJ3lp4vljJbluYLnrYnvvIzkuI3kvJrmj5LlhaXph43lpI3ljaEKICAgIGNvbnN0IHJlbG9naW4gPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvbG9naW4nLCB7IGVtYWlsLCBwYXNzd29yZDogJ3NlY3JldDY2JyB9KQogICAgYXNzZXJ0LmVxdWFsKHJlbG9naW4uc3RhdHVzLCAyMDApCiAgICBjb25zdCBhZ2FpbiA9IGF3YWl0IHJlcXVlc3QoJy9hcGkvYm9vdHN0cmFwJywgewogICAgICBoZWFkZXJzOiB7IEF1dGhvcml6YXRpb246IGBCZWFyZXIgJHtyZWxvZ2luLmpzb24uZGF0YS50b2tlbn1gIH0sCiAgICB9KQogICAgYXNzZXJ0LmVxdWFsKGFnYWluLmpzb24uZGF0YS5hcmNoaXZlQ2FyZHMubGVuZ3RoLCAzMjEpCgogICAgY29uc3Qgc3RhdHMgPSBhd2FpdCByZXF1ZXN0KCcvYXBpL2FyY2hpdmUvc3RhdHM/Z3JvdXA9YWxidW0nLCBhdXRoKQogICAgYXNzZXJ0LmVxdWFsKHN0YXRzLnN0YXR1cywgMjAwKQogICAgYXNzZXJ0LmVxdWFsKHN0YXRzLmpzb24uZGF0YS50b3RhbCwgMzIxKQogICAgYXNzZXJ0LmVxdWFsKHN0YXRzLmpzb24uZGF0YS5vd25lZCwgMCkKICAgIGFzc2VydC5lcXVhbChzdGF0cy5qc29uLmRhdGEucmF0ZSwgMCkKICAgIGFzc2VydC5vayhzdGF0cy5qc29uLmRhdGEuZ3JvdXBzLmxlbmd0aCA+IDApCiAgICBjb25zdCBieU1lbWJlciA9IGF3YWl0IHJlcXVlc3QoJy9hcGkvYXJjaGl2ZS9zdGF0cz9ncm91cD1tZW1iZXInLCBhdXRoKQogICAgYXNzZXJ0LmVxdWFsKGJ5TWVtYmVyLmpzb24uZGF0YS5ncm91cCwgJ21lbWJlcicpCiAgICBhc3NlcnQuZXF1YWwoYnlNZW1iZXIuanNvbi5kYXRhLnRvdGFsLCAzMjEpCiAgfSkKCiAgaXQoJ+WbvumJtOmHjeWkjeWNoeeUn+aIkOWHuueJqeiNieeov++8jOWPkeW4g+WQjuWPr+WPjeafpeWbvumJtOeKtuaAgScsIGFzeW5jICgpID0+IHsKICAgIC8vIOacqueZu+W9leWbnumAgOWIsCBkZW1vIOeUqOaIt++8jOmAieS4gOW8oOW3suacieWNoeagh+S4uiBkdXBsaWNhdGUKICAgIGNvbnN0IG1hcmtlZCA9IGF3YWl0IHBvc3QoJy9hcGkvYXJjaGl2ZS1jYXJkcy9rMDAxL3N0YXRlJywgeyBzdGF0ZTogJ2R1cGxpY2F0ZScgfSkKICAgIGFzc2VydC5lcXVhbChtYXJrZWQuc3RhdHVzLCAyMDApCiAgICBhc3NlcnQuZXF1YWwobWFya2VkLmpzb24uZGF0YS5zdGF0ZSwgJ2R1cGxpY2F0ZScpCgogICAgY29uc3QgZHJhZnQgPSBhd2FpdCBwb3N0KCcvYXBpL2FyY2hpdmUtY2FyZHMvazAwMS90by1pdGVtJykKICAgIGFzc2VydC5lcXVhbChkcmFmdC5zdGF0dXMsIDIwMCkKICAgIGFzc2VydC5lcXVhbChkcmFmdC5qc29uLmRhdGEuY2F0YWxvZ0lkLCAnazAwMScpCiAgICBhc3NlcnQuZXF1YWwoZHJhZnQuanNvbi5kYXRhLm1lbWJlciwgJ+apueephicpCiAgICBhc3NlcnQuZXF1YWwoZHJhZnQuanNvbi5kYXRhLmFsYnVtLCAn5Y+R5YWJ54mpJykKICAgIGFzc2VydC5vayhkcmFmdC5qc29uLmRhdGEuaW1nKQoKICAgIC8vIOmdniBkdXBsaWNhdGUg5Y2h5LiN6IO955Sf5oiQ6I2J56i/CiAgICBjb25zdCByZWplY3RlZCA9IGF3YWl0IHBvc3QoJy9hcGkvYXJjaGl2ZS1jYXJkcy9rMDAyL3RvLWl0ZW0nKQogICAgYXNzZXJ0LmVxdWFsKHJlamVjdGVkLnN0YXR1cywgNDA5KQoKICAgIGNvbnN0IHB1Ymxpc2hlZCA9IGF3YWl0IHBvc3QoJy9hcGkvaXRlbXMnLCB7CiAgICAgIHRpdGxlOiBkcmFmdC5qc29uLmRhdGEudGl0bGUsCiAgICAgIGNhdDogZHJhZnQuanNvbi5kYXRhLmNhdCwKICAgICAgcHJpY2U6IDEyMCwKICAgICAgaW1nOiBkcmFmdC5qc29uLmRhdGEuaW1nLAogICAgICBjYXRhbG9nX2lkOiBkcmFmdC5qc29uLmRhdGEuY2F0YWxvZ0lkLAogICAgICBjb25kaXRpb246ICflh6DkuY7lhajmlrAnLAogICAgICBhdHRyczogZHJhZnQuanNvbi5kYXRhLmF0dHJzLAogICAgfSkKICAgIGFzc2VydC5lcXVhbChwdWJsaXNoZWQuc3RhdHVzLCAyMDEpCiAgICBjb25zdCBpdGVtSWQgPSBwdWJsaXNoZWQuanNvbi5kYXRhLmlkCiAgICBhc3NlcnQuZXF1YWwocHVibGlzaGVkLmpzb24uZGF0YS5jYXRhbG9nSWQsICdrMDAxJykKICAgIGFzc2VydC5lcXVhbChwdWJsaXNoZWQuanNvbi5kYXRhLmNvbmRpdGlvbiwgJ+WHoOS5juWFqOaWsCcpCgogICAgY29uc3QgbGlzdCA9IGF3YWl0IHJlcXVlc3QoJy9hcGkvaXRlbXMnKQogICAgYXNzZXJ0Lm9rKGxpc3QuanNvbi5kYXRhLnNvbWUoaXRlbSA9PiBpdGVtLmlkID09PSBpdGVtSWQgJiYgaXRlbS5jYXRhbG9nSWQgPT09ICdrMDAxJykpCgogICAgLy8gZGVtbyDoh6rlt7Hlt7LmnInor6XljaHvvIhkdXBsaWNhdGXvvInvvIzkuI3mmK/nvLrlj6MKICAgIGNvbnN0IG93bmVyUmVsYXRlZCA9IGF3YWl0IHJlcXVlc3QoYC9hcGkvaXRlbXMvJHtpdGVtSWR9L3JlbGF0ZWQtY2FyZGApCiAgICBhc3NlcnQuZXF1YWwob3duZXJSZWxhdGVkLnN0YXR1cywgMjAwKQogICAgYXNzZXJ0LmVxdWFsKG93bmVyUmVsYXRlZC5qc29uLmRhdGEuc3RhdGUsICdkdXBsaWNhdGUnKQogICAgYXNzZXJ0LmVxdWFsKG93bmVyUmVsYXRlZC5qc29uLmRhdGEuaXNHYXAsIGZhbHNlKQoKICAgIC8vIOaWsOazqOWGjOi0puWPt+i/mOayoeaciei/meW8oOWNoe+8jOW6lOivhuWIq+S4uue8uuWPowogICAgY29uc3QgZW1haWwgPSBgcmVsYXRlZCR7RGF0ZS5ub3coKX1AZXhhbXBsZS5jb21gCiAgICBjb25zdCBmcmVzaCA9IGF3YWl0IHBvc3QoJy9hcGkvYXV0aC9yZWdpc3RlcicsIHsgZW1haWwsIGNvZGU6ICc4ODg2NjYnLCBwYXNzd29yZDogJ3NlY3JldDY2JywgbmFtZTogJ+aWsOS5sOWuticgfSkKICAgIGNvbnN0IGZyZXNoQXV0aCA9IHsgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBgQmVhcmVyICR7ZnJlc2guanNvbi5kYXRhLnRva2VufWAgfSB9CiAgICBjb25zdCBidXllclJlbGF0ZWQgPSBhd2FpdCByZXF1ZXN0KGAvYXBpL2l0ZW1zLyR7aXRlbUlkfS9yZWxhdGVkLWNhcmRgLCBmcmVzaEF1dGgpCiAgICBhc3NlcnQuZXF1YWwoYnV5ZXJSZWxhdGVkLmpzb24uZGF0YS5jYXRhbG9nSWQsICdrMDAxJykKICAgIGFzc2VydC5lcXVhbChidXllclJlbGF0ZWQuanNvbi5kYXRhLnN0YXRlLCAnbm9uZScpCiAgICBhc3NlcnQuZXF1YWwoYnV5ZXJSZWxhdGVkLmpzb24uZGF0YS5pc0dhcCwgdHJ1ZSkKCiAgICAvLyDml6DlhbPogZTllYblk4Hov5Tlm54gbnVsbAogICAgY29uc3Qgbm9DYXRhbG9nID0gYXdhaXQgcG9zdCgnL2FwaS9pdGVtcycsIHsgdGl0bGU6ICfmma7pgJrlkajovrknLCBjYXQ6ICflhbbku5YnLCBwcmljZTogMTAgfSkKICAgIGNvbnN0IG51bGxSZWxhdGVkID0gYXdhaXQgcmVxdWVzdChgL2FwaS9pdGVtcy8ke25vQ2F0YWxvZy5qc29uLmRhdGEuaWR9L3JlbGF0ZWQtY2FyZGApCiAgICBhc3NlcnQuZXF1YWwobnVsbFJlbGF0ZWQuanNvbi5kYXRhLCBudWxsKQogIH0pCgogIGl0KCflk4HnsbvmianlsZXkuI7liqjmgIHlsZ7mgKfvvJrmlrDlop7lk4HnsbvkuI4gYXR0cnMvY29uZGl0aW9uIOS/neWtmCcsIGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGNhdGVnb3JpZXMgPSBhd2FpdCByZXF1ZXN0KCcvYXBpL2NhdGVnb3JpZXMnKQogICAgYXNzZXJ0LmVxdWFsKGNhdGVnb3JpZXMuc3RhdHVzLCAyMDApCiAgICBjb25zdCBuYW1lcyA9IGNhdGVnb3JpZXMuanNvbi5kYXRhLm1hcChpdGVtID0+IGl0ZW0ubmFtZSkKICAgIGFzc2VydC5vayhbJ+Wwj+WNoScsICflpKfnjovmiYcnLCAn5LiT6L6RJywgJ21pbml0ZWVuJywgJ+WPkeWFieeJqScsICflupTmj7Tmo5InLCAn566h55CG57uE5ZGo6L65JywgJ+WFtuS7liddLmV2ZXJ5KG5hbWUgPT4gbmFtZXMuaW5jbHVkZXMobmFtZSkpKQogICAgY29uc3Qgc21hbGxDYXJkID0gY2F0ZWdvcmllcy5qc29uLmRhdGEuZmluZChpdGVtID0+IGl0ZW0ubmFtZSA9PT0gJ+Wwj+WNoScpCiAgICBhc3NlcnQub2soc21hbGxDYXJkLmZpZWxkcy5zb21lKGZpZWxkID0+IGZpZWxkLmtleSA9PT0gJ21lbWJlcicpKQoKICAgIGNvbnN0IGNyZWF0ZWQgPSBhd2FpdCBwb3N0KCcvYXBpL2l0ZW1zJywgewogICAgICB0aXRsZTogJ+S4gOS7o+W6lOaPtOajkicsCiAgICAgIGNhdDogJ+W6lOaPtOajkicsCiAgICAgIHByaWNlOiAzMDAsCiAgICAgIGNvbmRpdGlvbjogJ+WFqOaWsOacquaLhicsCiAgICAgIGF0dHJzOiB7IGJhdGNoOiAn5LiA5LujJywgZ3JvdXA6ICdTRVZFTlRFRU4nIH0sCiAgICB9KQogICAgYXNzZXJ0LmVxdWFsKGNyZWF0ZWQuc3RhdHVzLCAyMDEpCiAgICBhc3NlcnQuZXF1YWwoY3JlYXRlZC5qc29uLmRhdGEuY29uZGl0aW9uLCAn5YWo5paw5pyq5ouGJykKICAgIGFzc2VydC5kZWVwRXF1YWwoY3JlYXRlZC5qc29uLmRhdGEuYXR0cnMsIHsgYmF0Y2g6ICfkuIDku6MnLCBncm91cDogJ1NFVkVOVEVFTicgfSkKCiAgICAvLyDlv4XloavliqjmgIHlsZ7mgKfnvLrlpLHml7bmi5Lnu50KICAgIGNvbnN0IGludmFsaWQgPSBhd2FpdCBwb3N0KCcvYXBpL2l0ZW1zJywgewogICAgICB0aXRsZTogJ+e8uuaIkOWRmOeahOWwj+WNoScsIGNhdDogJ+Wwj+WNoScsIHByaWNlOiAxMCwgYXR0cnM6IHsgdmVyc2lvbjogJ0hNVicgfSwKICAgIH0pCiAgICBhc3NlcnQuZXF1YWwoaW52YWxpZC5zdGF0dXMsIDQwMCkKICB9KQoKICBpdCgn5aSa55So5oi35oOz6KaB54us56uL6K6w5b2V77yM5LqS5LiN5b2x5ZON5LiUIHdhbnRlZENvdW50IOato+ehricsIGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGl0ZW0gPSBhd2FpdCBwb3N0KCcvYXBpL2l0ZW1zJywgeyB0aXRsZTogJ+WkmuS6uuaDs+imgea1i+ivlScsIGNhdDogJ+Wwj+WNoScsIHByaWNlOiA1MCB9KQogICAgY29uc3QgaWQgPSBpdGVtLmpzb24uZGF0YS5pZAoKICAgIGNvbnN0IGZpcnN0ID0gYXdhaXQgcG9zdChgL2FwaS9pdGVtcy8ke2lkfS93YW50ZWRgLCB7IHdhbnRlZDogdHJ1ZSB9KQogICAgYXNzZXJ0LmVxdWFsKGZpcnN0Lmpzb24uZGF0YS5taW5lV2FudGVkLCB0cnVlKQogICAgYXNzZXJ0LmVxdWFsKGZpcnN0Lmpzb24uZGF0YS53YW50ZWRDb3VudCwgMSkKCiAgICBjb25zdCBlbWFpbCA9IGB3YW50cyR7RGF0ZS5ub3coKX1AZXhhbXBsZS5jb21gCiAgICBjb25zdCBzZWNvbmQgPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvcmVnaXN0ZXInLCB7IGVtYWlsLCBjb2RlOiAnODg4NjY2JywgcGFzc3dvcmQ6ICdzZWNyZXQ2NicsIG5hbWU6ICfnrKzkuozkuKrmg7PopoEnIH0pCiAgICBjb25zdCBhdXRoID0geyBoZWFkZXJzOiB7IEF1dGhvcml6YXRpb246IGBCZWFyZXIgJHtzZWNvbmQuanNvbi5kYXRhLnRva2VufWAgfSB9CiAgICBjb25zdCBiZWZvcmUgPSBhd2FpdCByZXF1ZXN0KGAvYXBpL2l0ZW1zLyR7aWR9YCwgYXV0aCkKICAgIGFzc2VydC5lcXVhbChiZWZvcmUuanNvbi5kYXRhLm1pbmVXYW50ZWQsIGZhbHNlKQogICAgYXNzZXJ0LmVxdWFsKGJlZm9yZS5qc29uLmRhdGEud2FudGVkQ291bnQsIDEpCgogICAgY29uc3Qgc2Vjb25kV2FudCA9IGF3YWl0IHJlcXVlc3QoYC9hcGkvaXRlbXMvJHtpZH0vd2FudGVkYCwgewogICAgICBtZXRob2Q6ICdQT1NUJywKICAgICAgaGVhZGVyczogeyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nLCAuLi5hdXRoLmhlYWRlcnMgfSwKICAgICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyB3YW50ZWQ6IHRydWUgfSksCiAgICB9KQogICAgYXNzZXJ0LmVxdWFsKHNlY29uZFdhbnQuanNvbi5kYXRhLm1pbmVXYW50ZWQsIHRydWUpCiAgICBhc3NlcnQuZXF1YWwoc2Vjb25kV2FudC5qc29uLmRhdGEud2FudGVkQ291bnQsIDIpCgogICAgY29uc3QgZmlyc3RPZmYgPSBhd2FpdCBwb3N0KGAvYXBpL2l0ZW1zLyR7aWR9L3dhbnRlZGAsIHsgd2FudGVkOiBmYWxzZSB9KQogICAgYXNzZXJ0LmVxdWFsKGZpcnN0T2ZmLmpzb24uZGF0YS5taW5lV2FudGVkLCBmYWxzZSkKICAgIGFzc2VydC5lcXVhbChmaXJzdE9mZi5qc29uLmRhdGEud2FudGVkQ291bnQsIDEpCiAgICBjb25zdCBzZWNvbmRTdGlsbCA9IGF3YWl0IHJlcXVlc3QoYC9hcGkvaXRlbXMvJHtpZH1gLCBhdXRoKQogICAgYXNzZXJ0LmVxdWFsKHNlY29uZFN0aWxsLmpzb24uZGF0YS5taW5lV2FudGVkLCB0cnVlKQogICAgY29uc3Qgd2FudGVkTGlzdCA9IGF3YWl0IHJlcXVlc3QoJy9hcGkvaXRlbXM/d2FudGVkPTEnLCBhdXRoKQogICAgYXNzZXJ0Lm9rKHdhbnRlZExpc3QuanNvbi5kYXRhLnNvbWUocm93ID0+IHJvdy5pZCA9PT0gaWQpKQogIH0pCgogIGl0KCfkuIvljZXkuovliqHvvJrllYblk4HllK7lh7rjgIHlhpkgc29sZF9pdGVtc+OAgemHjeWkjeS4i+WNlSA0MDknLCBhc3luYyAoKSA9PiB7CiAgICBjb25zdCBpdGVtID0gYXdhaXQgcG9zdCgnL2FwaS9pdGVtcycsIHsgdGl0bGU6ICfkuIvljZXkuovliqHllYblk4EnLCBjYXQ6ICflupTmj7Tmo5InLCBwcmljZTogMjg4IH0pCiAgICBjb25zdCBpZCA9IGl0ZW0uanNvbi5kYXRhLmlkCiAgICBjb25zdCBvcmRlciA9IGF3YWl0IHBvc3QoJy9hcGkvb3JkZXJzJywgeyBpdGVtSWQ6IGlkIH0pCiAgICBhc3NlcnQuZXF1YWwob3JkZXIuc3RhdHVzLCAyMDEpCiAgICBhc3NlcnQuZXF1YWwob3JkZXIuanNvbi5kYXRhLnN0YXR1cywgJ+W+heWPkei0pycpCiAgICBhc3NlcnQuZXF1YWwob3JkZXIuanNvbi5kYXRhLml0ZW1JZCwgaWQpCgogICAgY29uc3QgbGlzdCA9IGF3YWl0IHJlcXVlc3QoJy9hcGkvaXRlbXMnKQogICAgYXNzZXJ0Lm9rKCFsaXN0Lmpzb24uZGF0YS5zb21lKHJvdyA9PiByb3cuaWQgPT09IGlkKSkKICAgIGFzc2VydC5lcXVhbCgoYXdhaXQgcmVxdWVzdChgL2FwaS9pdGVtcy8ke2lkfWApKS5zdGF0dXMsIDQwNCkKICAgIGNvbnN0IGJvb3QgPSBhd2FpdCByZXF1ZXN0KCcvYXBpL2Jvb3RzdHJhcCcpCiAgICBhc3NlcnQub2soYm9vdC5qc29uLmRhdGEuc29sZEl0ZW1zLnNvbWUocm93ID0+IHJvdy50aXRsZSA9PT0gJ+S4i+WNleS6i+WKoeWVhuWTgScpKQogICAgYXNzZXJ0LmVxdWFsKChhd2FpdCBwb3N0KCcvYXBpL29yZGVycycsIHsgaXRlbUlkOiBpZCB9KSkuc3RhdHVzLCA0MDkpCiAgfSkKCiAgaXQoJ+WIoOmZpOWVhuWTgeaUueS4uui9r+S4i+aetu+8jOeJqeeQhuiusOW9leS/neeVmScsIGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGl0ZW0gPSBhd2FpdCBwb3N0KCcvYXBpL2l0ZW1zJywgeyB0aXRsZTogJ+i9r+S4i+aetua1i+ivlScsIGNhdDogJ+WFtuS7licsIHByaWNlOiAxIH0pCiAgICBjb25zdCBpZCA9IGl0ZW0uanNvbi5kYXRhLmlkCiAgICBjb25zdCBkZWwgPSBhd2FpdCByZXF1ZXN0KGAvYXBpL2l0ZW1zLyR7aWR9YCwgeyBtZXRob2Q6ICdERUxFVEUnIH0pCiAgICBhc3NlcnQuZXF1YWwoZGVsLnN0YXR1cywgMjAwKQogICAgYXNzZXJ0LmVxdWFsKChhd2FpdCByZXF1ZXN0KGAvYXBpL2l0ZW1zLyR7aWR9YCkpLnN0YXR1cywgNDA0KQogICAgY29uc3QgbGlzdCA9IGF3YWl0IHJlcXVlc3QoJy9hcGkvaXRlbXMnKQogICAgYXNzZXJ0Lm9rKCFsaXN0Lmpzb24uZGF0YS5zb21lKHJvdyA9PiByb3cuaWQgPT09IGlkKSkKICB9KQoKICBpdCgn5Zu+54mH5LiK5Lyg5LiO6Z2Z5oCB6K6/6ZeuJywgYXN5bmMgKCkgPT4gewogICAgY29uc3QgcG5nID0gYXdhaXQgc2hhcnAoewogICAgICBjcmVhdGU6IHsgd2lkdGg6IDQsIGhlaWdodDogNCwgY2hhbm5lbHM6IDMsIGJhY2tncm91bmQ6IHsgcjogMjU1LCBnOiAwLCBiOiAwIH0gfSwKICAgIH0pLnBuZygpLnRvQnVmZmVyKCkKICAgIGNvbnN0IGJvdW5kYXJ5ID0gJy0tLS1sZi10ZXN0LWJvdW5kYXJ5JwogICAgY29uc3QgYm9keSA9IEJ1ZmZlci5jb25jYXQoWwogICAgICBCdWZmZXIuZnJvbShgLS0ke2JvdW5kYXJ5fVxyXG5Db250ZW50LURpc3Bvc2l0aW9uOiBmb3JtLWRhdGE7IG5hbWU9ImZpbGUiOyBmaWxlbmFtZT0iYS5wbmciXHJcbkNvbnRlbnQtVHlwZTogaW1hZ2UvcG5nXHJcblxyXG5gKSwKICAgICAgcG5nLAogICAgICBCdWZmZXIuZnJvbShgXHJcbi0tJHtib3VuZGFyeX0tLVxyXG5gKSwKICAgIF0pCiAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaChgJHtCQVNFfS9hcGkvdXBsb2FkYCwgewogICAgICBtZXRob2Q6ICdQT1NUJywKICAgICAgaGVhZGVyczogeyAnQ29udGVudC1UeXBlJzogYG11bHRpcGFydC9mb3JtLWRhdGE7IGJvdW5kYXJ5PSR7Ym91bmRhcnl9YCB9LAogICAgICBib2R5LAogICAgfSkKICAgIGFzc2VydC5lcXVhbChyZXMuc3RhdHVzLCAyMDApCiAgICBjb25zdCBqc29uID0gYXdhaXQgcmVzLmpzb24oKQogICAgYXNzZXJ0LmVxdWFsKGpzb24uY29kZSwgMjAwKQogICAgYXNzZXJ0Lm9rKGpzb24uZGF0YS51cmwuc3RhcnRzV2l0aCgnL3N0YXRpYy91cGxvYWRzLycpKQogICAgYXNzZXJ0LmVxdWFsKGpzb24uZGF0YS53aWR0aCwgNCkKICAgIGNvbnN0IHN0YXRpY1JlcyA9IGF3YWl0IGZldGNoKEJBU0UgKyBqc29uLmRhdGEudXJsKQogICAgYXNzZXJ0LmVxdWFsKHN0YXRpY1Jlcy5zdGF0dXMsIDIwMCkKICAgIGFzc2VydC5lcXVhbChzdGF0aWNSZXMuaGVhZGVycy5nZXQoJ2NvbnRlbnQtdHlwZScpLCAnaW1hZ2UvcG5nJykKCiAgICAvLyDpnZ7lm77niYfmlofku7bmi5Lnu50KICAgIGNvbnN0IGJhZCA9IGF3YWl0IGZldGNoKGAke0JBU0V9L2FwaS91cGxvYWRgLCB7CiAgICAgIG1ldGhvZDogJ1BPU1QnLAogICAgICBoZWFkZXJzOiB7ICdDb250ZW50LVR5cGUnOiBgbXVsdGlwYXJ0L2Zvcm0tZGF0YTsgYm91bmRhcnk9JHtib3VuZGFyeX1gIH0sCiAgICAgIGJvZHk6IEJ1ZmZlci5mcm9tKGAtLSR7Ym91bmRhcnl9XHJcbkNvbnRlbnQtRGlzcG9zaXRpb246IGZvcm0tZGF0YTsgbmFtZT0iZmlsZSI7IGZpbGVuYW1lPSJhLnR4dCJcclxuXHJcbmhlbGxvXHJcbi0tJHtib3VuZGFyeX0tLVxyXG5gKSwKICAgIH0pCiAgICBhc3NlcnQuZXF1YWwoYmFkLnN0YXR1cywgNDAwKQogIH0pCgogIGl0KCfmj5DkuqTkuL7miqXkuI7lr4bnoIHnmbvlvZXlpLHotKXplIHlrponLCBhc3luYyAoKSA9PiB7CiAgICBjb25zdCByZXBvcnQgPSBhd2FpdCBwb3N0KCcvYXBpL3JlcG9ydHMnLCB7CiAgICAgIHRhcmdldFR5cGU6ICdpdGVtcycsIHRhcmdldElkOiAnMTAwMScsIHJlYXNvbjogJ+a1i+ivleS4vuaKpScsCiAgICB9KQogICAgYXNzZXJ0LmVxdWFsKHJlcG9ydC5zdGF0dXMsIDIwMSkKICAgIGFzc2VydC5lcXVhbChyZXBvcnQuanNvbi5kYXRhLnN0YXR1cywgJ3BlbmRpbmcnKQoKICAgIGNvbnN0IGVtYWlsID0gYGxvY2ske0RhdGUubm93KCl9QGV4YW1wbGUuY29tYAogICAgYXdhaXQgcG9zdCgnL2FwaS9hdXRoL3JlZ2lzdGVyJywgeyBlbWFpbCwgY29kZTogJzg4ODY2NicsIHBhc3N3b3JkOiAnc2VjcmV0NjYnLCBuYW1lOiAn6ZSB5a6a5rWL6K+VJyB9KQogICAgZm9yIChsZXQgaSA9IDA7IGkgPCA1OyBpKyspIHsKICAgICAgY29uc3Qgd3JvbmcgPSBhd2FpdCBwb3N0KCcvYXBpL2F1dGgvbG9naW4nLCB7IGVtYWlsLCBwYXNzd29yZDogJ3dyb25nLXBhc3N3b3JkJyB9KQogICAgICBhc3NlcnQuZXF1YWwod3Jvbmcuc3RhdHVzLCA0MDApCiAgICB9CiAgICBjb25zdCBibG9ja2VkID0gYXdhaXQgcG9zdCgnL2FwaS9hdXRoL2xvZ2luJywgeyBlbWFpbCwgcGFzc3dvcmQ6ICdzZWNyZXQ2NicgfSkKICAgIGFzc2VydC5lcXVhbChibG9ja2VkLnN0YXR1cywgNDI5KQogIH0pCgogIGl0KCfnlKjmiLfmkJzntKLov5Tlm57lrozmlbQgYmFzZTY0IOWktOWDj++8jOeUqOaIt+S4u+mhteWPr+afpeeciyBUQSDnmoTlnKjllK7pl7Lnva4nLCBhc3luYyAoKSA9PiB7CiAgICAvLyDmnoTpgKDkuIDlvKDljovnvKnlkI7ku43ov5zotoUgNTAwIOWtl+espueahOWktOWDj++8jOmqjOivgeS4jeWGjeiiq+aIquaWreaIkOaWh+Wtl+WNoOS9jQogICAgY29uc3QgcmF3ID0gQnVmZmVyLmFsbG9jKDMyMCAqIDMyMCAqIDMpCiAgICBmb3IgKGxldCBpID0gMDsgaSA8IHJhdy5sZW5ndGg7IGkrKykgewogICAgICByYXdbaV0gPSAoaSAqIDM3ICsgTWF0aC5mbG9vcihpIC8gNykpICUgMjU2CiAgICB9CiAgICBjb25zdCBwbmcgPSBhd2FpdCBzaGFycChyYXcsIHsgcmF3OiB7IHdpZHRoOiAzMjAsIGhlaWdodDogMzIwLCBjaGFubmVsczogMyB9IH0pLnBuZygpLnRvQnVmZmVyKCkKICAgIGNvbnN0IHByb2ZpbGUgPSBhd2FpdCBwdXQoJy9hcGkvcHJvZmlsZScsIHsKICAgICAgbmFtZTogJ+WktOWDj+a1i+ivlScsCiAgICAgIGJpbzogJ+S4u+mhteeugOS7iycsCiAgICAgIGF2YXRhcjogYGRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCwke3BuZy50b1N0cmluZygnYmFzZTY0Jyl9YCwKICAgIH0pCiAgICBhc3NlcnQuZXF1YWwocHJvZmlsZS5zdGF0dXMsIDIwMCkKCiAgICBjb25zdCBzZWFyY2ggPSBhd2FpdCByZXF1ZXN0KCcvYXBpL3VzZXJzL3NlYXJjaD9xPeWktOWDj+a1i+ivlScpCiAgICBhc3NlcnQuZXF1YWwoc2VhcmNoLnN0YXR1cywgMjAwKQogICAgY29uc3QgaGl0ID0gc2VhcmNoLmpzb24uZGF0YS5maW5kKHVzZXIgPT4gdXNlci5uYW1lID09PSAn5aS05YOP5rWL6K+VJykKICAgIGFzc2VydC5vayhoaXQpCiAgICBhc3NlcnQub2soaGl0LmF2YXRhci5zdGFydHNXaXRoKCdkYXRhOmltYWdlL2pwZWc7YmFzZTY0LCcpKQogICAgYXNzZXJ0Lm9rKGhpdC5hdmF0YXIubGVuZ3RoID4gNTAwLCAnYmFzZTY0IOWktOWDj+S4jeW6lOiiqyA1MDAg5a2X56ym5LiK6ZmQ5oiq5patJykKICAgIGFzc2VydC5lcXVhbChoaXQuYmlvLCAn5Li76aG1566A5LuLJykKCiAgICBjb25zdCBwYWdlID0gYXdhaXQgcmVxdWVzdChgL2FwaS91c2Vycy8ke2hpdC5pZH1gKQogICAgYXNzZXJ0LmVxdWFsKHBhZ2Uuc3RhdHVzLCAyMDApCiAgICBhc3NlcnQuZXF1YWwocGFnZS5qc29uLmRhdGEudXNlci5uYW1lLCAn5aS05YOP5rWL6K+VJykKICAgIGFzc2VydC5lcXVhbChwYWdlLmpzb24uZGF0YS51c2VyLmF2YXRhciwgaGl0LmF2YXRhcikKICAgIGFzc2VydC5lcXVhbChwYWdlLmpzb24uZGF0YS51c2VyLm9uU2FsZUNvdW50LCBwYWdlLmpzb24uZGF0YS5pdGVtcy5sZW5ndGgpCiAgICBhc3NlcnQub2soQXJyYXkuaXNBcnJheShwYWdlLmpzb24uZGF0YS5pdGVtcykpCiAgICBhc3NlcnQub2socGFnZS5qc29uLmRhdGEuaXRlbXMuZXZlcnkoaXRlbSA9PiBpdGVtLm93bmVySWQgPT09IGhpdC5pZCkpCiAgICBhc3NlcnQub2socGFnZS5qc29uLmRhdGEuaXRlbXMuZXZlcnkoaXRlbSA9PiBpdGVtLnNlbGxlciA9PT0gaGl0Lm5hbWUpLCAn5Li76aG15ZWG5ZOB5LiN6IO95pi+56S65oiQ5Yir55qE6Jma5ouf5Y2W5a62JykKICAgIGFzc2VydC5vayhwYWdlLmpzb24uZGF0YS5pdGVtcy5ldmVyeShpdGVtID0+ICd3YW50ZWRDb3VudCcgaW4gaXRlbSAmJiAnbWluZVdhbnRlZCcgaW4gaXRlbSkpCgogICAgYXNzZXJ0LmVxdWFsKChhd2FpdCByZXF1ZXN0KCcvYXBpL3VzZXJzLzk5OTk5OScpKS5zdGF0dXMsIDQwNCkKICB9KQp9KQo=
+import assert from 'node:assert/strict'
+import { spawn } from 'node:child_process'
+import { rmSync } from 'node:fs'
+import { join } from 'node:path'
+import { after, before, describe, it } from 'node:test'
+import sharp from 'sharp'
+
+const PORT = 3998
+const BASE = `http://127.0.0.1:${PORT}`
+const DB_FILE = join(process.cwd(), 'data', `test-${process.pid}.db`)
+
+let child
+
+async function request(path, options) {
+  const res = await fetch(BASE + path, options)
+  const json = await res.json()
+  return { status: res.status, json }
+}
+
+function send(path, method, body) {
+  return request(path, {
+    method,
+    headers: { 'Content-Type': 'application/json' },
+    body: body === undefined ? undefined : JSON.stringify(body),
+  })
+}
+
+const post = (path, body) => send(path, 'POST', body)
+const put = (path, body) => send(path, 'PUT', body)
+
+before(async () => {
+  child = spawn(process.execPath, ['src/server.js'], {
+    cwd: process.cwd(),
+    env: { ...process.env, PORT: String(PORT), DB_FILE, SMTP_HOST: '', SMTP_USER: '', SMTP_PASS: '' },
+    stdio: 'ignore',
+  })
+  for (let i = 0; i < 50; i++) {
+    try {
+      const res = await fetch(`${BASE}/api/health`)
+      if (res.ok) {
+        return
+      }
+    }
+    catch {
+      // 等待服务启动
+    }
+    await new Promise(resolve => setTimeout(resolve, 200))
+  }
+  throw new Error('API 服务未能启动')
+})
+
+after(() => {
+  child?.kill()
+  for (const suffix of ['', '-wal', '-shm']) {
+    try {
+      rmSync(DB_FILE + suffix)
+    }
+    catch {
+      // 文件不存在时忽略
+    }
+  }
+})
+
+describe('L-FAMILY API', () => {
+  it('健康检查返回 sqlite 模式', async () => {
+    const { status, json } = await request('/api/health')
+    assert.equal(status, 200)
+    assert.equal(json.code, 200)
+    assert.equal(json.data.db, 'sqlite')
+  })
+
+  it('bootstrap 返回种子数据且顺序稳定', async () => {
+    const { json } = await request('/api/bootstrap')
+    assert.equal(json.data.items.length, 68)
+    assert.equal(json.data.items[0].id, 1001)
+    assert.equal(json.data.archiveCards.length, 321)
+    assert.equal(json.data.archiveCards[0].id, 'k001')
+    assert.equal(json.data.chatThreads.length, 4)
+    assert.deepEqual(json.data.browseHistoryIds, [1, 3, 2, 5])
+  })
+
+  it('地址表单：新增、编辑、设默认、删除', async () => {
+    const created = await post('/api/addresses', { name: '测试用户', phone: '13800000000', detail: '广州市天河区体育西路 88 号', isDefault: true })
+    assert.equal(created.status, 201)
+    assert.equal(created.json.data.isDefault, true)
+    const id = created.json.data.id
+
+    const updated = await put(`/api/addresses/${id}`, { name: '测试用户2', phone: '13900000000', detail: '深圳市南山区科技园 1 号' })
+    assert.equal(updated.json.data.name, '测试用户2')
+    assert.equal(updated.json.data.short, '深圳市南山区')
+
+    const deleted = await request(`/api/addresses/${id}`, { method: 'DELETE' })
+    assert.equal(deleted.json.code, 200)
+  })
+
+  it('发布商品后可编辑、想要、下架', async () => {
+    const created = await post('/api/items', { title: '测试出物', cat: '小卡', price: 66, swap: true, shipping: '包邮', img: '/x.jpg' })
+    assert.equal(created.status, 201)
+    const id = created.json.data.id
+    assert.equal(created.json.data.seller, '蓝粉卡册主')
+
+    const updated = await put(`/api/items/${id}`, { price: 88, title: '改价后的出物' })
+    assert.equal(updated.json.data.price, 88)
+
+    const wanted = await post(`/api/items/${id}/wanted`, { wanted: true })
+    assert.equal(wanted.json.data.wanted, true)
+
+    const list = await request('/api/items?mine=1')
+    assert.ok(list.json.data.some(item => item.id === id))
+
+    const deleted = await request(`/api/items/${id}`, { method: 'DELETE' })
+    assert.equal(deleted.json.code, 200)
+    const detail = await request(`/api/items/${id}`)
+    assert.equal(detail.status, 404)
+  })
+
+  it('搜索历史去重置顶', async () => {
+    await post('/api/search-history', { keyword: '橹穆' })
+    await post('/api/search-history', { keyword: '尹净汉' })
+    const res = await post('/api/search-history', { keyword: '橹穆' })
+    assert.equal(res.json.data[0], '橹穆')
+    assert.equal(res.json.data.filter(keyword => keyword === '橹穆').length, 1)
+  })
+
+  it('浏览记录去重且最新的排在最前面', async () => {
+    await post('/api/browse-history', { itemId: 4 })
+    const res = await post('/api/browse-history', { itemId: 1 })
+    assert.equal(res.json.data[0], 1)
+    assert.equal(new Set(res.json.data).size, res.json.data.length)
+  })
+
+  it('订单评价会写入评价并完成订单', async () => {
+    const res = await post('/api/orders/o2/review', { rating: 5, content: '包装很好' })
+    assert.equal(res.json.data.order.status, '已完成')
+    assert.equal(res.json.data.review.text, '包装很好')
+
+    const reviews = await request('/api/reviews')
+    assert.ok(reviews.json.data.some(review => review.text === '包装很好'))
+  })
+
+  it('聊天消息落库并更新会话预览', async () => {
+    const res = await post(`/api/chats/${encodeURIComponent('小卡收纳中')}/messages`, { text: '在吗' })
+    assert.equal(res.json.data.text, '在吗')
+    const threads = await request('/api/chats/threads')
+    const thread = threads.json.data.find(item => item.seller === '小卡收纳中')
+    assert.equal(thread.preview, '在吗')
+  })
+
+  it('邮箱注册后可登录，重复邮箱被拒绝', async () => {
+    const email = `fan${Date.now()}@example.com`
+    const registered = await post('/api/auth/register', {
+      email,
+      code: '888666',
+      password: 'secret66',
+      name: '新克拉',
+    })
+    assert.equal(registered.status, 200)
+    assert.equal(registered.json.data.user.email, email)
+    assert.ok(registered.json.data.token)
+
+    const duplicate = await post('/api/auth/register', {
+      email,
+      code: '888666',
+      password: 'secret66',
+      name: '新克拉',
+    })
+    assert.equal(duplicate.status, 409)
+
+    const login = await post('/api/auth/login', { email, password: 'secret66' })
+    assert.equal(login.status, 200)
+    assert.ok(login.json.data.token)
+
+    const wrongCode = await post('/api/auth/register', {
+      email: `x${Date.now()}@example.com`,
+      code: '000000',
+      password: 'secret66',
+      name: 'x',
+    })
+    assert.equal(wrongCode.status, 400)
+  })
+
+  it('邮箱验证码可以重置密码', async () => {
+    const email = `reset${Date.now()}@example.com`
+    await post('/api/auth/register', { email, code: '888666', password: 'first66', name: '重置测试' })
+
+    const reset = await post('/api/auth/reset-password', { email, code: '888666', password: 'second66' })
+    assert.equal(reset.status, 200)
+
+    const oldLogin = await post('/api/auth/login', { email, password: 'first66' })
+    assert.equal(oldLogin.status, 400)
+    const newLogin = await post('/api/auth/login', { email, password: 'second66' })
+    assert.equal(newLogin.status, 200)
+
+    const wrongCode = await post('/api/auth/reset-password', { email, code: '000000', password: 'third666' })
+    assert.equal(wrongCode.status, 400)
+  })
+
+  it('只支持邮箱注册，邮箱验证码可登录', async () => {
+    const noEmail = await post('/api/auth/register', { username: 'noemail', code: '888666', password: 'secret66' })
+    assert.equal(noEmail.status, 400)
+
+    const email = `codelogin${Date.now()}@example.com`
+    await post('/api/auth/register', { email, code: '888666', password: 'secret66', name: '验证码登录' })
+
+    const sent = await post('/api/auth/send-code', { email })
+    assert.equal(sent.status, 200)
+    assert.equal(sent.json.data.code, '888666')
+
+    const badEmail = await post('/api/auth/send-code', { email: '13800001004' })
+    assert.equal(badEmail.status, 400)
+
+    const codeLogin = await post('/api/auth/login', { email, code: '888666' })
+    assert.equal(codeLogin.status, 200)
+    assert.ok(codeLogin.json.data.token)
+
+    const unknown = await post('/api/auth/login', { email: `unknown${Date.now()}@example.com`, code: '888666' })
+    assert.equal(unknown.status, 400)
+  })
+
+  it('新注册账号初始化完整图鉴（全部 none）且统计接口可用', async () => {
+    const email = `catalog${Date.now()}@example.com`
+    const registered = await post('/api/auth/register', {
+      email, code: '888666', password: 'secret66', name: '卡池新人',
+    })
+    assert.equal(registered.status, 200)
+    const token = registered.json.data.token
+    const userId = registered.json.data.user.id
+    const auth = { headers: { Authorization: `Bearer ${token}` } }
+
+    const bootstrap = await request('/api/bootstrap', auth)
+    assert.equal(bootstrap.status, 200)
+    const cards = bootstrap.json.data.archiveCards
+    assert.equal(cards.length, 321)
+    assert.ok(cards.every(card => card.state === 'none'))
+    assert.ok(cards.every(card => card.catalogId))
+    assert.ok(cards.every(card => card.id.startsWith(`${userId}_`)))
+
+    // 重复登录时初始化幂等，不会插入重复卡
+    const relogin = await post('/api/auth/login', { email, password: 'secret66' })
+    assert.equal(relogin.status, 200)
+    const again = await request('/api/bootstrap', {
+      headers: { Authorization: `Bearer ${relogin.json.data.token}` },
+    })
+    assert.equal(again.json.data.archiveCards.length, 321)
+
+    const stats = await request('/api/archive/stats?group=album', auth)
+    assert.equal(stats.status, 200)
+    assert.equal(stats.json.data.total, 321)
+    assert.equal(stats.json.data.owned, 0)
+    assert.equal(stats.json.data.rate, 0)
+    assert.ok(stats.json.data.groups.length > 0)
+    const byMember = await request('/api/archive/stats?group=member', auth)
+    assert.equal(byMember.json.data.group, 'member')
+    assert.equal(byMember.json.data.total, 321)
+  })
+
+  it('图鉴重复卡生成出物草稿，发布后可反查图鉴状态', async () => {
+    // 未登录回退到 demo 用户，选一张已有卡标为 duplicate
+    const marked = await post('/api/archive-cards/k001/state', { state: 'duplicate' })
+    assert.equal(marked.status, 200)
+    assert.equal(marked.json.data.state, 'duplicate')
+
+    const draft = await post('/api/archive-cards/k001/to-item')
+    assert.equal(draft.status, 200)
+    assert.equal(draft.json.data.catalogId, 'k001')
+    assert.equal(draft.json.data.member, '橹穆')
+    assert.equal(draft.json.data.album, '发光物')
+    assert.ok(draft.json.data.img)
+
+    // 非 duplicate 卡不能生成草稿
+    const rejected = await post('/api/archive-cards/k002/to-item')
+    assert.equal(rejected.status, 409)
+
+    const published = await post('/api/items', {
+      title: draft.json.data.title,
+      cat: draft.json.data.cat,
+      price: 120,
+      img: draft.json.data.img,
+      catalog_id: draft.json.data.catalogId,
+      condition: '几乎全新',
+      attrs: draft.json.data.attrs,
+    })
+    assert.equal(published.status, 201)
+    const itemId = published.json.data.id
+    assert.equal(published.json.data.catalogId, 'k001')
+    assert.equal(published.json.data.condition, '几乎全新')
+
+    const list = await request('/api/items')
+    assert.ok(list.json.data.some(item => item.id === itemId && item.catalogId === 'k001'))
+
+    // demo 自己已有该卡（duplicate），不是缺口
+    const ownerRelated = await request(`/api/items/${itemId}/related-card`)
+    assert.equal(ownerRelated.status, 200)
+    assert.equal(ownerRelated.json.data.state, 'duplicate')
+    assert.equal(ownerRelated.json.data.isGap, false)
+
+    // 新注册账号还没有这张卡，应识别为缺口
+    const email = `related${Date.now()}@example.com`
+    const fresh = await post('/api/auth/register', { email, code: '888666', password: 'secret66', name: '新买家' })
+    const freshAuth = { headers: { Authorization: `Bearer ${fresh.json.data.token}` } }
+    const buyerRelated = await request(`/api/items/${itemId}/related-card`, freshAuth)
+    assert.equal(buyerRelated.json.data.catalogId, 'k001')
+    assert.equal(buyerRelated.json.data.state, 'none')
+    assert.equal(buyerRelated.json.data.isGap, true)
+
+    // 无关联商品返回 null
+    const noCatalog = await post('/api/items', { title: '普通周边', cat: '其他', price: 10 })
+    const nullRelated = await request(`/api/items/${noCatalog.json.data.id}/related-card`)
+    assert.equal(nullRelated.json.data, null)
+  })
+
+  it('品类扩展与动态属性：新增品类与 attrs/condition 保存', async () => {
+    const categories = await request('/api/categories')
+    assert.equal(categories.status, 200)
+    const names = categories.json.data.map(item => item.name)
+    assert.ok(['小卡', '大王扇', '专辑', 'miniteen', '发光物', '应援棒', '管理组周边', '其他'].every(name => names.includes(name)))
+    const smallCard = categories.json.data.find(item => item.name === '小卡')
+    assert.ok(smallCard.fields.some(field => field.key === 'member'))
+
+    const created = await post('/api/items', {
+      title: '一代应援棒',
+      cat: '应援棒',
+      price: 300,
+      condition: '全新未拆',
+      attrs: { batch: '一代', group: 'SEVENTEEN' },
+    })
+    assert.equal(created.status, 201)
+    assert.equal(created.json.data.condition, '全新未拆')
+    assert.deepEqual(created.json.data.attrs, { batch: '一代', group: 'SEVENTEEN' })
+
+    // 必填动态属性缺失时拒绝
+    const invalid = await post('/api/items', {
+      title: '缺成员的小卡', cat: '小卡', price: 10, attrs: { version: 'HMV' },
+    })
+    assert.equal(invalid.status, 400)
+  })
+
+  it('多用户想要独立记录，互不影响且 wantedCount 正确', async () => {
+    const item = await post('/api/items', { title: '多人想要测试', cat: '小卡', price: 50 })
+    const id = item.json.data.id
+
+    const first = await post(`/api/items/${id}/wanted`, { wanted: true })
+    assert.equal(first.json.data.mineWanted, true)
+    assert.equal(first.json.data.wantedCount, 1)
+
+    const email = `wants${Date.now()}@example.com`
+    const second = await post('/api/auth/register', { email, code: '888666', password: 'secret66', name: '第二个想要' })
+    const auth = { headers: { Authorization: `Bearer ${second.json.data.token}` } }
+    const before = await request(`/api/items/${id}`, auth)
+    assert.equal(before.json.data.mineWanted, false)
+    assert.equal(before.json.data.wantedCount, 1)
+
+    const secondWant = await request(`/api/items/${id}/wanted`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...auth.headers },
+      body: JSON.stringify({ wanted: true }),
+    })
+    assert.equal(secondWant.json.data.mineWanted, true)
+    assert.equal(secondWant.json.data.wantedCount, 2)
+
+    const firstOff = await post(`/api/items/${id}/wanted`, { wanted: false })
+    assert.equal(firstOff.json.data.mineWanted, false)
+    assert.equal(firstOff.json.data.wantedCount, 1)
+    const secondStill = await request(`/api/items/${id}`, auth)
+    assert.equal(secondStill.json.data.mineWanted, true)
+    const wantedList = await request('/api/items?wanted=1', auth)
+    assert.ok(wantedList.json.data.some(row => row.id === id))
+  })
+
+  it('下单事务：商品售出、写 sold_items、重复下单 409', async () => {
+    const item = await post('/api/items', { title: '下单事务商品', cat: '应援棒', price: 288 })
+    const id = item.json.data.id
+    const order = await post('/api/orders', { itemId: id })
+    assert.equal(order.status, 201)
+    assert.equal(order.json.data.status, '待发货')
+    assert.equal(order.json.data.itemId, id)
+
+    const list = await request('/api/items')
+    assert.ok(!list.json.data.some(row => row.id === id))
+    assert.equal((await request(`/api/items/${id}`)).status, 404)
+    const boot = await request('/api/bootstrap')
+    assert.ok(boot.json.data.soldItems.some(row => row.title === '下单事务商品'))
+    assert.equal((await post('/api/orders', { itemId: id })).status, 409)
+  })
+
+  it('删除商品改为软下架，物理记录保留', async () => {
+    const item = await post('/api/items', { title: '软下架测试', cat: '其他', price: 1 })
+    const id = item.json.data.id
+    const del = await request(`/api/items/${id}`, { method: 'DELETE' })
+    assert.equal(del.status, 200)
+    assert.equal((await request(`/api/items/${id}`)).status, 404)
+    const list = await request('/api/items')
+    assert.ok(!list.json.data.some(row => row.id === id))
+  })
+
+  it('图片上传与静态访问', async () => {
+    const png = await sharp({
+      create: { width: 4, height: 4, channels: 3, background: { r: 255, g: 0, b: 0 } },
+    }).png().toBuffer()
+    const boundary = '----lf-test-boundary'
+    const body = Buffer.concat([
+      Buffer.from(`--${boundary}\r\nContent-Disposition: form-data; name="file"; filename="a.png"\r\nContent-Type: image/png\r\n\r\n`),
+      png,
+      Buffer.from(`\r\n--${boundary}--\r\n`),
+    ])
+    const res = await fetch(`${BASE}/api/upload`, {
+      method: 'POST',
+      headers: { 'Content-Type': `multipart/form-data; boundary=${boundary}` },
+      body,
+    })
+    assert.equal(res.status, 200)
+    const json = await res.json()
+    assert.equal(json.code, 200)
+    assert.ok(json.data.url.startsWith('/static/uploads/'))
+    assert.equal(json.data.width, 4)
+    const staticRes = await fetch(BASE + json.data.url)
+    assert.equal(staticRes.status, 200)
+    assert.equal(staticRes.headers.get('content-type'), 'image/png')
+
+    // 非图片文件拒绝
+    const bad = await fetch(`${BASE}/api/upload`, {
+      method: 'POST',
+      headers: { 'Content-Type': `multipart/form-data; boundary=${boundary}` },
+      body: Buffer.from(`--${boundary}\r\nContent-Disposition: form-data; name="file"; filename="a.txt"\r\n\r\nhello\r\n--${boundary}--\r\n`),
+    })
+    assert.equal(bad.status, 400)
+  })
+
+  it('提交举报与密码登录失败锁定', async () => {
+    const report = await post('/api/reports', {
+      targetType: 'items', targetId: '1001', reason: '测试举报',
+    })
+    assert.equal(report.status, 201)
+    assert.equal(report.json.data.status, 'pending')
+
+    const email = `lock${Date.now()}@example.com`
+    await post('/api/auth/register', { email, code: '888666', password: 'secret66', name: '锁定测试' })
+    for (let i = 0; i < 5; i++) {
+      const wrong = await post('/api/auth/login', { email, password: 'wrong-password' })
+      assert.equal(wrong.status, 400)
+    }
+    const blocked = await post('/api/auth/login', { email, password: 'secret66' })
+    assert.equal(blocked.status, 429)
+  })
+
+  it('用户搜索返回完整 base64 头像，用户主页可查看 TA 的在售闲置', async () => {
+    // 构造一张压缩后仍远超 500 字符的头像，验证不再被截断成文字占位
+    const raw = Buffer.alloc(320 * 320 * 3)
+    for (let i = 0; i < raw.length; i++) {
+      raw[i] = (i * 37 + Math.floor(i / 7)) % 256
+    }
+    const png = await sharp(raw, { raw: { width: 320, height: 320, channels: 3 } }).png().toBuffer()
+    const profile = await put('/api/profile', {
+      name: '头像测试',
+      bio: '主页简介',
+      avatar: `data:image/png;base64,${png.toString('base64')}`,
+    })
+    assert.equal(profile.status, 200)
+
+    const search = await request('/api/users/search?q=头像测试')
+    assert.equal(search.status, 200)
+    const hit = search.json.data.find(user => user.name === '头像测试')
+    assert.ok(hit)
+    assert.ok(hit.avatar.startsWith('data:image/jpeg;base64,'))
+    assert.ok(hit.avatar.length > 500, 'base64 头像不应被 500 字符上限截断')
+    assert.equal(hit.bio, '主页简介')
+
+    const page = await request(`/api/users/${hit.id}`)
+    assert.equal(page.status, 200)
+    assert.equal(page.json.data.user.name, '头像测试')
+    assert.equal(page.json.data.user.avatar, hit.avatar)
+    assert.equal(page.json.data.user.onSaleCount, page.json.data.items.length)
+    assert.ok(Array.isArray(page.json.data.items))
+    assert.ok(page.json.data.items.every(item => item.ownerId === hit.id))
+    assert.ok(page.json.data.items.every(item => item.seller === hit.name), '主页商品不能显示成别的虚拟卖家')
+    assert.ok(page.json.data.items.every(item => 'wantedCount' in item && 'mineWanted' in item))
+
+    assert.equal((await request('/api/users/999999')).status, 404)
+  })
+})

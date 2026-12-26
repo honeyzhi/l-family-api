@@ -1,1 +1,32 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBhbGwsIGdldCwgcnVuIH0gZnJvbSAnLi4vZGIuanMnCmltcG9ydCB7IG1hcFJldmlldyB9IGZyb20gJy4uL21hcHBlcnMuanMnCmltcG9ydCB7IEJhZFJlcXVlc3RFcnJvciwgY3JlYXRlZCwgb2ssIHJlYWRKc29uIH0gZnJvbSAnLi4vcmVzcG9uc2UuanMnCgpleHBvcnQgZnVuY3Rpb24gcmVnaXN0ZXJSZXZpZXdSb3V0ZXMocm91dGVyKSB7CiAgcm91dGVyLmdldCgnL2FwaS9yZXZpZXdzJywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgb2socmVzLCAoYXdhaXQgYWxsKCdTRUxFQ1QgKiBGUk9NIHJldmlld3MgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgaWQgQVNDJywgdXNlci5pZCkpLm1hcChtYXBSZXZpZXcpKQogIH0pCgogIHJvdXRlci5wb3N0KCcvYXBpL3Jldmlld3MnLCBhc3luYyAocmVxLCByZXMpID0+IHsKICAgIGNvbnN0IHVzZXIgPSBhd2FpdCByZXNvbHZlVXNlcihyZXEpCiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb24ocmVxKQogICAgY29uc3QgcmF0aW5nID0gTnVtYmVyKGJvZHkucmF0aW5nKQogICAgaWYgKCFOdW1iZXIuaXNJbnRlZ2VyKHJhdGluZykgfHwgcmF0aW5nIDwgMSB8fCByYXRpbmcgPiA1KSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+ivhOWIhuW/hemhu+aYryAxLTUg55qE5pW05pWwJykKICAgIH0KICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJ1bigKICAgICAgYElOU0VSVCBJTlRPIHJldmlld3MgKHVzZXJfaWQsIG9yZGVyX2lkLCByYXRpbmcsIHRleHQsIHRpbWUsIGl0ZW0sIGFub255bW91cykKICAgICAgIFZBTFVFUyAoPywgPywgPywgPywgPywgPywgPykgUkVUVVJOSU5HIGlkYCwKICAgICAgdXNlci5pZCwKICAgICAgYm9keS5vcmRlcklkID8/IG51bGwsCiAgICAgIHJhdGluZywKICAgICAgU3RyaW5nKGJvZHkudGV4dCB8fCAnJykudHJpbSgpLAogICAgICAn5Yia5YiaJywKICAgICAgU3RyaW5nKGJvZHkuaXRlbSB8fCAnJyksCiAgICAgIEJvb2xlYW4oYm9keS5hbm9ueW1vdXMpLAogICAgKQogICAgY3JlYXRlZChyZXMsIG1hcFJldmlldyhhd2FpdCBnZXQoJ1NFTEVDVCAqIEZST00gcmV2aWV3cyBXSEVSRSBpZCA9ID8nLCBOdW1iZXIocmVzdWx0Lmxhc3RJbnNlcnRSb3dpZCkpKSkKICB9KQp9Cg==
+import { resolveUser } from '../auth.js'
+import { all, get, run } from '../db.js'
+import { mapReview } from '../mappers.js'
+import { BadRequestError, created, ok, readJson } from '../response.js'
+
+export function registerReviewRoutes(router) {
+  router.get('/api/reviews', async (req, res) => {
+    const user = await resolveUser(req)
+    ok(res, (await all('SELECT * FROM reviews WHERE user_id = ? ORDER BY id ASC', user.id)).map(mapReview))
+  })
+
+  router.post('/api/reviews', async (req, res) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    const rating = Number(body.rating)
+    if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
+      throw new BadRequestError('评分必须是 1-5 的整数')
+    }
+    const result = await run(
+      `INSERT INTO reviews (user_id, order_id, rating, text, time, item, anonymous)
+       VALUES (?, ?, ?, ?, ?, ?, ?) RETURNING id`,
+      user.id,
+      body.orderId ?? null,
+      rating,
+      String(body.text || '').trim(),
+      '刚刚',
+      String(body.item || ''),
+      Boolean(body.anonymous),
+    )
+    created(res, mapReview(await get('SELECT * FROM reviews WHERE id = ?', Number(result.lastInsertRowid))))
+  })
+}

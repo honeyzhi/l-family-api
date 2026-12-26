@@ -1,1 +1,159 @@
-LyoqIOWFvOWuuSBQb3N0Z3JlcyBqc29uYu+8iOW3suino+aekO+8ieS4jiBTUUxpdGUgVEVYVO+8iOmcgCBKU09OLnBhcnNl77yJICovCmZ1bmN0aW9uIHBhcnNlSnNvbih2YWx1ZSwgZmFsbGJhY2spIHsKICBpZiAodmFsdWUgPT09IG51bGwgfHwgdmFsdWUgPT09IHVuZGVmaW5lZCkgewogICAgcmV0dXJuIGZhbGxiYWNrCiAgfQogIGlmICh0eXBlb2YgdmFsdWUgPT09ICdvYmplY3QnKSB7CiAgICByZXR1cm4gdmFsdWUKICB9CiAgdHJ5IHsKICAgIHJldHVybiBKU09OLnBhcnNlKHZhbHVlKQogIH0KICBjYXRjaCB7CiAgICByZXR1cm4gZmFsbGJhY2sKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBtYXBJdGVtKHJvdykgewogIGlmICghcm93KSB7CiAgICByZXR1cm4gbnVsbAogIH0KICBjb25zdCBpdGVtID0gewogICAgaWQ6IHJvdy5pZCwKICAgIHRpdGxlOiByb3cudGl0bGUsCiAgICBjYXQ6IHJvdy5jYXQsCiAgICBwcmljZTogcm93LnByaWNlLAogICAgc3dhcDogQm9vbGVhbihyb3cuc3dhcCksCiAgICBzaGlwcGluZzogcm93LnNoaXBwaW5nLAogICAgc2VsbGVyOiByb3cuc2VsbGVyLAogICAgaW1nOiByb3cuaW1nLAogICAgd2FudGVkOiBCb29sZWFuKHJvdy53YW50ZWQpLAogICAgbWluZTogQm9vbGVhbihyb3cubWluZSksCiAgfQogIGlmIChyb3cub3duZXJfaWQgIT09IHVuZGVmaW5lZCAmJiByb3cub3duZXJfaWQgIT09IG51bGwpIHsKICAgIGl0ZW0ub3duZXJJZCA9IE51bWJlcihyb3cub3duZXJfaWQpCiAgfQogIGlmIChyb3cuY2F0YWxvZ19pZCAhPT0gdW5kZWZpbmVkKSB7CiAgICBpdGVtLmNhdGFsb2dJZCA9IHJvdy5jYXRhbG9nX2lkCiAgfQogIGlmIChyb3cuY29uZGl0aW9uICE9PSB1bmRlZmluZWQpIHsKICAgIGl0ZW0uY29uZGl0aW9uID0gcm93LmNvbmRpdGlvbgogIH0KICBpZiAocm93LmF0dHJzICE9PSB1bmRlZmluZWQpIHsKICAgIGl0ZW0uYXR0cnMgPSBwYXJzZUpzb24ocm93LmF0dHJzLCB7fSkKICB9CiAgaWYgKHJvdy5pbWFnZXMgIT09IHVuZGVmaW5lZCkgewogICAgaXRlbS5pbWFnZXMgPSBwYXJzZUpzb24ocm93LmltYWdlcywgW10pCiAgfQogIHJldHVybiBpdGVtCn0KCmV4cG9ydCBmdW5jdGlvbiBtYXBTb2xkSXRlbShyb3cpIHsKICByZXR1cm4geyBpZDogcm93LmlkLCB0aXRsZTogcm93LnRpdGxlLCBjYXQ6IHJvdy5jYXQsIHByaWNlOiByb3cucHJpY2UsIHNlbGxlcjogcm93LnNlbGxlciwgaW1nOiByb3cuaW1nIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIG1hcEFyY2hpdmVDYXJkKHJvdykgewogIGNvbnN0IGNhcmQgPSB7IGlkOiByb3cuaWQsIG5hbWU6IHJvdy5uYW1lLCBtZW1iZXI6IHJvdy5tZW1iZXIsIGFsYnVtOiByb3cuYWxidW0sIG1ldGE6IHJvdy5tZXRhLCBpbWc6IHJvdy5pbWcsIHN0YXRlOiByb3cuc3RhdGUgfQogIGlmIChyb3cuY2F0YWxvZ19pZCAhPT0gdW5kZWZpbmVkKSB7CiAgICBjYXJkLmNhdGFsb2dJZCA9IHJvdy5jYXRhbG9nX2lkCiAgfQogIHJldHVybiBjYXJkCn0KCmV4cG9ydCBmdW5jdGlvbiBtYXBPcmRlcihyb3cpIHsKICBpZiAoIXJvdykgewogICAgcmV0dXJuIG51bGwKICB9CiAgcmV0dXJuIHsKICAgIGlkOiByb3cuaWQsCiAgICB0aXRsZTogcm93LnRpdGxlLAogICAgcHJpY2U6IHJvdy5wcmljZSwKICAgIHN0YXR1czogcm93LnN0YXR1cywKICAgIHNlbGxlcjogcm93LnNlbGxlciwKICAgIGltZzogcm93LmltZywKICAgIGFjdGlvbjogcm93LmFjdGlvbiwKICAgIHJhdGluZzogcm93LnJhdGluZywKICAgIHJldmlldzogcm93LnJldmlldywKICAgIGFub255bW91czogQm9vbGVhbihyb3cuYW5vbnltb3VzKSwKICAgIGl0ZW1JZDogcm93Lml0ZW1faWQsCiAgfQp9CgpleHBvcnQgZnVuY3Rpb24gbWFwQWRkcmVzcyhyb3cpIHsKICByZXR1cm4gewogICAgaWQ6IHJvdy5pZCwKICAgIG5hbWU6IHJvdy5uYW1lLAogICAgcGhvbmU6IHJvdy5waG9uZSwKICAgIGRldGFpbDogcm93LmRldGFpbCwKICAgIHNob3J0OiByb3cuc2hvcnQsCiAgICBpc0RlZmF1bHQ6IEJvb2xlYW4ocm93LmlzX2RlZmF1bHQpLAogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIG1hcFRocmVhZChyb3cpIHsKICByZXR1cm4gewogICAgc2VsbGVyOiByb3cuc2VsbGVyLAogICAgYXZhdGFyOiByb3cuYXZhdGFyLAogICAgcHJldmlldzogcm93LnByZXZpZXcsCiAgICB0aW1lOiByb3cudGltZSwKICAgIHVucmVhZDogQm9vbGVhbihyb3cudW5yZWFkKSwKICAgIGl0ZW1JbWc6IHJvdy5pdGVtX2ltZywKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBtYXBNZXNzYWdlKHJvdykgewogIGNvbnN0IG1lc3NhZ2UgPSB7CiAgICBpZDogcm93LmlkLAogICAgZnJvbTogcm93LmZyb21fcm9sZSwKICAgIHRleHQ6IHJvdy50ZXh0LAogICAgdGltZTogcm93LnRpbWUsCiAgICBraW5kOiByb3cua2luZCwKICB9CiAgaWYgKHJvdy5pbWcpIHsKICAgIG1lc3NhZ2UuaW1nID0gcm93LmltZwogIH0KICBpZiAocm93Lml0ZW1faWQgIT09IG51bGwgJiYgcm93Lml0ZW1faWQgIT09IHVuZGVmaW5lZCkgewogICAgbWVzc2FnZS5pdGVtSWQgPSByb3cuaXRlbV9pZAogIH0KICBpZiAocm93LmFtb3VudCAhPT0gbnVsbCAmJiByb3cuYW1vdW50ICE9PSB1bmRlZmluZWQpIHsKICAgIG1lc3NhZ2UuYW1vdW50ID0gTnVtYmVyKHJvdy5hbW91bnQpCiAgfQogIHJldHVybiBtZXNzYWdlCn0KCmV4cG9ydCBmdW5jdGlvbiBtYXBQb3N0KHJvdykgewogIGxldCBpbWFnZXMgPSBbXQogIGlmIChBcnJheS5pc0FycmF5KHJvdy5pbWFnZXMpKSB7CiAgICAvLyBQb3N0Z3JlcyBqc29uYiDlt7Loh6rliqjop6PmnpAKICAgIGltYWdlcyA9IHJvdy5pbWFnZXMKICB9CiAgZWxzZSB7CiAgICB0cnkgewogICAgICBpbWFnZXMgPSBKU09OLnBhcnNlKHJvdy5pbWFnZXMpCiAgICB9CiAgICBjYXRjaCB7CiAgICAgIGltYWdlcyA9IFtdCiAgICB9CiAgfQogIHJldHVybiB7CiAgICBpZDogcm93LmlkLAogICAgdGV4dDogcm93LnRleHQsCiAgICBpbWFnZXMsCiAgICB0aW1lOiByb3cudGltZSwKICAgIGxpa2VzOiByb3cubGlrZXMsCiAgICBjb21tZW50czogcm93LmNvbW1lbnRzLAogICAgbGlrZWQ6IEJvb2xlYW4ocm93Lmxpa2VkKSwKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBtYXBSZXZpZXcocm93KSB7CiAgcmV0dXJuIHsKICAgIGlkOiByb3cuaWQsCiAgICByYXRpbmc6IHJvdy5yYXRpbmcsCiAgICB0ZXh0OiByb3cudGV4dCwKICAgIHRpbWU6IHJvdy50aW1lLAogICAgaXRlbTogcm93Lml0ZW0sCiAgICBhbm9ueW1vdXM6IEJvb2xlYW4ocm93LmFub255bW91cyksCiAgICBvcmRlcklkOiByb3cub3JkZXJfaWQsCiAgfQp9Cg==
+/** 兼容 Postgres jsonb（已解析）与 SQLite TEXT（需 JSON.parse） */
+function parseJson(value, fallback) {
+  if (value === null || value === undefined) {
+    return fallback
+  }
+  if (typeof value === 'object') {
+    return value
+  }
+  try {
+    return JSON.parse(value)
+  }
+  catch {
+    return fallback
+  }
+}
+
+export function mapItem(row) {
+  if (!row) {
+    return null
+  }
+  const item = {
+    id: row.id,
+    title: row.title,
+    cat: row.cat,
+    price: row.price,
+    swap: Boolean(row.swap),
+    shipping: row.shipping,
+    seller: row.seller,
+    img: row.img,
+    wanted: Boolean(row.wanted),
+    mine: Boolean(row.mine),
+  }
+  if (row.owner_id !== undefined && row.owner_id !== null) {
+    item.ownerId = Number(row.owner_id)
+  }
+  if (row.catalog_id !== undefined) {
+    item.catalogId = row.catalog_id
+  }
+  if (row.condition !== undefined) {
+    item.condition = row.condition
+  }
+  if (row.attrs !== undefined) {
+    item.attrs = parseJson(row.attrs, {})
+  }
+  if (row.images !== undefined) {
+    item.images = parseJson(row.images, [])
+  }
+  return item
+}
+
+export function mapSoldItem(row) {
+  return { id: row.id, title: row.title, cat: row.cat, price: row.price, seller: row.seller, img: row.img }
+}
+
+export function mapArchiveCard(row) {
+  const card = { id: row.id, name: row.name, member: row.member, album: row.album, meta: row.meta, img: row.img, state: row.state }
+  if (row.catalog_id !== undefined) {
+    card.catalogId = row.catalog_id
+  }
+  return card
+}
+
+export function mapOrder(row) {
+  if (!row) {
+    return null
+  }
+  return {
+    id: row.id,
+    title: row.title,
+    price: row.price,
+    status: row.status,
+    seller: row.seller,
+    img: row.img,
+    action: row.action,
+    rating: row.rating,
+    review: row.review,
+    anonymous: Boolean(row.anonymous),
+    itemId: row.item_id,
+  }
+}
+
+export function mapAddress(row) {
+  return {
+    id: row.id,
+    name: row.name,
+    phone: row.phone,
+    detail: row.detail,
+    short: row.short,
+    isDefault: Boolean(row.is_default),
+  }
+}
+
+export function mapThread(row) {
+  return {
+    seller: row.seller,
+    avatar: row.avatar,
+    preview: row.preview,
+    time: row.time,
+    unread: Boolean(row.unread),
+    itemImg: row.item_img,
+  }
+}
+
+export function mapMessage(row) {
+  const message = {
+    id: row.id,
+    from: row.from_role,
+    text: row.text,
+    time: row.time,
+    kind: row.kind,
+  }
+  if (row.img) {
+    message.img = row.img
+  }
+  if (row.item_id !== null && row.item_id !== undefined) {
+    message.itemId = row.item_id
+  }
+  if (row.amount !== null && row.amount !== undefined) {
+    message.amount = Number(row.amount)
+  }
+  return message
+}
+
+export function mapPost(row) {
+  let images = []
+  if (Array.isArray(row.images)) {
+    // Postgres jsonb 已自动解析
+    images = row.images
+  }
+  else {
+    try {
+      images = JSON.parse(row.images)
+    }
+    catch {
+      images = []
+    }
+  }
+  return {
+    id: row.id,
+    text: row.text,
+    images,
+    time: row.time,
+    likes: row.likes,
+    comments: row.comments,
+    liked: Boolean(row.liked),
+  }
+}
+
+export function mapReview(row) {
+  return {
+    id: row.id,
+    rating: row.rating,
+    text: row.text,
+    time: row.time,
+    item: row.item,
+    anonymous: Boolean(row.anonymous),
+    orderId: row.order_id,
+  }
+}

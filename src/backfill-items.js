@@ -1,1 +1,51 @@
-aW1wb3J0IHsgYWxsLCBydW4gfSBmcm9tICcuL2RiLmpzJwppbXBvcnQgeyBDQVJEX0NBVEFMT0cgfSBmcm9tICcuL3NlZWQtY2F0YWxvZy5qcycKCi8qKiDmoLnmja7lk4HnsbvmnoTpgKDpu5jorqTliqjmgIHlsZ7mgKcgKi8KZXhwb3J0IGZ1bmN0aW9uIGJ1aWxkSXRlbUF0dHJzKGNhdCwgY2F0YWxvZykgewogIGNvbnN0IG1lbWJlciA9IGNhdGFsb2c/Lm1lbWJlciB8fCAnJwogIGNvbnN0IGFsYnVtID0gY2F0YWxvZz8uYWxidW0gfHwgY2F0CiAgaWYgKGNhdCA9PT0gJ+Wwj+WNoScpIHsKICAgIHJldHVybiB7IG1lbWJlciwgYWxidW0sIHZlcnNpb246IGNhdGFsb2c/LnZlcnNpb24gfHwgJycsIGNhcmRfbm86IGNhdGFsb2c/LmNhcmRfbm8gfHwgJycsIHNpemVfbW06IGNhdGFsb2c/LnNpemVfbW0gfHwgJycgfQogIH0KICBpZiAoY2F0ID09PSAn5aSn546L5omHJykgewogICAgcmV0dXJuIHsgc2l6ZTogJycsIGFydGlzdDogbWVtYmVyIH0KICB9CiAgaWYgKGNhdCA9PT0gJ+WPkeWFieeJqScpIHsKICAgIHJldHVybiB7IG1lbWJlciwgc2l6ZTogJycsIGJhdHRlcnk6ICcnIH0KICB9CiAgcmV0dXJuIHsgbm90ZTogJycgfQp9CgovKioKICog5Li65bey5pyJ5pen5ZWG5ZOB5oyJ5Zu+54mH5Yy56YWN5Y2h5rGg77yM5bmC562J6KGl6b2QIGNhdGFsb2dfaWQgLyBhdHRycyAvIGNvbmRpdGlvbuOAggogKiDnqbrlupPnp43lrZDmj5LlhaXml7blt7LluKbov5nkupvlrZfmrrXvvJvov5nph4zmnI3liqHlt7LmnInmlbDmja7nmoTlupPvvIjlpoLnur/kuIogUG9zdGdyZXPvvInjgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBiYWNrZmlsbEl0ZW1BdHRyaWJ1dGVzKCkgewogIGNvbnN0IGNhdGFsb2dCeUltZyA9IG5ldyBNYXAoQ0FSRF9DQVRBTE9HLm1hcChjYXJkID0+IFtjYXJkLmltZywgY2FyZF0pKQogIGNvbnN0IHJvd3MgPSBhd2FpdCBhbGwoCiAgICBgU0VMRUNUIGlkLCBjYXQsIGltZywgYXR0cnMsIGNvbmRpdGlvbiBGUk9NIGl0ZW1zCiAgICAgV0hFUkUgY2F0YWxvZ19pZCBJUyBOVUxMIE9SIGF0dHJzIElTIE5VTEwgT1IgYXR0cnMgPSAne30nYCwKICApCiAgZm9yIChjb25zdCByb3cgb2Ygcm93cykgewogICAgY29uc3QgY2F0YWxvZyA9IGNhdGFsb2dCeUltZy5nZXQocm93LmltZykKICAgIGxldCBhdHRycyA9IHt9CiAgICB0cnkgewogICAgICBhdHRycyA9IEpTT04ucGFyc2Uocm93LmF0dHJzIHx8ICd7fScpCiAgICB9CiAgICBjYXRjaCB7CiAgICAgIGF0dHJzID0ge30KICAgIH0KICAgIGlmICghT2JqZWN0LmtleXMoYXR0cnMpLmxlbmd0aCkgewogICAgICBhdHRycyA9IGJ1aWxkSXRlbUF0dHJzKHJvdy5jYXQsIGNhdGFsb2cpCiAgICB9CiAgICBhd2FpdCBydW4oCiAgICAgIGBVUERBVEUgaXRlbXMgU0VUIGNhdGFsb2dfaWQgPSBDT0FMRVNDRShjYXRhbG9nX2lkLCA/KSwgYXR0cnMgPSA/LCBjb25kaXRpb24gPSA/IFdIRVJFIGlkID0gP2AsCiAgICAgIGNhdGFsb2c/LmlkIHx8IG51bGwsCiAgICAgIEpTT04uc3RyaW5naWZ5KGF0dHJzKSwKICAgICAgcm93LmNvbmRpdGlvbiB8fCAn5Yeg5LmO5YWo5pawJywKICAgICAgcm93LmlkLAogICAgKQogIH0KICByZXR1cm4gcm93cy5sZW5ndGgKfQo=
+import { all, run } from './db.js'
+import { CARD_CATALOG } from './seed-catalog.js'
+
+/** 根据品类构造默认动态属性 */
+export function buildItemAttrs(cat, catalog) {
+  const member = catalog?.member || ''
+  const album = catalog?.album || cat
+  if (cat === '小卡') {
+    return { member, album, version: catalog?.version || '', card_no: catalog?.card_no || '', size_mm: catalog?.size_mm || '' }
+  }
+  if (cat === '大王扇') {
+    return { size: '', artist: member }
+  }
+  if (cat === '发光物') {
+    return { member, size: '', battery: '' }
+  }
+  return { note: '' }
+}
+
+/**
+ * 为已有旧商品按图片匹配卡池，幂等补齐 catalog_id / attrs / condition。
+ * 空库种子插入时已带这些字段；这里服务已有数据的库（如线上 Postgres）。
+ */
+export async function backfillItemAttributes() {
+  const catalogByImg = new Map(CARD_CATALOG.map(card => [card.img, card]))
+  const rows = await all(
+    `SELECT id, cat, img, attrs, condition FROM items
+     WHERE catalog_id IS NULL OR attrs IS NULL OR attrs = '{}'`,
+  )
+  for (const row of rows) {
+    const catalog = catalogByImg.get(row.img)
+    let attrs = {}
+    try {
+      attrs = JSON.parse(row.attrs || '{}')
+    }
+    catch {
+      attrs = {}
+    }
+    if (!Object.keys(attrs).length) {
+      attrs = buildItemAttrs(row.cat, catalog)
+    }
+    await run(
+      `UPDATE items SET catalog_id = COALESCE(catalog_id, ?), attrs = ?, condition = ? WHERE id = ?`,
+      catalog?.id || null,
+      JSON.stringify(attrs),
+      row.condition || '几乎全新',
+      row.id,
+    )
+  }
+  return rows.length
+}

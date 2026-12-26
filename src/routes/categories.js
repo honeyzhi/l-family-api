@@ -1,1 +1,9 @@
-aW1wb3J0IHsgZ2V0RW5hYmxlZENhdGVnb3JpZXMgfSBmcm9tICcuLi9zZWVkLWNhdGVnb3JpZXMuanMnCmltcG9ydCB7IG9rIH0gZnJvbSAnLi4vcmVzcG9uc2UuanMnCgovKiog5ZCv55So5ZOB57G75Y+K5YW25Y+R5biD6KGo5Y2V5Yqo5oCB5a2X5q615a6a5LmJICovCmV4cG9ydCBmdW5jdGlvbiByZWdpc3RlckNhdGVnb3J5Um91dGVzKHJvdXRlcikgewogIHJvdXRlci5nZXQoJy9hcGkvY2F0ZWdvcmllcycsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgb2socmVzLCBhd2FpdCBnZXRFbmFibGVkQ2F0ZWdvcmllcygpKQogIH0pCn0K
+import { getEnabledCategories } from '../seed-categories.js'
+import { ok } from '../response.js'
+
+/** 启用品类及其发布表单动态字段定义 */
+export function registerCategoryRoutes(router) {
+  router.get('/api/categories', async (req, res) => {
+    ok(res, await getEnabledCategories())
+  })
+}

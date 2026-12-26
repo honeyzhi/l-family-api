@@ -1,1 +1,37 @@
-aW1wb3J0IHsgYWxsLCBnZXQsIHJ1biB9IGZyb20gJy4vZGIuanMnCmltcG9ydCB7IG1hcEl0ZW0gfSBmcm9tICcuL21hcHBlcnMuanMnCgovKioKICog5Li65ZWG5ZOB6KGM6ZmE5Yqg5oyJ5b2T5YmN55So5oi36K6h566X55qEIHdhbnRlZCAvIG1pbmVXYW50ZWQg5LiO5oC75oOz6KaB5pWwIHdhbnRlZENvdW5044CCCiAqIGl0ZW1zLndhbnRlZCDliJfkv53nlZnku4XkvZzlhbzlrrnvvIzkuI3lho3kvZzkuLrlpJrnlKjmiLflhbHkuqvnmoTnnJ/lgLzmnaXmupDjgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBkZWNvcmF0ZUl0ZW1zV2l0aFdhbnRzKHJvd3MsIHVzZXIpIHsKICBpZiAoIXJvd3MubGVuZ3RoKSB7CiAgICByZXR1cm4gW10KICB9CiAgY29uc3QgaWRzID0gcm93cy5tYXAocm93ID0+IHJvdy5pZCkKICBjb25zdCBwbGFjZWhvbGRlcnMgPSBpZHMubWFwKCgpID0+ICc/Jykuam9pbignLCAnKQogIGNvbnN0IFtjb3VudHMsIG1pbmVSb3dzXSA9IGF3YWl0IFByb21pc2UuYWxsKFsKICAgIGFsbChgU0VMRUNUIGl0ZW1faWQsIENPVU5UKCopIEFTIGNvdW50IEZST00gaXRlbV93YW50cyBXSEVSRSBpdGVtX2lkIElOICgke3BsYWNlaG9sZGVyc30pIEdST1VQIEJZIGl0ZW1faWRgLCAuLi5pZHMpLAogICAgYWxsKGBTRUxFQ1QgaXRlbV9pZCBGUk9NIGl0ZW1fd2FudHMgV0hFUkUgdXNlcl9pZCA9ID8gQU5EIGl0ZW1faWQgSU4gKCR7cGxhY2Vob2xkZXJzfSlgLCB1c2VyLmlkLCAuLi5pZHMpLAogIF0pCiAgY29uc3QgY291bnRNYXAgPSBuZXcgTWFwKGNvdW50cy5tYXAocm93ID0+IFtOdW1iZXIocm93Lml0ZW1faWQpLCBOdW1iZXIocm93LmNvdW50IHx8IDApXSkpCiAgY29uc3QgbWluZVNldCA9IG5ldyBTZXQobWluZVJvd3MubWFwKHJvdyA9PiBOdW1iZXIocm93Lml0ZW1faWQpKSkKICByZXR1cm4gcm93cy5tYXAocm93ID0+IHsKICAgIGNvbnN0IG1pbmVXYW50ZWQgPSBtaW5lU2V0LmhhcyhOdW1iZXIocm93LmlkKSkKICAgIHJldHVybiB7CiAgICAgIC4uLm1hcEl0ZW0ocm93KSwKICAgICAgd2FudGVkOiBtaW5lV2FudGVkLAogICAgICB3YW50ZWRDb3VudDogY291bnRNYXAuZ2V0KE51bWJlcihyb3cuaWQpKSB8fCAwLAogICAgICBtaW5lV2FudGVkLAogICAgICBtaW5lOiByb3cub3duZXJfaWQgPT09IHVzZXIuaWQgJiYgQm9vbGVhbihyb3cubWluZSksCiAgICAgIG93bmVySWQ6IE51bWJlcihyb3cub3duZXJfaWQpLAogICAgfQogIH0pCn0KCi8qKiDlkIzmraXlhbzlrrnlrZfmrrUgaXRlbXMud2FudGVk77yI5piv5ZCm5pyJ5Lu75oSP55So5oi35oOz6KaB77yJICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzeW5jSXRlbVdhbnRlZEZsYWcoaXRlbUlkKSB7CiAgY29uc3Qgcm93ID0gYXdhaXQgZ2V0KCdTRUxFQ1QgQ09VTlQoKikgQVMgY291bnQgRlJPTSBpdGVtX3dhbnRzIFdIRVJFIGl0ZW1faWQgPSA/JywgaXRlbUlkKQogIGF3YWl0IHJ1bignVVBEQVRFIGl0ZW1zIFNFVCB3YW50ZWQgPSA/IFdIRVJFIGlkID0gPycsIE51bWJlcihyb3c/LmNvdW50IHx8IDApID4gMCwgaXRlbUlkKQp9Cg==
+import { all, get, run } from './db.js'
+import { mapItem } from './mappers.js'
+
+/**
+ * 为商品行附加按当前用户计算的 wanted / mineWanted 与总想要数 wantedCount。
+ * items.wanted 列保留仅作兼容，不再作为多用户共享的真值来源。
+ */
+export async function decorateItemsWithWants(rows, user) {
+  if (!rows.length) {
+    return []
+  }
+  const ids = rows.map(row => row.id)
+  const placeholders = ids.map(() => '?').join(', ')
+  const [counts, mineRows] = await Promise.all([
+    all(`SELECT item_id, COUNT(*) AS count FROM item_wants WHERE item_id IN (${placeholders}) GROUP BY item_id`, ...ids),
+    all(`SELECT item_id FROM item_wants WHERE user_id = ? AND item_id IN (${placeholders})`, user.id, ...ids),
+  ])
+  const countMap = new Map(counts.map(row => [Number(row.item_id), Number(row.count || 0)]))
+  const mineSet = new Set(mineRows.map(row => Number(row.item_id)))
+  return rows.map(row => {
+    const mineWanted = mineSet.has(Number(row.id))
+    return {
+      ...mapItem(row),
+      wanted: mineWanted,
+      wantedCount: countMap.get(Number(row.id)) || 0,
+      mineWanted,
+      mine: row.owner_id === user.id && Boolean(row.mine),
+      ownerId: Number(row.owner_id),
+    }
+  })
+}
+
+/** 同步兼容字段 items.wanted（是否有任意用户想要） */
+export async function syncItemWantedFlag(itemId) {
+  const row = await get('SELECT COUNT(*) AS count FROM item_wants WHERE item_id = ?', itemId)
+  await run('UPDATE items SET wanted = ? WHERE id = ?', Number(row?.count || 0) > 0, itemId)
+}

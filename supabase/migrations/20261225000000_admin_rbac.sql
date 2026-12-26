@@ -1,1 +1,88 @@
-LS0gTC1GQU1JTFkg566h55CG5ZCO5Y+wIFJCQUPvvIhBcnQgRGVzaWduIFBybyDlkI7nq6/mnYPpmZDmqKHlvI/vvIkKLS0g5LiOIGJhY2tfZW5kX2FwaS9zcmMvc2NoZW1hLnNxbCDkuK3nmoQgYWRtaW5fKiDooajkv53mjIHkuIDoh7TjgIIKLS0g6K6/6Zeu5qih5Z6L77ya5omA5pyJ6KGo5byA5ZCvIFJMUyDkuJTkuI3lkJEgYW5vbi9hdXRoZW50aWNhdGVkIOW8gOaUvuetlueVpe+8jAotLSDku4XlhYHorrggc2VydmljZV9yb2xl77yIYmFja19lbmRfYXBpIOacjeWKoeerr++8ieiuv+mXruOAggoKY3JlYXRlIHRhYmxlIGlmIG5vdCBleGlzdHMgcHVibGljLmFkbWluX3VzZXJzICgKICBpZCBiaWdpbnQgZ2VuZXJhdGVkIGJ5IGRlZmF1bHQgYXMgaWRlbnRpdHkgcHJpbWFyeSBrZXksCiAgdXNlcm5hbWUgdGV4dCBub3QgbnVsbCB1bmlxdWUsCiAgcGFzc3dvcmRfaGFzaCB0ZXh0IG5vdCBudWxsLAogIG5hbWUgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGVtYWlsIHRleHQsCiAgcGhvbmUgdGV4dCwKICBnZW5kZXIgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICfnlLcnLAogIGF2YXRhciB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgc3RhdHVzIHRleHQgbm90IG51bGwgZGVmYXVsdCAnMScsCiAgbGFzdF9sb2dpbl9hdCB0aW1lc3RhbXB0eiwKICBjcmVhdGVkX2F0IHRpbWVzdGFtcHR6IG5vdCBudWxsIGRlZmF1bHQgbm93KCksCiAgdXBkYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpCik7CgpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMuYWRtaW5fcm9sZXMgKAogIGlkIGJpZ2ludCBnZW5lcmF0ZWQgYnkgZGVmYXVsdCBhcyBpZGVudGl0eSBwcmltYXJ5IGtleSwKICByb2xlX25hbWUgdGV4dCBub3QgbnVsbCwKICByb2xlX2NvZGUgdGV4dCBub3QgbnVsbCB1bmlxdWUsCiAgZGVzY3JpcHRpb24gdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGVuYWJsZWQgaW50ZWdlciBub3QgbnVsbCBkZWZhdWx0IDEsCiAgaXNfc3lzdGVtIGludGVnZXIgbm90IG51bGwgZGVmYXVsdCAwLAogIGNyZWF0ZWRfYXQgdGltZXN0YW1wdHogbm90IG51bGwgZGVmYXVsdCBub3coKSwKICB1cGRhdGVkX2F0IHRpbWVzdGFtcHR6IG5vdCBudWxsIGRlZmF1bHQgbm93KCkKKTsKCmNyZWF0ZSB0YWJsZSBpZiBub3QgZXhpc3RzIHB1YmxpYy5hZG1pbl91c2VyX3JvbGVzICgKICB1c2VyX2lkIGJpZ2ludCBub3QgbnVsbCByZWZlcmVuY2VzIHB1YmxpYy5hZG1pbl91c2VycyAoaWQpIG9uIGRlbGV0ZSBjYXNjYWRlLAogIHJvbGVfaWQgYmlnaW50IG5vdCBudWxsIHJlZmVyZW5jZXMgcHVibGljLmFkbWluX3JvbGVzIChpZCkgb24gZGVsZXRlIGNhc2NhZGUsCiAgcHJpbWFyeSBrZXkgKHVzZXJfaWQsIHJvbGVfaWQpCik7CgpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMuYWRtaW5fbWVudXMgKAogIGlkIGJpZ2ludCBnZW5lcmF0ZWQgYnkgZGVmYXVsdCBhcyBpZGVudGl0eSBwcmltYXJ5IGtleSwKICBwYXJlbnRfaWQgYmlnaW50IHJlZmVyZW5jZXMgcHVibGljLmFkbWluX21lbnVzIChpZCkgb24gZGVsZXRlIGNhc2NhZGUsCiAgdHlwZSB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJ21lbnUnIGNoZWNrICh0eXBlIGluICgnZGlyJywgJ21lbnUnLCAnYnV0dG9uJykpLAogIG5hbWUgdGV4dCBub3QgbnVsbCB1bmlxdWUsCiAgcGF0aCB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgY29tcG9uZW50IHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICB0aXRsZSB0ZXh0IG5vdCBudWxsLAogIGljb24gdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGF1dGhfbWFyayB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycsCiAgc29ydCBpbnRlZ2VyIG5vdCBudWxsIGRlZmF1bHQgMCwKICBpc19oaWRlIGludGVnZXIgbm90IG51bGwgZGVmYXVsdCAwLAogIGlzX2hpZGVfdGFiIGludGVnZXIgbm90IG51bGwgZGVmYXVsdCAwLAogIGtlZXBfYWxpdmUgaW50ZWdlciBub3QgbnVsbCBkZWZhdWx0IDAsCiAgZml4ZWRfdGFiIGludGVnZXIgbm90IG51bGwgZGVmYXVsdCAwLAogIGxpbmsgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGVuYWJsZWQgaW50ZWdlciBub3QgbnVsbCBkZWZhdWx0IDEsCiAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpLAogIHVwZGF0ZWRfYXQgdGltZXN0YW1wdHogbm90IG51bGwgZGVmYXVsdCBub3coKQopOwoKY3JlYXRlIHRhYmxlIGlmIG5vdCBleGlzdHMgcHVibGljLmFkbWluX3JvbGVfbWVudXMgKAogIHJvbGVfaWQgYmlnaW50IG5vdCBudWxsIHJlZmVyZW5jZXMgcHVibGljLmFkbWluX3JvbGVzIChpZCkgb24gZGVsZXRlIGNhc2NhZGUsCiAgbWVudV9pZCBiaWdpbnQgbm90IG51bGwgcmVmZXJlbmNlcyBwdWJsaWMuYWRtaW5fbWVudXMgKGlkKSBvbiBkZWxldGUgY2FzY2FkZSwKICBwcmltYXJ5IGtleSAocm9sZV9pZCwgbWVudV9pZCkKKTsKCmNyZWF0ZSB0YWJsZSBpZiBub3QgZXhpc3RzIHB1YmxpYy5hZG1pbl9zZXNzaW9ucyAoCiAgdG9rZW4gdGV4dCBwcmltYXJ5IGtleSwKICB1c2VyX2lkIGJpZ2ludCBub3QgbnVsbCByZWZlcmVuY2VzIHB1YmxpYy5hZG1pbl91c2VycyAoaWQpIG9uIGRlbGV0ZSBjYXNjYWRlLAogIGV4cGlyZXNfYXQgdGltZXN0YW1wdHogbm90IG51bGwsCiAgY3JlYXRlZF9hdCB0aW1lc3RhbXB0eiBub3QgbnVsbCBkZWZhdWx0IG5vdygpCik7CgpjcmVhdGUgaW5kZXggaWYgbm90IGV4aXN0cyBpZHhfYWRtaW5fbWVudXNfcGFyZW50IG9uIHB1YmxpYy5hZG1pbl9tZW51cyAocGFyZW50X2lkKTsKY3JlYXRlIGluZGV4IGlmIG5vdCBleGlzdHMgaWR4X2FkbWluX3VzZXJfcm9sZXNfdXNlciBvbiBwdWJsaWMuYWRtaW5fdXNlcl9yb2xlcyAodXNlcl9pZCk7CmNyZWF0ZSBpbmRleCBpZiBub3QgZXhpc3RzIGlkeF9hZG1pbl91c2VyX3JvbGVzX3JvbGUgb24gcHVibGljLmFkbWluX3VzZXJfcm9sZXMgKHJvbGVfaWQpOwpjcmVhdGUgaW5kZXggaWYgbm90IGV4aXN0cyBpZHhfYWRtaW5fcm9sZV9tZW51c19yb2xlIG9uIHB1YmxpYy5hZG1pbl9yb2xlX21lbnVzIChyb2xlX2lkKTsKY3JlYXRlIGluZGV4IGlmIG5vdCBleGlzdHMgaWR4X2FkbWluX3Nlc3Npb25zX3VzZXIgb24gcHVibGljLmFkbWluX3Nlc3Npb25zICh1c2VyX2lkKTsKCi0tIFJMU++8muW8gOWQr+S9huS4jeWIm+W7uuWFrOW8gOetlueVpe+8jOWPquaciSBzZXJ2aWNlX3JvbGUg5Y+v5Lul6K6/6Zeu44CCCmFsdGVyIHRhYmxlIHB1YmxpYy5hZG1pbl91c2VycyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwphbHRlciB0YWJsZSBwdWJsaWMuYWRtaW5fcm9sZXMgZW5hYmxlIHJvdyBsZXZlbCBzZWN1cml0eTsKYWx0ZXIgdGFibGUgcHVibGljLmFkbWluX3VzZXJfcm9sZXMgZW5hYmxlIHJvdyBsZXZlbCBzZWN1cml0eTsKYWx0ZXIgdGFibGUgcHVibGljLmFkbWluX21lbnVzIGVuYWJsZSByb3cgbGV2ZWwgc2VjdXJpdHk7CmFsdGVyIHRhYmxlIHB1YmxpYy5hZG1pbl9yb2xlX21lbnVzIGVuYWJsZSByb3cgbGV2ZWwgc2VjdXJpdHk7CmFsdGVyIHRhYmxlIHB1YmxpYy5hZG1pbl9zZXNzaW9ucyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwoKcmV2b2tlIGFsbCBvbiBwdWJsaWMuYWRtaW5fdXNlcnMsIHB1YmxpYy5hZG1pbl9yb2xlcywgcHVibGljLmFkbWluX3VzZXJfcm9sZXMsCiAgcHVibGljLmFkbWluX21lbnVzLCBwdWJsaWMuYWRtaW5fcm9sZV9tZW51cywgcHVibGljLmFkbWluX3Nlc3Npb25zIGZyb20gYW5vbiwgYXV0aGVudGljYXRlZDsKcmV2b2tlIGFsbCBvbiBhbGwgc2VxdWVuY2VzIGluIHNjaGVtYSBwdWJsaWMgZnJvbSBhbm9uLCBhdXRoZW50aWNhdGVkOwo=
+-- L-FAMILY 管理后台 RBAC（Art Design Pro 后端权限模式）
+-- 与 back_end_api/src/schema.sql 中的 admin_* 表保持一致。
+-- 访问模型：所有表开启 RLS 且不向 anon/authenticated 开放策略，
+-- 仅允许 service_role（back_end_api 服务端）访问。
+
+create table if not exists public.admin_users (
+  id bigint generated by default as identity primary key,
+  username text not null unique,
+  password_hash text not null,
+  name text not null default '',
+  email text,
+  phone text,
+  gender text not null default '男',
+  avatar text not null default '',
+  status text not null default '1',
+  last_login_at timestamptz,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+
+create table if not exists public.admin_roles (
+  id bigint generated by default as identity primary key,
+  role_name text not null,
+  role_code text not null unique,
+  description text not null default '',
+  enabled integer not null default 1,
+  is_system integer not null default 0,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+
+create table if not exists public.admin_user_roles (
+  user_id bigint not null references public.admin_users (id) on delete cascade,
+  role_id bigint not null references public.admin_roles (id) on delete cascade,
+  primary key (user_id, role_id)
+);
+
+create table if not exists public.admin_menus (
+  id bigint generated by default as identity primary key,
+  parent_id bigint references public.admin_menus (id) on delete cascade,
+  type text not null default 'menu' check (type in ('dir', 'menu', 'button')),
+  name text not null unique,
+  path text not null default '',
+  component text not null default '',
+  title text not null,
+  icon text not null default '',
+  auth_mark text not null default '',
+  sort integer not null default 0,
+  is_hide integer not null default 0,
+  is_hide_tab integer not null default 0,
+  keep_alive integer not null default 0,
+  fixed_tab integer not null default 0,
+  link text not null default '',
+  enabled integer not null default 1,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+
+create table if not exists public.admin_role_menus (
+  role_id bigint not null references public.admin_roles (id) on delete cascade,
+  menu_id bigint not null references public.admin_menus (id) on delete cascade,
+  primary key (role_id, menu_id)
+);
+
+create table if not exists public.admin_sessions (
+  token text primary key,
+  user_id bigint not null references public.admin_users (id) on delete cascade,
+  expires_at timestamptz not null,
+  created_at timestamptz not null default now()
+);
+
+create index if not exists idx_admin_menus_parent on public.admin_menus (parent_id);
+create index if not exists idx_admin_user_roles_user on public.admin_user_roles (user_id);
+create index if not exists idx_admin_user_roles_role on public.admin_user_roles (role_id);
+create index if not exists idx_admin_role_menus_role on public.admin_role_menus (role_id);
+create index if not exists idx_admin_sessions_user on public.admin_sessions (user_id);
+
+-- RLS：开启但不创建公开策略，只有 service_role 可以访问。
+alter table public.admin_users enable row level security;
+alter table public.admin_roles enable row level security;
+alter table public.admin_user_roles enable row level security;
+alter table public.admin_menus enable row level security;
+alter table public.admin_role_menus enable row level security;
+alter table public.admin_sessions enable row level security;
+
+revoke all on public.admin_users, public.admin_roles, public.admin_user_roles,
+  public.admin_menus, public.admin_role_menus, public.admin_sessions from anon, authenticated;
+revoke all on all sequences in schema public from anon, authenticated;

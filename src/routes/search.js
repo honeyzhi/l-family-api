@@ -1,1 +1,80 @@
-aW1wb3J0IHsgcmVzb2x2ZVVzZXIgfSBmcm9tICcuLi9hdXRoLmpzJwppbXBvcnQgeyBhbGwsIHJ1biB9IGZyb20gJy4uL2RiLmpzJwppbXBvcnQgeyBCYWRSZXF1ZXN0RXJyb3IsIG9rLCByZWFkSnNvbiB9IGZyb20gJy4uL3Jlc3BvbnNlLmpzJwoKYXN5bmMgZnVuY3Rpb24gbGlzdEhpc3RvcnkodXNlcklkKSB7CiAgY29uc3Qgcm93cyA9IGF3YWl0IGFsbCgKICAgICdTRUxFQ1Qga2V5d29yZCBGUk9NIHNlYXJjaF9oaXN0b3J5IFdIRVJFIHVzZXJfaWQgPSA/IE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQywgaWQgREVTQyBMSU1JVCAxMCcsCiAgICB1c2VySWQsCiAgKQogIHJldHVybiByb3dzLm1hcChyb3cgPT4gcm93LmtleXdvcmQpCn0KCmV4cG9ydCBmdW5jdGlvbiByZWdpc3RlclNlYXJjaFJvdXRlcyhyb3V0ZXIpIHsKICByb3V0ZXIuZ2V0KCcvYXBpL3NlYXJjaC1oaXN0b3J5JywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgb2socmVzLCBhd2FpdCBsaXN0SGlzdG9yeSh1c2VyLmlkKSkKICB9KQoKICAvLyDorrDlvZXmkJzntKLor43vvJrljrvph43nva7pobbvvIzmnIDlpJrkv53nlZkgMTAg5p2hCiAgcm91dGVyLnBvc3QoJy9hcGkvc2VhcmNoLWhpc3RvcnknLCBhc3luYyAocmVxLCByZXMpID0+IHsKICAgIGNvbnN0IHVzZXIgPSBhd2FpdCByZXNvbHZlVXNlcihyZXEpCiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb24ocmVxKQogICAgY29uc3Qga2V5d29yZCA9IFN0cmluZyhib2R5LmtleXdvcmQgfHwgJycpLnRyaW0oKQogICAgaWYgKCFrZXl3b3JkKSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ+aQnOe0ouivjeS4jeiDveS4uuepuicpCiAgICB9CiAgICBhd2FpdCBydW4oJ0RFTEVURSBGUk9NIHNlYXJjaF9oaXN0b3J5IFdIRVJFIHVzZXJfaWQgPSA/IEFORCBrZXl3b3JkID0gPycsIHVzZXIuaWQsIGtleXdvcmQpCiAgICBhd2FpdCBydW4oCiAgICAgICdJTlNFUlQgSU5UTyBzZWFyY2hfaGlzdG9yeSAodXNlcl9pZCwga2V5d29yZCwgY3JlYXRlZF9hdCkgVkFMVUVTICg/LCA/LCA/KScsCiAgICAgIHVzZXIuaWQsCiAgICAgIGtleXdvcmQsCiAgICAgIERhdGUubm93KCksCiAgICApCiAgICBhd2FpdCBydW4oCiAgICAgIGBERUxFVEUgRlJPTSBzZWFyY2hfaGlzdG9yeSBXSEVSRSB1c2VyX2lkID0gPyBBTkQgaWQgTk9UIElOICgKICAgICAgICAgU0VMRUNUIGlkIEZST00gc2VhcmNoX2hpc3RvcnkgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgY3JlYXRlZF9hdCBERVNDLCBpZCBERVNDIExJTUlUIDEwCiAgICAgICApYCwKICAgICAgdXNlci5pZCwKICAgICAgdXNlci5pZCwKICAgICkKICAgIG9rKHJlcywgYXdhaXQgbGlzdEhpc3RvcnkodXNlci5pZCkpCiAgfSkKCiAgcm91dGVyLmRlbGV0ZSgnL2FwaS9zZWFyY2gtaGlzdG9yeScsIGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgY29uc3QgdXNlciA9IGF3YWl0IHJlc29sdmVVc2VyKHJlcSkKICAgIGF3YWl0IHJ1bignREVMRVRFIEZST00gc2VhcmNoX2hpc3RvcnkgV0hFUkUgdXNlcl9pZCA9ID8nLCB1c2VyLmlkKQogICAgb2socmVzLCBbXSkKICB9KQoKICAvLyDmtY/op4jorrDlvZUKICByb3V0ZXIuZ2V0KCcvYXBpL2Jyb3dzZS1oaXN0b3J5JywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3Qgcm93cyA9IGF3YWl0IGFsbCgKICAgICAgJ1NFTEVDVCBpdGVtX2lkIEZST00gYnJvd3NlX2hpc3RvcnkgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgdmlld2VkX2F0IERFU0MgTElNSVQgNTAnLAogICAgICB1c2VyLmlkLAogICAgKQogICAgb2socmVzLCByb3dzLm1hcChyb3cgPT4gcm93Lml0ZW1faWQpKQogIH0pCgogIHJvdXRlci5wb3N0KCcvYXBpL2Jyb3dzZS1oaXN0b3J5JywgYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICBjb25zdCB1c2VyID0gYXdhaXQgcmVzb2x2ZVVzZXIocmVxKQogICAgY29uc3QgYm9keSA9IGF3YWl0IHJlYWRKc29uKHJlcSkKICAgIGNvbnN0IGl0ZW1JZCA9IE51bWJlcihib2R5Lml0ZW1JZCkKICAgIGlmICghTnVtYmVyLmlzSW50ZWdlcihpdGVtSWQpIHx8IGl0ZW1JZCA8PSAwKSB7CiAgICAgIHRocm93IG5ldyBCYWRSZXF1ZXN0RXJyb3IoJ2l0ZW1JZCDkuI3lkIjms5UnKQogICAgfQogICAgYXdhaXQgcnVuKAogICAgICBgSU5TRVJUIElOVE8gYnJvd3NlX2hpc3RvcnkgKHVzZXJfaWQsIGl0ZW1faWQsIHZpZXdlZF9hdCkgVkFMVUVTICg/LCA/LCA/KQogICAgICAgT04gQ09ORkxJQ1QgKHVzZXJfaWQsIGl0ZW1faWQpIERPIFVQREFURSBTRVQgdmlld2VkX2F0ID0gZXhjbHVkZWQudmlld2VkX2F0YCwKICAgICAgdXNlci5pZCwKICAgICAgaXRlbUlkLAogICAgICBEYXRlLm5vdygpLAogICAgKQogICAgY29uc3Qgcm93cyA9IGF3YWl0IGFsbCgKICAgICAgJ1NFTEVDVCBpdGVtX2lkIEZST00gYnJvd3NlX2hpc3RvcnkgV0hFUkUgdXNlcl9pZCA9ID8gT1JERVIgQlkgdmlld2VkX2F0IERFU0MgTElNSVQgNTAnLAogICAgICB1c2VyLmlkLAogICAgKQogICAgb2socmVzLCByb3dzLm1hcChyb3cgPT4gcm93Lml0ZW1faWQpKQogIH0pCn0K
+import { resolveUser } from '../auth.js'
+import { all, run } from '../db.js'
+import { BadRequestError, ok, readJson } from '../response.js'
+
+async function listHistory(userId) {
+  const rows = await all(
+    'SELECT keyword FROM search_history WHERE user_id = ? ORDER BY created_at DESC, id DESC LIMIT 10',
+    userId,
+  )
+  return rows.map(row => row.keyword)
+}
+
+export function registerSearchRoutes(router) {
+  router.get('/api/search-history', async (req, res) => {
+    const user = await resolveUser(req)
+    ok(res, await listHistory(user.id))
+  })
+
+  // 记录搜索词：去重置顶，最多保留 10 条
+  router.post('/api/search-history', async (req, res) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    const keyword = String(body.keyword || '').trim()
+    if (!keyword) {
+      throw new BadRequestError('搜索词不能为空')
+    }
+    await run('DELETE FROM search_history WHERE user_id = ? AND keyword = ?', user.id, keyword)
+    await run(
+      'INSERT INTO search_history (user_id, keyword, created_at) VALUES (?, ?, ?)',
+      user.id,
+      keyword,
+      Date.now(),
+    )
+    await run(
+      `DELETE FROM search_history WHERE user_id = ? AND id NOT IN (
+         SELECT id FROM search_history WHERE user_id = ? ORDER BY created_at DESC, id DESC LIMIT 10
+       )`,
+      user.id,
+      user.id,
+    )
+    ok(res, await listHistory(user.id))
+  })
+
+  router.delete('/api/search-history', async (req, res) => {
+    const user = await resolveUser(req)
+    await run('DELETE FROM search_history WHERE user_id = ?', user.id)
+    ok(res, [])
+  })
+
+  // 浏览记录
+  router.get('/api/browse-history', async (req, res) => {
+    const user = await resolveUser(req)
+    const rows = await all(
+      'SELECT item_id FROM browse_history WHERE user_id = ? ORDER BY viewed_at DESC LIMIT 50',
+      user.id,
+    )
+    ok(res, rows.map(row => row.item_id))
+  })
+
+  router.post('/api/browse-history', async (req, res) => {
+    const user = await resolveUser(req)
+    const body = await readJson(req)
+    const itemId = Number(body.itemId)
+    if (!Number.isInteger(itemId) || itemId <= 0) {
+      throw new BadRequestError('itemId 不合法')
+    }
+    await run(
+      `INSERT INTO browse_history (user_id, item_id, viewed_at) VALUES (?, ?, ?)
+       ON CONFLICT (user_id, item_id) DO UPDATE SET viewed_at = excluded.viewed_at`,
+      user.id,
+      itemId,
+      Date.now(),
+    )
+    const rows = await all(
+      'SELECT item_id FROM browse_history WHERE user_id = ? ORDER BY viewed_at DESC LIMIT 50',
+      user.id,
+    )
+    ok(res, rows.map(row => row.item_id))
+  })
+}

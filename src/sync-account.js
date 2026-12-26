@@ -1,1 +1,60 @@
-aW1wb3J0IHsgaGFzaFBhc3N3b3JkLCB2ZXJpZnlQYXNzd29yZCB9IGZyb20gJy4vYWRtaW4vc2VjdXJpdHkuanMnCmltcG9ydCB7IGdldCwgcnVuIH0gZnJvbSAnLi9kYi5qcycKCi8qKgogKiDlsI/nqIvluo/nlKjmiLfkuI7lkI7lj7DotoXnrqHlhbHnlKjlkIzkuIDpgq7nrrHotKblj7fvvJoKICog5Lu75LiA5L6n5L+u5pS55aS05YOP44CB5pi156ew5oiW5a+G56CB5pe277yM5ZCM5q2l5Yiw5Y+m5LiA5L6n77yM6YG/5YWN5Lik5Lu955So5oi36LWE5paZ5LiN5LiA6Ie044CCCiAqLwoKLyoqIOWwj+eoi+W6j+abtOaWsOi1hOaWmSDihpIg5ZCM5q2l5aS05YOP5LiO5pi156ew5Yiw5ZCM6YKu566x5ZCO5Y+w6LSm5Y+3ICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzeW5jQXBwUHJvZmlsZVRvQWRtaW4oZW1haWwsIG5hbWUsIGF2YXRhcikgewogIGlmICghZW1haWwpIHJldHVybgogIGF3YWl0IHJ1bigKICAgICdVUERBVEUgYWRtaW5fdXNlcnMgU0VUIG5hbWUgPSA/LCBhdmF0YXIgPSA/LCB1cGRhdGVkX2F0ID0gPyBXSEVSRSBsb3dlcihlbWFpbCkgPSA/JywKICAgIG5hbWUsCiAgICBhdmF0YXIsCiAgICBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICBTdHJpbmcoZW1haWwpLnRvTG93ZXJDYXNlKCksCiAgKQp9CgovKiog5ZCO5Y+w5pu05paw6LWE5paZIOKGkiDlkIzmraXlpLTlg4/kuI7mmLXnp7DliLDlkIzpgq7nrrHlsI/nqIvluo/nlKjmiLcgKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHN5bmNBZG1pblByb2ZpbGVUb0FwcChlbWFpbCwgbmFtZSwgYXZhdGFyKSB7CiAgaWYgKCFlbWFpbCkgcmV0dXJuCiAgYXdhaXQgcnVuKAogICAgJ1VQREFURSB1c2VycyBTRVQgbmFtZSA9ID8sIGF2YXRhciA9ID8gV0hFUkUgbG93ZXIoZW1haWwpID0gPycsCiAgICBuYW1lLAogICAgYXZhdGFyLAogICAgU3RyaW5nKGVtYWlsKS50b0xvd2VyQ2FzZSgpLAogICkKICAvLyDmmLXnp7Dlj5jmm7TlkI7vvIzlkI3kuIvllYblk4HnmoTljZblrrblkI3kuZ/opoHot5/nnYDmm7TmlrAKICBhd2FpdCBydW4oCiAgICAnVVBEQVRFIGl0ZW1zIFNFVCBzZWxsZXIgPSA/IFdIRVJFIG93bmVyX2lkIElOIChTRUxFQ1QgaWQgRlJPTSB1c2VycyBXSEVSRSBsb3dlcihlbWFpbCkgPSA/KScsCiAgICBuYW1lLAogICAgU3RyaW5nKGVtYWlsKS50b0xvd2VyQ2FzZSgpLAogICkKfQoKLyoqIOWwj+eoi+W6j+mHjee9ruWvhueggSDihpIg5LuF5b2T5ZCM6YKu566x5ZCO5Y+w6LSm5Y+35Y6f5pys5ZCM5a+G56CB5pe25ZCM5q2l5paw5a+G56CBICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzeW5jQXBwUGFzc3dvcmRUb0FkbWluKGVtYWlsLCBvbGRBcHBQYXNzd29yZCwgbmV3UGFzc3dvcmQpIHsKICBpZiAoIWVtYWlsKSByZXR1cm4KICBjb25zdCBhZG1pbiA9IGF3YWl0IGdldCgnU0VMRUNUIGlkLCBwYXNzd29yZF9oYXNoIEZST00gYWRtaW5fdXNlcnMgV0hFUkUgbG93ZXIoZW1haWwpID0gPycsIFN0cmluZyhlbWFpbCkudG9Mb3dlckNhc2UoKSkKICBpZiAoYWRtaW4gJiYgdmVyaWZ5UGFzc3dvcmQob2xkQXBwUGFzc3dvcmQsIGFkbWluLnBhc3N3b3JkX2hhc2gpKSB7CiAgICBhd2FpdCBydW4oCiAgICAgICdVUERBVEUgYWRtaW5fdXNlcnMgU0VUIHBhc3N3b3JkX2hhc2ggPSA/LCB1cGRhdGVkX2F0ID0gPyBXSEVSRSBpZCA9ID8nLAogICAgICBoYXNoUGFzc3dvcmQobmV3UGFzc3dvcmQpLAogICAgICBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICAgIGFkbWluLmlkLAogICAgKQogIH0KfQoKLyoqIOWQjuWPsOS/ruaUueWvhueggSDihpIg5LuF5b2T5ZCM6YKu566x5bCP56iL5bqP55So5oi35Y6f5pys5ZCM5a+G56CB5pe25ZCM5q2l5paw5a+G56CBICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzeW5jQWRtaW5QYXNzd29yZFRvQXBwKGVtYWlsLCBvbGRBZG1pblBhc3N3b3JkLCBuZXdQYXNzd29yZCkgewogIGlmICghZW1haWwpIHJldHVybgogIGNvbnN0IGFwcFVzZXIgPSBhd2FpdCBnZXQoJ1NFTEVDVCBpZCwgcGFzc3dvcmQgRlJPTSB1c2VycyBXSEVSRSBsb3dlcihlbWFpbCkgPSA/JywgU3RyaW5nKGVtYWlsKS50b0xvd2VyQ2FzZSgpKQogIC8vIOWFvOWuueaXp+aYjuaWh+i0puWPt+S4juW3suWNh+e6p+eahCBzY3J5cHQg5ZOI5biMCiAgaWYgKGFwcFVzZXIgJiYgKGFwcFVzZXIucGFzc3dvcmQgPT09IG9sZEFkbWluUGFzc3dvcmQgfHwgdmVyaWZ5UGFzc3dvcmQob2xkQWRtaW5QYXNzd29yZCwgYXBwVXNlci5wYXNzd29yZCkpKSB7CiAgICBhd2FpdCBydW4oJ1VQREFURSB1c2VycyBTRVQgcGFzc3dvcmQgPSA/IFdIRVJFIGlkID0gPycsIGhhc2hQYXNzd29yZChuZXdQYXNzd29yZCksIGFwcFVzZXIuaWQpCiAgfQp9Cg==
+import { hashPassword, verifyPassword } from './admin/security.js'
+import { get, run } from './db.js'
+
+/**
+ * 小程序用户与后台超管共用同一邮箱账号：
+ * 任一侧修改头像、昵称或密码时，同步到另一侧，避免两份用户资料不一致。
+ */
+
+/** 小程序更新资料 → 同步头像与昵称到同邮箱后台账号 */
+export async function syncAppProfileToAdmin(email, name, avatar) {
+  if (!email) return
+  await run(
+    'UPDATE admin_users SET name = ?, avatar = ?, updated_at = ? WHERE lower(email) = ?',
+    name,
+    avatar,
+    new Date().toISOString(),
+    String(email).toLowerCase(),
+  )
+}
+
+/** 后台更新资料 → 同步头像与昵称到同邮箱小程序用户 */
+export async function syncAdminProfileToApp(email, name, avatar) {
+  if (!email) return
+  await run(
+    'UPDATE users SET name = ?, avatar = ? WHERE lower(email) = ?',
+    name,
+    avatar,
+    String(email).toLowerCase(),
+  )
+  // 昵称变更后，名下商品的卖家名也要跟着更新
+  await run(
+    'UPDATE items SET seller = ? WHERE owner_id IN (SELECT id FROM users WHERE lower(email) = ?)',
+    name,
+    String(email).toLowerCase(),
+  )
+}
+
+/** 小程序重置密码 → 仅当同邮箱后台账号原本同密码时同步新密码 */
+export async function syncAppPasswordToAdmin(email, oldAppPassword, newPassword) {
+  if (!email) return
+  const admin = await get('SELECT id, password_hash FROM admin_users WHERE lower(email) = ?', String(email).toLowerCase())
+  if (admin && verifyPassword(oldAppPassword, admin.password_hash)) {
+    await run(
+      'UPDATE admin_users SET password_hash = ?, updated_at = ? WHERE id = ?',
+      hashPassword(newPassword),
+      new Date().toISOString(),
+      admin.id,
+    )
+  }
+}
+
+/** 后台修改密码 → 仅当同邮箱小程序用户原本同密码时同步新密码 */
+export async function syncAdminPasswordToApp(email, oldAdminPassword, newPassword) {
+  if (!email) return
+  const appUser = await get('SELECT id, password FROM users WHERE lower(email) = ?', String(email).toLowerCase())
+  // 兼容旧明文账号与已升级的 scrypt 哈希
+  if (appUser && (appUser.password === oldAdminPassword || verifyPassword(oldAdminPassword, appUser.password))) {
+    await run('UPDATE users SET password = ? WHERE id = ?', hashPassword(newPassword), appUser.id)
+  }
+}

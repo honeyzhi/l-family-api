@@ -1,1 +1,89 @@
-ZXhwb3J0IGNvbnN0IENPUlNfSEVBREVSUyA9IHsKICAnQWNjZXNzLUNvbnRyb2wtQWxsb3ctT3JpZ2luJzogJyonLAogICdBY2Nlc3MtQ29udHJvbC1BbGxvdy1NZXRob2RzJzogJ0dFVCwgUE9TVCwgUFVULCBQQVRDSCwgREVMRVRFLCBPUFRJT05TJywKICAnQWNjZXNzLUNvbnRyb2wtQWxsb3ctSGVhZGVycyc6ICdDb250ZW50LVR5cGUsIEF1dGhvcml6YXRpb24nLAogICdBY2Nlc3MtQ29udHJvbC1NYXgtQWdlJzogJzg2NDAwJywKfQoKLyoqCiAqIOe7n+S4gOWTjeW6lOWjs++8mnsgY29kZSwgbXNnLCBkYXRhIH0KICog5YmN56uvIGh0dHAudHMg57qm5a6aIGNvZGUg5Li6IDAg5oiWIDIwMCDml7bop4bkuLrmiJDlip/jgIIKICovCmV4cG9ydCBmdW5jdGlvbiBzZW5kSnNvbihyZXMsIHN0YXR1cywgcGF5bG9hZCkgewogIGNvbnN0IGJvZHkgPSBKU09OLnN0cmluZ2lmeShwYXlsb2FkKQogIHJlcy53cml0ZUhlYWQoc3RhdHVzLCB7CiAgICAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLTgnLAogICAgJ0NvbnRlbnQtTGVuZ3RoJzogQnVmZmVyLmJ5dGVMZW5ndGgoYm9keSksCiAgICAuLi5DT1JTX0hFQURFUlMsCiAgfSkKICByZXMuZW5kKGJvZHkpCn0KCmV4cG9ydCBmdW5jdGlvbiBvayhyZXMsIGRhdGEgPSBudWxsLCBtc2cgPSAnb2snKSB7CiAgc2VuZEpzb24ocmVzLCAyMDAsIHsgY29kZTogMjAwLCBtc2csIGRhdGEgfSkKfQoKZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZWQocmVzLCBkYXRhKSB7CiAgc2VuZEpzb24ocmVzLCAyMDEsIHsgY29kZTogMjAwLCBtc2c6ICdjcmVhdGVkJywgZGF0YSB9KQp9CgpleHBvcnQgZnVuY3Rpb24gZmFpbChyZXMsIHN0YXR1cywgbXNnKSB7CiAgc2VuZEpzb24ocmVzLCBzdGF0dXMsIHsgY29kZTogc3RhdHVzLCBtc2csIGRhdGE6IG51bGwgfSkKfQoKZXhwb3J0IGZ1bmN0aW9uIG5vQ29udGVudChyZXMpIHsKICByZXMud3JpdGVIZWFkKDIwNCwgQ09SU19IRUFERVJTKQogIHJlcy5lbmQoKQp9CgovKiog6K+75Y+W5bm26Kej5p6QIEpTT04g6K+35rGC5L2T77yI6ZmQ5Yi2IDVNQu+8iSAqLwpleHBvcnQgZnVuY3Rpb24gcmVhZEpzb24ocmVxKSB7CiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgIGxldCByYXcgPSAnJwogICAgcmVxLm9uKCdkYXRhJywgKGNodW5rKSA9PiB7CiAgICAgIHJhdyArPSBjaHVuawogICAgICBpZiAocmF3Lmxlbmd0aCA+IDUgKiAxMDI0ICogMTAyNCkgewogICAgICAgIHJlamVjdChPYmplY3QuYXNzaWduKG5ldyBFcnJvcign6K+35rGC5L2T6L+H5aSnJyksIHsgc3RhdHVzOiA0MTMgfSkpCiAgICAgICAgcmVxLmRlc3Ryb3koKQogICAgICB9CiAgICB9KQogICAgcmVxLm9uKCdlbmQnLCAoKSA9PiB7CiAgICAgIGlmICghcmF3KSB7CiAgICAgICAgcmVzb2x2ZSh7fSkKICAgICAgICByZXR1cm4KICAgICAgfQogICAgICB0cnkgewogICAgICAgIHJlc29sdmUoSlNPTi5wYXJzZShyYXcpKQogICAgICB9CiAgICAgIGNhdGNoIHsKICAgICAgICByZWplY3QoT2JqZWN0LmFzc2lnbihuZXcgRXJyb3IoJ+ivt+axguS9k+S4jeaYr+WQiOazleeahCBKU09OJyksIHsgc3RhdHVzOiA0MDAgfSkpCiAgICAgIH0KICAgIH0pCiAgICByZXEub24oJ2Vycm9yJywgcmVqZWN0KQogIH0pCn0KCi8qKiDkuJrliqHlj4LmlbDmoKHpqozlpLHotKUgKi8KZXhwb3J0IGNsYXNzIEJhZFJlcXVlc3RFcnJvciBleHRlbmRzIEVycm9yIHsKICBjb25zdHJ1Y3RvcihtZXNzYWdlKSB7CiAgICBzdXBlcihtZXNzYWdlKQogICAgdGhpcy5zdGF0dXMgPSA0MDAKICB9Cn0KCi8qKiDotYTmupDlhrLnqoHvvIjlpoLlkI3np7Dph43lpI3vvIkgKi8KZXhwb3J0IGNsYXNzIENvbmZsaWN0RXJyb3IgZXh0ZW5kcyBFcnJvciB7CiAgY29uc3RydWN0b3IobWVzc2FnZSkgewogICAgc3VwZXIobWVzc2FnZSkKICAgIHRoaXMuc3RhdHVzID0gNDA5CiAgfQp9CgpleHBvcnQgZnVuY3Rpb24gcmVxdWlyZUZpZWxkcyhib2R5LCBmaWVsZHMpIHsKICBmb3IgKGNvbnN0IGZpZWxkIG9mIGZpZWxkcykgewogICAgY29uc3QgdmFsdWUgPSBib2R5Py5bZmllbGRdCiAgICBpZiAodmFsdWUgPT09IHVuZGVmaW5lZCB8fCB2YWx1ZSA9PT0gbnVsbCB8fCB2YWx1ZSA9PT0gJycpIHsKICAgICAgdGhyb3cgbmV3IEJhZFJlcXVlc3RFcnJvcihg57y65bCR5b+F5aGr5Y+C5pWw77yaJHtmaWVsZH1gKQogICAgfQogIH0KfQo=
+export const CORS_HEADERS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, POST, PUT, PATCH, DELETE, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+  'Access-Control-Max-Age': '86400',
+}
+
+/**
+ * 统一响应壳：{ code, msg, data }
+ * 前端 http.ts 约定 code 为 0 或 200 时视为成功。
+ */
+export function sendJson(res, status, payload) {
+  const body = JSON.stringify(payload)
+  res.writeHead(status, {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Content-Length': Buffer.byteLength(body),
+    ...CORS_HEADERS,
+  })
+  res.end(body)
+}
+
+export function ok(res, data = null, msg = 'ok') {
+  sendJson(res, 200, { code: 200, msg, data })
+}
+
+export function created(res, data) {
+  sendJson(res, 201, { code: 200, msg: 'created', data })
+}
+
+export function fail(res, status, msg) {
+  sendJson(res, status, { code: status, msg, data: null })
+}
+
+export function noContent(res) {
+  res.writeHead(204, CORS_HEADERS)
+  res.end()
+}
+
+/** 读取并解析 JSON 请求体（限制 5MB） */
+export function readJson(req) {
+  return new Promise((resolve, reject) => {
+    let raw = ''
+    req.on('data', (chunk) => {
+      raw += chunk
+      if (raw.length > 5 * 1024 * 1024) {
+        reject(Object.assign(new Error('请求体过大'), { status: 413 }))
+        req.destroy()
+      }
+    })
+    req.on('end', () => {
+      if (!raw) {
+        resolve({})
+        return
+      }
+      try {
+        resolve(JSON.parse(raw))
+      }
+      catch {
+        reject(Object.assign(new Error('请求体不是合法的 JSON'), { status: 400 }))
+      }
+    })
+    req.on('error', reject)
+  })
+}
+
+/** 业务参数校验失败 */
+export class BadRequestError extends Error {
+  constructor(message) {
+    super(message)
+    this.status = 400
+  }
+}
+
+/** 资源冲突（如名称重复） */
+export class ConflictError extends Error {
+  constructor(message) {
+    super(message)
+    this.status = 409
+  }
+}
+
+export function requireFields(body, fields) {
+  for (const field of fields) {
+    const value = body?.[field]
+    if (value === undefined || value === null || value === '') {
+      throw new BadRequestError(`缺少必填参数：${field}`)
+    }
+  }
+}

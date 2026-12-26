@@ -1,1 +1,61 @@
-aW1wb3J0IHsgYWxsLCBydW4gfSBmcm9tICcuL2RiLmpzJwppbXBvcnQgeyBDT0xMRUNUSU9OX0NBUkRTIH0gZnJvbSAnLi9zZWVkLWNvbGxlY3Rpb24uanMnCgovKioKICog5YWo56uZ5YWx5Lqr5Y2h5rGg56eN5a2Q77ya5LuO5pS26JeP5a6e5ouN5riF5Y2V5a+85YWl77yM6YeN5aSN5Y2h77yI5ZCMIGlkIOaIluWQjOWbvuWQjOS/oeaBr++8ieWPquS/neeVmeS4gOS7veOAggogKiDljp/lp4vmuIXljZXmsqHmnInniYjmnKwgLyDnvJblj7cgLyDlsLrlr7jkv6Hmga/vvIzov5nkupvlrZfmrrXnlZnnqbrvvIzkvpvlkI7nu63ov5DokKXooaXlhYXjgIIKICovCmV4cG9ydCBjb25zdCBDQVJEX0NBVEFMT0cgPSAoKCkgPT4gewogIGNvbnN0IHNlZW5JZHMgPSBuZXcgU2V0KCkKICBjb25zdCBzZWVuU2lnbmF0dXJlcyA9IG5ldyBTZXQoKQogIGNvbnN0IGNhcmRzID0gW10KICBmb3IgKGNvbnN0IGNhcmQgb2YgQ09MTEVDVElPTl9DQVJEUykgewogICAgY29uc3QgaWQgPSBTdHJpbmcoY2FyZC5pZCB8fCAnJykudHJpbSgpCiAgICBpZiAoIWlkIHx8IHNlZW5JZHMuaGFzKGlkKSkgewogICAgICBjb250aW51ZQogICAgfQogICAgY29uc3Qgc2lnbmF0dXJlID0gW2NhcmQubmFtZSwgY2FyZC5tZW1iZXIsIGNhcmQuYWxidW0sIGNhcmQuaW1nXS5qb2luKCd8JykKICAgIGlmIChzZWVuU2lnbmF0dXJlcy5oYXMoc2lnbmF0dXJlKSkgewogICAgICBjb250aW51ZQogICAgfQogICAgc2Vlbklkcy5hZGQoaWQpCiAgICBzZWVuU2lnbmF0dXJlcy5hZGQoc2lnbmF0dXJlKQogICAgY2FyZHMucHVzaCh7CiAgICAgIGlkLAogICAgICBuYW1lOiBTdHJpbmcoY2FyZC5uYW1lIHx8ICcnKSwKICAgICAgbWVtYmVyOiBTdHJpbmcoY2FyZC5tZW1iZXIgfHwgJycpLAogICAgICBhbGJ1bTogU3RyaW5nKGNhcmQuYWxidW0gfHwgJycpLAogICAgICB2ZXJzaW9uOiBTdHJpbmcoY2FyZC52ZXJzaW9uIHx8ICcnKSwKICAgICAgY2FyZF9ubzogU3RyaW5nKGNhcmQuY2FyZF9ubyB8fCAnJyksCiAgICAgIHNpemVfbW06IFN0cmluZyhjYXJkLnNpemVfbW0gfHwgJycpLAogICAgICBpbWc6IFN0cmluZyhjYXJkLmltZyB8fCAnJyksCiAgICAgIG1ldGE6IFN0cmluZyhjYXJkLm1ldGEgfHwgJycpLAogICAgfSkKICB9CiAgcmV0dXJuIGNhcmRzCn0pKCkKCi8qKiDluYLnrYnlhpnlhaXljaHmsaDvvIjlt7LlrZjlnKjnmoQgY2FyZCBpZCDot7Pov4fvvIzkuI3opobnm5bov5DokKXooaXlhYXnmoTlrZfmrrXvvIkgKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGVuc3VyZUNhcmRDYXRhbG9nKCkgewogIGNvbnN0IGV4aXN0aW5nID0gbmV3IFNldCgoYXdhaXQgYWxsKCdTRUxFQ1QgaWQgRlJPTSBjYXJkX2NhdGFsb2cnKSkubWFwKHJvdyA9PiByb3cuaWQpKQogIGNvbnN0IHBlbmRpbmcgPSBDQVJEX0NBVEFMT0cuZmlsdGVyKGNhcmQgPT4gIWV4aXN0aW5nLmhhcyhjYXJkLmlkKSkKICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkKICBjb25zdCBjaHVua1NpemUgPSA4MAoKICBmb3IgKGxldCBpbmRleCA9IDA7IGluZGV4IDwgcGVuZGluZy5sZW5ndGg7IGluZGV4ICs9IGNodW5rU2l6ZSkgewogICAgY29uc3QgY2h1bmsgPSBwZW5kaW5nLnNsaWNlKGluZGV4LCBpbmRleCArIGNodW5rU2l6ZSkKICAgIGNvbnN0IHBsYWNlaG9sZGVycyA9IGNodW5rLm1hcCgoKSA9PiAnKD8sID8sID8sID8sID8sID8sID8sID8sID8sID8pJykuam9pbignLCAnKQogICAgY29uc3QgcGFyYW1zID0gY2h1bmsuZmxhdE1hcChjYXJkID0+IFsKICAgICAgY2FyZC5pZCwgY2FyZC5uYW1lLCBjYXJkLm1lbWJlciwgY2FyZC5hbGJ1bSwgY2FyZC52ZXJzaW9uLAogICAgICBjYXJkLmNhcmRfbm8sIGNhcmQuc2l6ZV9tbSwgY2FyZC5pbWcsIGNhcmQubWV0YSwgbm93LAogICAgXSkKICAgIGF3YWl0IHJ1bigKICAgICAgYElOU0VSVCBJTlRPIGNhcmRfY2F0YWxvZwogICAgICAgICAoaWQsIG5hbWUsIG1lbWJlciwgYWxidW0sIHZlcnNpb24sIGNhcmRfbm8sIHNpemVfbW0sIGltZywgbWV0YSwgY3JlYXRlZF9hdCkKICAgICAgIFZBTFVFUyAke3BsYWNlaG9sZGVyc30KICAgICAgIE9OIENPTkZMSUNUIChpZCkgRE8gTk9USElOR2AsCiAgICAgIC4uLnBhcmFtcywKICAgICkKICB9CiAgcmV0dXJuIHBlbmRpbmcubGVuZ3RoCn0K
+import { all, run } from './db.js'
+import { COLLECTION_CARDS } from './seed-collection.js'
+
+/**
+ * 全站共享卡池种子：从收藏实拍清单导入，重复卡（同 id 或同图同信息）只保留一份。
+ * 原始清单没有版本 / 编号 / 尺寸信息，这些字段留空，供后续运营补充。
+ */
+export const CARD_CATALOG = (() => {
+  const seenIds = new Set()
+  const seenSignatures = new Set()
+  const cards = []
+  for (const card of COLLECTION_CARDS) {
+    const id = String(card.id || '').trim()
+    if (!id || seenIds.has(id)) {
+      continue
+    }
+    const signature = [card.name, card.member, card.album, card.img].join('|')
+    if (seenSignatures.has(signature)) {
+      continue
+    }
+    seenIds.add(id)
+    seenSignatures.add(signature)
+    cards.push({
+      id,
+      name: String(card.name || ''),
+      member: String(card.member || ''),
+      album: String(card.album || ''),
+      version: String(card.version || ''),
+      card_no: String(card.card_no || ''),
+      size_mm: String(card.size_mm || ''),
+      img: String(card.img || ''),
+      meta: String(card.meta || ''),
+    })
+  }
+  return cards
+})()
+
+/** 幂等写入卡池（已存在的 card id 跳过，不覆盖运营补充的字段） */
+export async function ensureCardCatalog() {
+  const existing = new Set((await all('SELECT id FROM card_catalog')).map(row => row.id))
+  const pending = CARD_CATALOG.filter(card => !existing.has(card.id))
+  const now = new Date().toISOString()
+  const chunkSize = 80
+
+  for (let index = 0; index < pending.length; index += chunkSize) {
+    const chunk = pending.slice(index, index + chunkSize)
+    const placeholders = chunk.map(() => '(?, ?, ?, ?, ?, ?, ?, ?, ?, ?)').join(', ')
+    const params = chunk.flatMap(card => [
+      card.id, card.name, card.member, card.album, card.version,
+      card.card_no, card.size_mm, card.img, card.meta, now,
+    ])
+    await run(
+      `INSERT INTO card_catalog
+         (id, name, member, album, version, card_no, size_mm, img, meta, created_at)
+       VALUES ${placeholders}
+       ON CONFLICT (id) DO NOTHING`,
+      ...params,
+    )
+  }
+  return pending.length
+}

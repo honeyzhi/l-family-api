@@ -1,1 +1,28 @@
-LS0g5Lu75Yqh5LiA77ya5YWo56uZ5YWx5Lqr5Y2h5rGgICsg5Liq5Lq65Zu+6Ym054q25oCBCi0tIOS4jiBiYWNrX2VuZF9hcGkvc3JjL3NjaGVtYS5zcWwg5L+d5oyB5LiA6Ie044CCCgpjcmVhdGUgdGFibGUgaWYgbm90IGV4aXN0cyBwdWJsaWMuY2FyZF9jYXRhbG9nICgKICBpZCB0ZXh0IHByaW1hcnkga2V5LAogIG5hbWUgdGV4dCBub3QgbnVsbCwKICBtZW1iZXIgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGFsYnVtIHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICB2ZXJzaW9uIHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICBjYXJkX25vIHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICBzaXplX21tIHRleHQgbm90IG51bGwgZGVmYXVsdCAnJywKICBpbWcgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIG1ldGEgdGV4dCBub3QgbnVsbCBkZWZhdWx0ICcnLAogIGNyZWF0ZWRfYXQgdGltZXN0YW1wdHogbm90IG51bGwgZGVmYXVsdCBub3coKQopOwoKYWx0ZXIgdGFibGUgcHVibGljLmFyY2hpdmVfY2FyZHMKICBhZGQgY29sdW1uIGlmIG5vdCBleGlzdHMgY2F0YWxvZ19pZCB0ZXh0IHJlZmVyZW5jZXMgcHVibGljLmNhcmRfY2F0YWxvZyAoaWQpIG9uIGRlbGV0ZSBzZXQgbnVsbDsKCmFsdGVyIHRhYmxlIHB1YmxpYy5hcmNoaXZlX2NhcmRzIGRyb3AgY29uc3RyYWludCBpZiBleGlzdHMgYXJjaGl2ZV9jYXJkc19zdGF0ZV9jaGVjazsKYWx0ZXIgdGFibGUgcHVibGljLmFyY2hpdmVfY2FyZHMKICBhZGQgY29uc3RyYWludCBhcmNoaXZlX2NhcmRzX3N0YXRlX2NoZWNrCiAgY2hlY2sgKHN0YXRlIGluICgnb3duZWQnLCAnd2FudGVkJywgJ2R1cGxpY2F0ZScsICdub25lJykpOwoKY3JlYXRlIGluZGV4IGlmIG5vdCBleGlzdHMgaWR4X2FyY2hpdmVfY2FyZHNfb3duZXJfY2F0YWxvZyBvbiBwdWJsaWMuYXJjaGl2ZV9jYXJkcyAob3duZXJfaWQsIGNhdGFsb2dfaWQpOwoKYWx0ZXIgdGFibGUgcHVibGljLmNhcmRfY2F0YWxvZyBlbmFibGUgcm93IGxldmVsIHNlY3VyaXR5OwpyZXZva2UgYWxsIG9uIHB1YmxpYy5jYXJkX2NhdGFsb2cgZnJvbSBhbm9uLCBhdXRoZW50aWNhdGVkOwo=
+-- 任务一：全站共享卡池 + 个人图鉴状态
+-- 与 back_end_api/src/schema.sql 保持一致。
+
+create table if not exists public.card_catalog (
+  id text primary key,
+  name text not null,
+  member text not null default '',
+  album text not null default '',
+  version text not null default '',
+  card_no text not null default '',
+  size_mm text not null default '',
+  img text not null default '',
+  meta text not null default '',
+  created_at timestamptz not null default now()
+);
+
+alter table public.archive_cards
+  add column if not exists catalog_id text references public.card_catalog (id) on delete set null;
+
+alter table public.archive_cards drop constraint if exists archive_cards_state_check;
+alter table public.archive_cards
+  add constraint archive_cards_state_check
+  check (state in ('owned', 'wanted', 'duplicate', 'none'));
+
+create index if not exists idx_archive_cards_owner_catalog on public.archive_cards (owner_id, catalog_id);
+
+alter table public.card_catalog enable row level security;
+revoke all on public.card_catalog from anon, authenticated;

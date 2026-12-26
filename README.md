@@ -1,1 +1,186 @@
-IyBMLUZBTUlMWSDlkI7nq68gQVBJCgpOb2RlLmpzIOWOn+eUnyBgaHR0cGAg5pyN5Yqh77yM5pSv5oyB5Lik56eN5pWw5o2u5rqQ77yaCgp8IOaooeW8jyB8IOinpuWPkeadoeS7tiB8IOeUqOmAlCB8CnwtLS0tLS18LS0tLS0tLS0tfC0tLS0tLXwKfCAqKlN1cGFiYXNlIFBvc3RncmVzKiogfCDphY3nva7kuoYgYFNVUEFCQVNFX0RCX1VSTGAgLyBgREFUQUJBU0VfVVJMYCB8IOe6v+S4iiAvIOWkmuerr+WFseS6q+aVsOaNriB8CnwgKirmnKzlnLAgU1FMaXRlKiogfCDmnKrphY3nva7ov57mjqXkuLLvvIjpu5jorqTvvIkgfCDnprvnur/lvIDlj5HjgIHmtYvor5XvvIhgZGF0YS9sLWZhbWlseS5kYmDvvIkgfAoKU3VwYWJhc2Ug6aG555uu77yaKipMLUZBTUlMWSoq77yIYHV1YXZ5eHZ3b2xxaWdlbHN6bnRpYO+8ie+8jOihqOe7k+aehOW3sumAmui/hyBgc3VwYWJhc2UvbWlncmF0aW9uc2Ag5bu65aW977yMMTMg5byg6KGo5YWo6YOo5byA5ZCvIFJMU++8jOS7heWFgeiuuCBzZXJ2aWNlIHJvbGUgLyDmlbDmja7lupPov57mjqXorr/pl67jgIIKCiMjIOeOr+Wig+imgeaxggoKLSBOb2RlLmpzID49IDIyLjnvvIjlvZPliY3lvIDlj5Hnjq/looMgTm9kZSAyNO+8iQotIOi/nuaOpSBTdXBhYmFzZSDml7bpnIDopoHpobnnm67mlbDmja7lupPov57mjqXkuLIKCiMjIOWQr+WKqAoKYGBgYmFzaApjZCBiYWNrX2VuZF9hcGkKbnBtIGluc3RhbGwKCiMg5Y+v6YCJ77ya6L+e5o6lIFN1cGFiYXNl77yI5LiN5Yib5bu6IC5lbnYg5YiZ5L2/55So5pys5ZywIFNRTGl0Ze+8iQpjb3B5IC5lbnYuZXhhbXBsZSAuZW52ICAgIyBXaW5kb3dzCiMg57yW6L6RIC5lbnbvvIzloavlhaUgU1VQQUJBU0VfREJfVVJMCgpucG0gc3RhcnQgICAgICAgICAgIyDlkK/liqggQVBJ77yM6buY6K6kIGh0dHA6Ly8xMjcuMC4wLjE6MzAwMApucG0gcnVuIGRldiAgICAgICAgIyAtLXdhdGNoIOW8gOWPkeaooeW8jwpucG0gcnVuIHNlZWQgICAgICAgIyDpppbmrKHliJ3lp4vljJbmlbDmja7vvIjlt7LmnInmlbDmja7kvJrot7Pov4fvvIkKbnBtIHJ1biBzZWVkOnJlc2V0ICMg5riF56m65bm26YeN5paw5YaZ5YWl5ryU56S65pWw5o2uCm5wbSB0ZXN0ICAgICAgICAgICAjIOWQjuerr+aOpeWPo+mbhuaIkOa1i+ivle+8iG5vZGU6dGVzdO+8iQpgYGAKCuerr+WPo+WPr+eUqCBgUE9SVGAg6KaG55uW44CCYC5lbnZgIOeUsSBOb2RlIOWOn+eUnyBgLS1lbnYtZmlsZS1pZi1leGlzdHNgIOWKoOi9ve+8jOaXoOmcgCBkb3RlbnbjgIIKCiMjIyDov57mjqUgU3VwYWJhc2UKCuWcqCBbU3VwYWJhc2Ug5o6n5Yi25Y+wXShodHRwczovL3N1cGFiYXNlLmNvbS9kYXNoYm9hcmQvcHJvamVjdC91dWF2eXh2d29scWlnZWxzem50aS9zZXR0aW5ncy9kYXRhYmFzZSkg4oaSIFByb2plY3QgU2V0dGluZ3Mg4oaSIERhdGFiYXNlIOWkjeWItui/nuaOpeS4su+8jOWGmeWFpSBgLmVudmDvvJoKCmBgYGluaQpTVVBBQkFTRV9EQl9VUkw9cG9zdGdyZXNxbDovL3Bvc3RncmVzLnV1YXZ5eHZ3b2xxaWdlbHN6bnRpOjzlr4bnoIE+QGF3cy0wLWV1LXdlc3QtMi5wb29sZXIuc3VwYWJhc2UuY29tOjY1NDMvcG9zdGdyZXM/dXNlbGlicHFjb21wYXQ9dHJ1ZSZzc2xtb2RlPXJlcXVpcmUKYGBgCgo+IOmhueebruS9jeS6jiBBV1MgYGV1LXdlc3QtMmDvvIjkvKbmlabvvInvvIzmjqjojZAgVHJhbnNhY3Rpb24gcG9vbGVy77yI56uv5Y+jIDY1NDPvvInjgIIKPiBgcGdgIDguMjMg6LW3IGBzc2xtb2RlPXJlcXVpcmVgIOS8muagoemqjOivgeS5pumTvu+8jFN1cGFiYXNlIOi/nuaOpeaxoOmcgOimgSBgdXNlbGlicHFjb21wYXQ9dHJ1ZWAg5L+d5oyBIGxpYnBxIOivreS5ieOAggo+IOWhq+WlveWQjui/kOihjCBgbnBtIHN0YXJ0YO+8jOacjeWKoeaXpeW/l+S8muaYvuekuiBg77yI5pWw5o2u5bqT77yacG9zdGdyZXPvvIlg77yM6aaW5qyh5ZCv5Yqo5Lya6Ieq5Yqo5YaZ5YWl5ryU56S65pWw5o2u44CCCgojIyBTdXBhYmFzZSDnu5PmnoTnrqHnkIYKCmBgYGJhc2gKIyBTUUwg6L+B56e777yI5bey5bqU55So5Yiw6aG555uu77yJCmJhY2tfZW5kX2FwaS9zdXBhYmFzZS9taWdyYXRpb25zLzIwMjYxMjIzMDAwMDAwX2luaXRfbF9mYW1pbHkuc3FsCmJhY2tfZW5kX2FwaS9zdXBhYmFzZS9taWdyYXRpb25zLzIwMjYxMjIzMDAwMDAxX2FkZF9vcmRlcmluZ19jb2x1bW5zLnNxbApiYWNrX2VuZF9hcGkvc3VwYWJhc2UvbWlncmF0aW9ucy8yMDI2MTIyMzAwMDAwMl9hZGRfZm9yZWlnbl9rZXlfaW5kZXhlcy5zcWwKCiMg5LuOIHNlZWQtZGF0YS5qcyDph43mlrDnlJ/miJDlj6/lr7zlhaUgU3VwYWJhc2UgU1FMIEVkaXRvciDnmoTlrozmlbTnp43lrZAKbnBtIHJ1biBleHBvcnQ6c2VlZApgYGAKCuWmguaenOaaguaXtuS4jeaDs+e7meWQjuerr+aVsOaNruW6k+Wvhuegge+8jOS5n+WPr+S7peebtOaOpeWcqCBTdXBhYmFzZSBEYXNoYm9hcmQg4oaSIFNRTCBFZGl0b3Ig5omn6KGMIGBzdXBhYmFzZS9zZWVkLnNxbGAg54GM5YWl5ryU56S65pWw5o2u44CCCgojIyDmlLbol4/lm77niYflr7zlhaUKCmDlm77niYcvYCDnm67lvZXph4znmoTmlLbol4/lm77vvIjmjInmiJDlkZjjgIHlk4HnsbvliIbmlofku7blpLnvvInlj6/ku6XkuIDplK7lr7zlhaXlm77pibTvvJoKCmBgYGJhc2gKbm9kZSBzY3JpcHRzL2ltcG9ydC1jb2xsZWN0aW9uLmpzICAgICAgIyDlr7zlhaXlm77niYcg4oaSIOWbvumJtApub2RlIHNjcmlwdHMvZGVyaXZlLW1hcmtldC1jb250ZW50LmpzICAgIyDku47lm77pibTmtL7nlJ/pgJvpgJvllYblk4EgLyDliqjmgIEKbnBtIHJ1biBzZWVkOnJlc2V0ICAgICAgICAgICAgICAgICAgICAgIyDlkIzmraXliLDlvZPliY3mlbDmja7lupPvvIhTdXBhYmFzZSDmiJYgU1FMaXRl77yJCmBgYAoK6ISa5pys5Lya6Ieq5Yqo5Y676YeN44CB5Y6L57yp5YiwIDU2MHB4IOWuve+8jOW5tueUn+aIkOS4ieS7veS6p+eJqe+8mgoKLSBgZnJvbmRfZW5kL3NyYy9zdGF0aWMvaW1hZ2VzL2xmL2NvbGxlY3Rpb24vKi5qcGdg77yI5Y6L57yp5ZCO55qE5Zu+54mH77yJCi0gYGZyb25kX2VuZC9zcmMvZGF0YS9jb2xsZWN0aW9uLnRzYO+8iOWJjeerr+WbvumJtOebruW9le+8iQotIGBiYWNrX2VuZF9hcGkvc3JjL3NlZWQtY29sbGVjdGlvbi5qc2DvvIjlkI7nq6/np43lrZDmlbDmja7vvIkKCiMjIOaVsOaNruW6k+aooeWeiwoKfCDooaggfCDor7TmmI4gfAp8LS0tLXwtLS0tLS18CnwgYHVzZXJzYCAvIGBzZXNzaW9uc2AgfCDlupTnlKjoh6rmnInotKblj7fkuI7nmbvlvZXkvJror50gfAp8IGBpdGVtc2AgLyBgc29sZF9pdGVtc2AgfCDlnKjllK7llYblk4HjgIHlt7LmiJDkuqTorrDlvZUgfAp8IGBhcmNoaXZlX2NhcmRzYCB8IOWwj+WNoeWbvumJtOS4juaLpeacieeKtuaAgSB8CnwgYG9yZGVyc2AgfCDorqLljZXkuI7or4Tku7fnirbmgIEgfAp8IGBhZGRyZXNzZXNgIHwg5pS26LSn5Zyw5Z2AIHwKfCBgY2hhdF90aHJlYWRzYCAvIGBjaGF0X21lc3NhZ2VzYCB8IOiBiuWkqeS8muivneS4jua2iOaBryB8CnwgYHNlYXJjaF9oaXN0b3J5YCAvIGBicm93c2VfaGlzdG9yeWAgfCDmkJzntKLkuI7mtY/op4jorrDlvZUgfAp8IGBwb3N0c2AgLyBgcmV2aWV3c2AgfCDliqjmgIHkuI7or4Tku7cgfAoKIyMg6LSm5Y+3Cgp8IOWcuuaZryB8IOi0puWPtyB8IOWHreivgSB8CnwtLS0tLS18LS0tLS0tfC0tLS0tLXwKfCDlsI/nqIvluo/pqozor4HnoIHnmbvlvZUgfCDku7vmhI/miYvmnLrlj7cgLyDpgq7nrrEgfCBgODg4NjY2YCB8Cnwg5bCP56iL5bqP6LSm5Y+35a+G56CB55m75b2VIHwgYGRlbW9gIHwgYDEyMzQ1NmAgfAp8IOeuoeeQhuWQjuWPsOi2hee6p+euoeeQhuWRmCB8IGAyOTY5NzY4NzUzQHFxLmNvbWDvvIjmiJYgYDI5Njk3Njg3NTNg77yJIHwg5LiO5bCP56iL5bqP5rOo5YaM5a+G56CB5LiA6Ie0IHwKCuacqueZu+W9leaXtuWwj+eoi+W6j+aOpeWPo+WbnumAgOWIsOa8lOekuueUqOaIt++8iOWNleeUqOaIt+a8lOekuuaooeW8j++8ie+8jOeZu+W9leWQjuS9v+eUqCBgQXV0aG9yaXphdGlvbjogQmVhcmVyIDx0b2tlbj5g44CCCgojIyDnrqHnkIblkI7lj7DvvIhiYWNrX2VuZO+8iQoK566h55CG5ZCO5Y+w5L2/55So54us56uLIFJCQUPvvIhgYWRtaW5fKmAg6KGo77yJ77yM5bCP56iL5bqP55yf5a6e5rOo5YaM55So5oi3IGAyOTY5NzY4NzUzQHFxLmNvbWAg5bey57uR5a6aIGBSX1NVUEVSYCDotoXnuqfnrqHnkIblkZjvvIzmvJTnpLrnrqHnkIblkZjotKblj7flt7LmuIXnkIbjgIIKCuWQjOatpeiPnOWNleS4jui2hee6p+euoeeQhuWRmOWIsOW9k+WJjeaVsOaNruW6k++8mgoKYGBgYmFzaApucG0gcnVuIGFkbWluOnN5bmMKYGBgCgrnrqHnkIbnq6/kuJrliqHmjqXlj6PvvIjlnYfpnIDlkI7lj7DnmbvlvZXmgIHkuI7oj5zljZUv5oyJ6ZKu5p2D6ZmQ77yJ77yaCgp8IOaooeWdlyB8IOaOpeWPoyB8CnwtLS0tLS18LS0tLS0tfAp8IOaOp+WItuWPsCB8IGBHRVQgL2FwaS9hZG1pbi9kYXNoYm9hcmQvc3RhdHNgIHwKfCDlsI/nqIvluo/nlKjmiLcgfCBgR0VUIC9hcGkvYWRtaW4vYXBwLXVzZXJzYCB8Cnwg5ZWG5ZOBIHwgYEdFVC9QVVQvREVMRVRFIC9hcGkvYWRtaW4vaXRlbXNbLzppZF1gIHwKfCDorqLljZUgfCBgR0VUL1BVVC9ERUxFVEUgL2FwaS9hZG1pbi9vcmRlcnNbLzppZF1gIHwKfCDlm77pibQgfCBgR0VUIC9hcGkvYWRtaW4vYXJjaGl2ZS1jYXJkc2DjgIFgUFVUIC9hcGkvYWRtaW4vYXJjaGl2ZS1jYXJkcy86aWQvc3RhdGVgIHwKfCDliqjmgIHkuI7or4Tku7cgfCBgR0VUL0RFTEVURSAvYXBpL2FkbWluL3Bvc3RzWy86aWRdYOOAgWBHRVQvREVMRVRFIC9hcGkvYWRtaW4vcmV2aWV3c1svOmlkXWAgfAp8IOiBiuWkqeS8muivnSB8IGBHRVQgL2FwaS9hZG1pbi9jaGF0c2AgfAp8IFJCQUMgfCBgL2FwaS9hZG1pbi9sb2dpbmDjgIFgL2xvZ291dGDjgIFgL3VzZXIvaW5mb2DjgIFgL3VzZXJzYOOAgWAvcm9sZXNg44CBYC9tZW51c2AgfAoKIyMg5ZON5bqU5qC85byPCgrmiJDlip/vvJoKCmBgYGpzb24KeyAiY29kZSI6IDIwMCwgIm1zZyI6ICJvayIsICJkYXRhIjoge30gfQpgYGAKCuWksei0pe+8mgoKYGBganNvbgp7ICJjb2RlIjogNDA0LCAibXNnIjogIuWVhuWTgeS4jeWtmOWcqCIsICJkYXRhIjogbnVsbCB9CmBgYAoK5YmN56uvIGBzcmMvaHR0cC9odHRwLnRzYCDlt7LmjInmraTnuqblrprmi4bljIXvvJpIVFRQIDJ4eCDkuJQgYGNvZGVgIOS4uiAwLzIwMCDml7bnm7TmjqXov5Tlm54gYGRhdGFg44CCCgojIyDmjqXlj6PkuIDop4gKCnwg5qih5Z2XIHwg5pa55rOV5LiO6Lev5b6EIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS0tLS0tLXwtLS0tLS18Cnwg5YGl5bq35qOA5p+lIHwgYEdFVCAvYXBpL2hlYWx0aGAgfCDmnI3liqHkuI7lvZPliY3mlbDmja7lupPnsbvlnosgfAp8IOWQr+WKqOaVsOaNriB8IGBHRVQgL2FwaS9ib290c3RyYXBgIHwg5LiA5qyh5oCn5ouJ5Y+W5YmN56uvIHN0b3JlIOWFqOmDqOaVsOaNriB8Cnwg6K6k6K+BIHwgYFBPU1QgL2FwaS9hdXRoL2xvZ2luYCB8IOmqjOivgeeggeaIlui0puWPt+WvhueggeeZu+W9lSB8Cnwg6K6k6K+BIHwgYFBPU1QgL2FwaS9hdXRoL3JlZ2lzdGVyYCB8IOazqOWGjCB8Cnwg6K6k6K+BIHwgYEdFVCAvYXBpL2F1dGgvbWVgIHwg5b2T5YmN55So5oi3IHwKfCDorqTor4EgfCBgUE9TVCAvYXBpL2F1dGgvbG9nb3V0YCB8IOmAgOWHuueZu+W9lSB8Cnwg6LWE5paZIHwgYEdFVCAvYXBpL3Byb2ZpbGVgIC8gYFBVVCAvYXBpL3Byb2ZpbGVgIHwg6K+75Y+WIC8g5L+u5pS55pi156ew44CB562+5ZCN44CB5aS05YOPIHwKfCDllYblk4EgfCBgR0VUIC9hcGkvaXRlbXM/Y2F0PSZrZXl3b3JkPSZ3YW50ZWQ9MSZtaW5lPTEmc3dhcD0xYCB8IOWIl+ihqOS4juetm+mAiSB8Cnwg5ZWG5ZOBIHwgYEdFVCAvYXBpL2l0ZW1zLzppZGAgfCDor6bmg4UgfAp8IOWVhuWTgSB8IGBQT1NUIC9hcGkvaXRlbXNgIHwg5Y+R5biD6Zey572uIHwKfCDllYblk4EgfCBgUFVUIC9hcGkvaXRlbXMvOmlkYCB8IOe8lui+kSB8Cnwg5ZWG5ZOBIHwgYERFTEVURSAvYXBpL2l0ZW1zLzppZGAgfCDkuIvmnrYgfAp8IOWVhuWTgSB8IGBQT1NUIC9hcGkvaXRlbXMvOmlkL3dhbnRlZGAgfCDmg7PopoEgLyDlj5bmtojmg7PopoHvvIjlhbzlrrkgYFBBVENIYO+8iSB8Cnwg5Zu+6Ym0IHwgYEdFVCAvYXBpL2FyY2hpdmUtY2FyZHM/bWVtYmVyPSZhbGJ1bT0mc3RhdGU9YCB8IOWNoemdouWIl+ihqCB8Cnwg5Zu+6Ym0IHwgYFBPU1QgL2FwaS9hcmNoaXZlLWNhcmRzLzppZC9zdGF0ZWAgfCDkv67mlLnmi6XmnInnirbmgIHvvIjlhbzlrrkgYFBBVENIYO+8iSB8Cnwg6K6i5Y2VIHwgYEdFVCAvYXBpL29yZGVycz9zdGF0dXM9YCAvIGBQT1NUIC9hcGkvb3JkZXJzYCB8IOWIl+ihqCAvIOS4i+WNlSB8Cnwg6K6i5Y2VIHwgYFBVVCAvYXBpL29yZGVycy86aWRgIHwg5pu05paw54q25oCB77yI5YW85a65IGBQQVRDSGDvvIkgfAp8IOiuouWNlSB8IGBQT1NUIC9hcGkvb3JkZXJzLzppZC9yZXZpZXdgIHwg6K+E5Lu35bm25a6M5oiQ6K6i5Y2VIHwKfCDlnLDlnYAgfCBgR0VUL1BPU1QgL2FwaS9hZGRyZXNzZXNgIHwg5YiX6KGoIC8g5paw5aKeIHwKfCDlnLDlnYAgfCBgUFVUIC9hcGkvYWRkcmVzc2VzLzppZGAgLyBgREVMRVRFIC9hcGkvYWRkcmVzc2VzLzppZGAgfCDnvJbovpEgLyDliKDpmaQgfAp8IOWcsOWdgCB8IGBQT1NUIC9hcGkvYWRkcmVzc2VzLzppZC9kZWZhdWx0YCB8IOiuvuS4uum7mOiupO+8iOWFvOWuuSBgUEFUQ0hg77yJIHwKfCDogYrlpKkgfCBgR0VUIC9hcGkvY2hhdHMvdGhyZWFkc2AgfCDkvJror53liJfooaggfAp8IOiBiuWkqSB8IGBHRVQvUE9TVCAvYXBpL2NoYXRzLzpzZWxsZXIvbWVzc2FnZXNgIHwg5raI5oGv5YiX6KGoIC8g5Y+R6YCB5raI5oGvIHwKfCDogYrlpKkgfCBgUE9TVCAvYXBpL2NoYXRzL3RocmVhZHMvOnNlbGxlci9yZWFkYCB8IOagh+iusOW3suivu++8iOWFvOWuuSBgUEFUQ0hg77yJIHwKfCDmkJzntKIgfCBgR0VUL1BPU1QvREVMRVRFIC9hcGkvc2VhcmNoLWhpc3RvcnlgIHwg5Y6G5Y+y5pCc57SiIHwKfCDmtY/op4ggfCBgR0VUL1BPU1QgL2FwaS9icm93c2UtaGlzdG9yeWAgfCDmtY/op4jorrDlvZUgfAp8IOWKqOaAgSB8IGBHRVQvUE9TVCAvYXBpL3Bvc3RzYCAvIGBQT1NUIC9hcGkvcG9zdHMvOmlkL2xpa2VgIHwg5Yqo5oCB5LiO54K56LWeIHwKfCDor4Tku7cgfCBgR0VUL1BPU1QgL2FwaS9yZXZpZXdzYCB8IOivhOS7t+WIl+ihqCAvIOaWsOWiniB8Cgo+IOWwj+eoi+W6j+erryBgd3gucmVxdWVzdGAg5LiN5pSv5oyBIGBQQVRDSGDvvIzlm6DmraTliY3nq6/nu5/kuIDkvb/nlKggYFBPU1RgIC8gYFBVVGDvvJvlkI7nq6/lkIzml7bkv53nlZkgYFBBVENIYCDku6XlhbzlrrkgUkVTVCDosIPor5XjgIIKCj4g5pys6aG555uu5piv5ryU56S65oCn6LSo55qE5Y2V55So5oi35bqU55So77ya5a+G56CB5piO5paH5a2Y5YKo44CB5peg6aKR546H6ZmQ5Yi277yM6K+35Yu/55u05o6l55So5LqO55Sf5Lqn546v5aKD44CCCgojIyDliY3nq6/lr7nmjqUKCmBmcm9uZF9lbmRgIOeahOivt+axguWxguaXoOmcgOaWsOWinuS+nei1lu+8mgoKLSDlvIDlj5Hnjq/looPlnLDlnYDvvJpgZnJvbmRfZW5kL2Vudi8uZW52LmRldmVsb3BtZW50YCDkuK3nmoQgYFZJVEVfU0VSVkVSX0JBU0VVUkwgPSAnaHR0cDovLzEyNy4wLjAuMTozMDAwJ2AKLSDmjqXlj6PlrprkuYnvvJpgZnJvbmRfZW5kL3NyYy9hcGkvbGYudHNgCi0g5ZCv5Yqo5pe25ZCM5q2l77yaYGZyb25kX2VuZC9zcmMvQXBwLnZ1ZWAg55qEIGBvbkxhdW5jaGAg6LCD55SoIGB1c2VMZlN0b3JlKCkuaHlkcmF0ZSgpYAotIOihqOWNleWGmeW6k+eUsSBgZnJvbmRfZW5kL3NyYy9zdG9yZS9sZi50c2Ag57uf5LiA5a6M5oiQ77yI5LmQ6KeC5pu05pawICsg5ZCO5Y+w5ZCM5q2l77yM5ZCO56uv5LiN5Y+v55So5pe25L+d55WZ5pys5Zyw5pWI5p6c77yJCgrnnJ/mnLrosIPor5Xml7bor7fmioogYDEyNy4wLjAuMWAg5o2i5oiQ55S16ISR55qE5bGA5Z+f572RIElQ77yM5bm25Zyo5b6u5L+h5byA5Y+R6ICF5bel5YW35Lit5YWz6Zet5Z+f5ZCN5qCh6aqM44CCCg==
+# L-FAMILY 后端 API
+
+Node.js 原生 `http` 服务，支持两种数据源：
+
+| 模式 | 触发条件 | 用途 |
+|------|---------|------|
+| **Supabase Postgres** | 配置了 `SUPABASE_DB_URL` / `DATABASE_URL` | 线上 / 多端共享数据 |
+| **本地 SQLite** | 未配置连接串（默认） | 离线开发、测试（`data/l-family.db`） |
+
+Supabase 项目：**L-FAMILY**（`uuavyxvwolqigelsznti`），表结构已通过 `supabase/migrations` 建好，13 张表全部开启 RLS，仅允许 service role / 数据库连接访问。
+
+## 环境要求
+
+- Node.js >= 22.9（当前开发环境 Node 24）
+- 连接 Supabase 时需要项目数据库连接串
+
+## 启动
+
+```bash
+cd back_end_api
+npm install
+
+# 可选：连接 Supabase（不创建 .env 则使用本地 SQLite）
+copy .env.example .env   # Windows
+# 编辑 .env，填入 SUPABASE_DB_URL
+
+npm start          # 启动 API，默认 http://127.0.0.1:3000
+npm run dev        # --watch 开发模式
+npm run seed       # 首次初始化数据（已有数据会跳过）
+npm run seed:reset # 清空并重新写入演示数据
+npm test           # 后端接口集成测试（node:test）
+```
+
+端口可用 `PORT` 覆盖。`.env` 由 Node 原生 `--env-file-if-exists` 加载，无需 dotenv。
+
+### 连接 Supabase
+
+在 [Supabase 控制台](https://supabase.com/dashboard/project/uuavyxvwolqigelsznti/settings/database) → Project Settings → Database 复制连接串，写入 `.env`：
+
+```ini
+SUPABASE_DB_URL=postgresql://postgres.uuavyxvwolqigelsznti:<密码>@aws-0-eu-west-2.pooler.supabase.com:6543/postgres?uselibpqcompat=true&sslmode=require
+```
+
+> 项目位于 AWS `eu-west-2`（伦敦），推荐 Transaction pooler（端口 6543）。
+> `pg` 8.23 起 `sslmode=require` 会校验证书链，Supabase 连接池需要 `uselibpqcompat=true` 保持 libpq 语义。
+> 填好后运行 `npm start`，服务日志会显示 `（数据库：postgres）`，首次启动会自动写入演示数据。
+
+## Supabase 结构管理
+
+```bash
+# SQL 迁移（已应用到项目）
+back_end_api/supabase/migrations/20261223000000_init_l_family.sql
+back_end_api/supabase/migrations/20261223000001_add_ordering_columns.sql
+back_end_api/supabase/migrations/20261223000002_add_foreign_key_indexes.sql
+
+# 从 seed-data.js 重新生成可导入 Supabase SQL Editor 的完整种子
+npm run export:seed
+```
+
+如果暂时不想给后端数据库密码，也可以直接在 Supabase Dashboard → SQL Editor 执行 `supabase/seed.sql` 灌入演示数据。
+
+## 收藏图片导入
+
+`图片/` 目录里的收藏图（按成员、品类分文件夹）可以一键导入图鉴：
+
+```bash
+node scripts/import-collection.js      # 导入图片 → 图鉴
+node scripts/derive-market-content.js   # 从图鉴派生逛逛商品 / 动态
+npm run seed:reset                     # 同步到当前数据库（Supabase 或 SQLite）
+```
+
+脚本会自动去重、压缩到 560px 宽，并生成三份产物：
+
+- `frond_end/src/static/images/lf/collection/*.jpg`（压缩后的图片）
+- `frond_end/src/data/collection.ts`（前端图鉴目录）
+- `back_end_api/src/seed-collection.js`（后端种子数据）
+
+## 数据库模型
+
+| 表 | 说明 |
+|----|------|
+| `users` / `sessions` | 应用自有账号与登录会话 |
+| `items` / `sold_items` | 在售商品、已成交记录 |
+| `archive_cards` | 小卡图鉴与拥有状态 |
+| `orders` | 订单与评价状态 |
+| `addresses` | 收货地址 |
+| `chat_threads` / `chat_messages` | 聊天会话与消息 |
+| `search_history` / `browse_history` | 搜索与浏览记录 |
+| `posts` / `reviews` | 动态与评价 |
+
+## 账号
+
+| 场景 | 账号 | 凭证 |
+|------|------|------|
+| 小程序验证码登录 | 任意手机号 / 邮箱 | `888666` |
+| 小程序账号密码登录 | `demo` | `123456` |
+| 管理后台超级管理员 | `2969768753@qq.com`（或 `2969768753`） | 与小程序注册密码一致 |
+
+未登录时小程序接口回退到演示用户（单用户演示模式），登录后使用 `Authorization: Bearer <token>`。
+
+## 管理后台（back_end）
+
+管理后台使用独立 RBAC（`admin_*` 表），小程序真实注册用户 `2969768753@qq.com` 已绑定 `R_SUPER` 超级管理员，演示管理员账号已清理。
+
+同步菜单与超级管理员到当前数据库：
+
+```bash
+npm run admin:sync
+```
+
+管理端业务接口（均需后台登录态与菜单/按钮权限）：
+
+| 模块 | 接口 |
+|------|------|
+| 控制台 | `GET /api/admin/dashboard/stats` |
+| 小程序用户 | `GET /api/admin/app-users` |
+| 商品 | `GET/PUT/DELETE /api/admin/items[/:id]` |
+| 订单 | `GET/PUT/DELETE /api/admin/orders[/:id]` |
+| 图鉴 | `GET /api/admin/archive-cards`、`PUT /api/admin/archive-cards/:id/state` |
+| 动态与评价 | `GET/DELETE /api/admin/posts[/:id]`、`GET/DELETE /api/admin/reviews[/:id]` |
+| 聊天会话 | `GET /api/admin/chats` |
+| RBAC | `/api/admin/login`、`/logout`、`/user/info`、`/users`、`/roles`、`/menus` |
+
+## 响应格式
+
+成功：
+
+```json
+{ "code": 200, "msg": "ok", "data": {} }
+```
+
+失败：
+
+```json
+{ "code": 404, "msg": "商品不存在", "data": null }
+```
+
+前端 `src/http/http.ts` 已按此约定拆包：HTTP 2xx 且 `code` 为 0/200 时直接返回 `data`。
+
+## 接口一览
+
+| 模块 | 方法与路径 | 说明 |
+|------|-----------|------|
+| 健康检查 | `GET /api/health` | 服务与当前数据库类型 |
+| 启动数据 | `GET /api/bootstrap` | 一次性拉取前端 store 全部数据 |
+| 认证 | `POST /api/auth/login` | 验证码或账号密码登录 |
+| 认证 | `POST /api/auth/register` | 注册 |
+| 认证 | `GET /api/auth/me` | 当前用户 |
+| 认证 | `POST /api/auth/logout` | 退出登录 |
+| 资料 | `GET /api/profile` / `PUT /api/profile` | 读取 / 修改昵称、签名、头像 |
+| 商品 | `GET /api/items?cat=&keyword=&wanted=1&mine=1&swap=1` | 列表与筛选 |
+| 商品 | `GET /api/items/:id` | 详情 |
+| 商品 | `POST /api/items` | 发布闲置 |
+| 商品 | `PUT /api/items/:id` | 编辑 |
+| 商品 | `DELETE /api/items/:id` | 下架 |
+| 商品 | `POST /api/items/:id/wanted` | 想要 / 取消想要（兼容 `PATCH`） |
+| 图鉴 | `GET /api/archive-cards?member=&album=&state=` | 卡面列表 |
+| 图鉴 | `POST /api/archive-cards/:id/state` | 修改拥有状态（兼容 `PATCH`） |
+| 订单 | `GET /api/orders?status=` / `POST /api/orders` | 列表 / 下单 |
+| 订单 | `PUT /api/orders/:id` | 更新状态（兼容 `PATCH`） |
+| 订单 | `POST /api/orders/:id/review` | 评价并完成订单 |
+| 地址 | `GET/POST /api/addresses` | 列表 / 新增 |
+| 地址 | `PUT /api/addresses/:id` / `DELETE /api/addresses/:id` | 编辑 / 删除 |
+| 地址 | `POST /api/addresses/:id/default` | 设为默认（兼容 `PATCH`） |
+| 聊天 | `GET /api/chats/threads` | 会话列表 |
+| 聊天 | `GET/POST /api/chats/:seller/messages` | 消息列表 / 发送消息 |
+| 聊天 | `POST /api/chats/threads/:seller/read` | 标记已读（兼容 `PATCH`） |
+| 搜索 | `GET/POST/DELETE /api/search-history` | 历史搜索 |
+| 浏览 | `GET/POST /api/browse-history` | 浏览记录 |
+| 动态 | `GET/POST /api/posts` / `POST /api/posts/:id/like` | 动态与点赞 |
+| 评价 | `GET/POST /api/reviews` | 评价列表 / 新增 |
+
+> 小程序端 `wx.request` 不支持 `PATCH`，因此前端统一使用 `POST` / `PUT`；后端同时保留 `PATCH` 以兼容 REST 调试。
+
+> 本项目是演示性质的单用户应用：密码明文存储、无频率限制，请勿直接用于生产环境。
+
+## 前端对接
+
+`frond_end` 的请求层无需新增依赖：
+
+- 开发环境地址：`frond_end/env/.env.development` 中的 `VITE_SERVER_BASEURL = 'http://127.0.0.1:3000'`
+- 接口定义：`frond_end/src/api/lf.ts`
+- 启动时同步：`frond_end/src/App.vue` 的 `onLaunch` 调用 `useLfStore().hydrate()`
+- 表单写库由 `frond_end/src/store/lf.ts` 统一完成（乐观更新 + 后台同步，后端不可用时保留本地效果）
+
+真机调试时请把 `127.0.0.1` 换成电脑的局域网 IP，并在微信开发者工具中关闭域名校验。

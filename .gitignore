@@ -1,1 +1,6 @@
-bm9kZV9tb2R1bGVzLwpkYXRhLyouZGIKZGF0YS8qLmRiLSoKZGF0YS91cGxvYWRzLwoqLmxvZwouZW52Cg==
+node_modules/
+data/*.db
+data/*.db-*
+data/uploads/
+*.log
+.env

@@ -1,1 +1,140 @@
-LyoqCiAqIOS7jiBzcmMvc2VlZC1kYXRhLmpzIOeUn+aIkCBTdXBhYmFzZSDlj6/miafooYznmoQgc2VlZCBTUUzjgIIKICoKICogICBub2RlIHNjcmlwdHMvZXhwb3J0LXNlZWQtc3FsLmpzID4gc3VwYWJhc2Uvc2VlZC5zcWwKICoKICog55So6YCU77ya5LiN5L6d6LWW5pWw5o2u5bqT6L+e5o6l5Y2z5Y+v5oqK5ryU56S65pWw5o2u5a+85YWlIFN1cGFiYXNl77yI6YCa6L+HIE1DUCAvIFNRTCBFZGl0b3LvvInjgIIKICovCmltcG9ydCB7CiAgREVNT19VU0VSLAogIFNFRURfQUREUkVTU0VTLAogIFNFRURfQVJDSElWRV9DQVJEUywKICBTRUVEX0JST1dTRV9ISVNUT1JZLAogIFNFRURfQ0hBVFMsCiAgU0VFRF9JVEVNUywKICBTRUVEX09SREVSUywKICBTRUVEX1BPU1RTLAogIFNFRURfUkVWSUVXUywKICBTRUVEX1NFQVJDSF9ISVNUT1JZLAogIFNFRURfU09MRF9JVEVNUywKICBTRUVEX1NVUFBPUlRfVEhSRUFELAogIFNFRURfVEhSRUFEUywKfSBmcm9tICcuLi9zcmMvc2VlZC1kYXRhLmpzJwoKY2xhc3MgUmF3IHsKICBjb25zdHJ1Y3RvcihzcWwpIHsKICAgIHRoaXMuc3FsID0gc3FsCiAgfQp9Cgpjb25zdCByYXcgPSBzcWwgPT4gbmV3IFJhdyhzcWwpCmNvbnN0IHRzID0gbiA9PiByYXcoYG5vdygpIC0gaW50ZXJ2YWwgJyR7bn0gc2Vjb25kcydgKQoKZnVuY3Rpb24gcSh2YWx1ZSkgewogIGlmICh2YWx1ZSBpbnN0YW5jZW9mIFJhdykgewogICAgcmV0dXJuIHZhbHVlLnNxbAogIH0KICBpZiAodmFsdWUgPT09IG51bGwgfHwgdmFsdWUgPT09IHVuZGVmaW5lZCkgewogICAgcmV0dXJuICdudWxsJwogIH0KICBpZiAodHlwZW9mIHZhbHVlID09PSAnbnVtYmVyJykgewogICAgcmV0dXJuIFN0cmluZyh2YWx1ZSkKICB9CiAgaWYgKHR5cGVvZiB2YWx1ZSA9PT0gJ2Jvb2xlYW4nKSB7CiAgICByZXR1cm4gdmFsdWUgPyAndHJ1ZScgOiAnZmFsc2UnCiAgfQogIGlmIChBcnJheS5pc0FycmF5KHZhbHVlKSkgewogICAgcmV0dXJuIGAnJHtKU09OLnN0cmluZ2lmeSh2YWx1ZSkucmVwbGFjZUFsbCgnXCcnLCAnXCdcJycpfSc6Ompzb25iYAogIH0KICByZXR1cm4gYCcke1N0cmluZyh2YWx1ZSkucmVwbGFjZUFsbCgnXCcnLCAnXCdcJycpfSdgCn0KCmNvbnN0IGxpbmVzID0gW10KZnVuY3Rpb24gaW5zZXJ0KHRhYmxlLCBjb2x1bW5zLCB2YWx1ZXMpIHsKICBsaW5lcy5wdXNoKGBpbnNlcnQgaW50byBwdWJsaWMuJHt0YWJsZX0gKCR7Y29sdW1ucy5qb2luKCcsICcpfSkgdmFsdWVzICgke3ZhbHVlcy5tYXAocSkuam9pbignLCAnKX0pO2ApCn0KCmxpbmVzLnB1c2goJy0tIOeUsSBzY3JpcHRzL2V4cG9ydC1zZWVkLXNxbC5qcyDnlJ/miJDvvIzor7fli7/miYvmlLknKQpsaW5lcy5wdXNoKCdiZWdpbjsnKQpsaW5lcy5wdXNoKGB0cnVuY2F0ZSB0YWJsZQogIHB1YmxpYy5yZXZpZXdzLCBwdWJsaWMucG9zdHMsIHB1YmxpYy5icm93c2VfaGlzdG9yeSwgcHVibGljLnNlYXJjaF9oaXN0b3J5LAogIHB1YmxpYy5jaGF0X21lc3NhZ2VzLCBwdWJsaWMuY2hhdF90aHJlYWRzLCBwdWJsaWMuYWRkcmVzc2VzLCBwdWJsaWMub3JkZXJzLAogIHB1YmxpYy5hcmNoaXZlX2NhcmRzLCBwdWJsaWMuc29sZF9pdGVtcywgcHVibGljLml0ZW1zLCBwdWJsaWMuc2Vzc2lvbnMsIHB1YmxpYy51c2VycwogIHJlc3RhcnQgaWRlbnRpdHkgY2FzY2FkZTtgKQoKaW5zZXJ0KCd1c2VycycsIFsnaWQnLCAndXNlcm5hbWUnLCAncGFzc3dvcmQnLCAnbmFtZScsICdiaW8nLCAnYXZhdGFyJywgJ3Bob25lJywgJ2VtYWlsJ10sCiAgWzEsIERFTU9fVVNFUi51c2VybmFtZSwgREVNT19VU0VSLnBhc3N3b3JkLCBERU1PX1VTRVIubmFtZSwgREVNT19VU0VSLmJpbywgREVNT19VU0VSLmF2YXRhciwgREVNT19VU0VSLnBob25lLCBERU1PX1VTRVIuZW1haWxdKQoKU0VFRF9JVEVNUy5mb3JFYWNoKChpdGVtLCBpbmRleCkgPT4gewogIGluc2VydCgnaXRlbXMnLAogICAgWydpZCcsICdvd25lcl9pZCcsICd0aXRsZScsICdjYXQnLCAncHJpY2UnLCAnc3dhcCcsICdzaGlwcGluZycsICdzZWxsZXInLCAnaW1nJywgJ3dhbnRlZCcsICdtaW5lJywgJ3N0YXR1cycsICdjcmVhdGVkX2F0J10sCiAgICBbaXRlbS5pZCwgMSwgaXRlbS50aXRsZSwgaXRlbS5jYXQsIGl0ZW0ucHJpY2UsIGl0ZW0uc3dhcCwgaXRlbS5zaGlwcGluZywgaXRlbS5zZWxsZXIsIGl0ZW0uaW1nLCBpdGVtLndhbnRlZCwgaXRlbS5taW5lLCAnb25zYWxlJywgdHMoaW5kZXgpXSkKfSkKClNFRURfU09MRF9JVEVNUy5mb3JFYWNoKChzb2xkLCBpbmRleCkgPT4gewogIGluc2VydCgnc29sZF9pdGVtcycsIFsnb3duZXJfaWQnLCAndGl0bGUnLCAnY2F0JywgJ3ByaWNlJywgJ3NlbGxlcicsICdpbWcnLCAnY3JlYXRlZF9hdCddLAogICAgWzEsIHNvbGQudGl0bGUsIHNvbGQuY2F0LCBzb2xkLnByaWNlLCBzb2xkLnNlbGxlciwgc29sZC5pbWcsIHRzKGluZGV4KV0pCn0pCgpTRUVEX0FSQ0hJVkVfQ0FSRFMuZm9yRWFjaCgoY2FyZCwgaW5kZXgpID0+IHsKICBpbnNlcnQoJ2FyY2hpdmVfY2FyZHMnLCBbJ2lkJywgJ293bmVyX2lkJywgJ25hbWUnLCAnbWVtYmVyJywgJ2FsYnVtJywgJ21ldGEnLCAnaW1nJywgJ3N0YXRlJywgJ2NyZWF0ZWRfYXQnXSwKICAgIFtjYXJkLmlkLCAxLCBjYXJkLm5hbWUsIGNhcmQubWVtYmVyLCBjYXJkLmFsYnVtLCBjYXJkLm1ldGEsIGNhcmQuaW1nLCBjYXJkLnN0YXRlLCB0cyhpbmRleCldKQp9KQoKU0VFRF9PUkRFUlMuZm9yRWFjaCgob3JkZXIsIGluZGV4KSA9PiB7CiAgaW5zZXJ0KCdvcmRlcnMnLCBbJ2lkJywgJ2J1eWVyX2lkJywgJ3RpdGxlJywgJ3ByaWNlJywgJ3N0YXR1cycsICdzZWxsZXInLCAnaW1nJywgJ2FjdGlvbicsICdjcmVhdGVkX2F0J10sCiAgICBbb3JkZXIuaWQsIDEsIG9yZGVyLnRpdGxlLCBvcmRlci5wcmljZSwgb3JkZXIuc3RhdHVzLCBvcmRlci5zZWxsZXIsIG9yZGVyLmltZywgb3JkZXIuYWN0aW9uLCB0cyhpbmRleCldKQp9KQoKU0VFRF9BRERSRVNTRVMuZm9yRWFjaCgoYWRkcmVzcywgaW5kZXgpID0+IHsKICBpbnNlcnQoJ2FkZHJlc3NlcycsIFsnaWQnLCAndXNlcl9pZCcsICduYW1lJywgJ3Bob25lJywgJ2RldGFpbCcsICdzaG9ydCcsICdpc19kZWZhdWx0JywgJ2NyZWF0ZWRfYXQnXSwKICAgIFthZGRyZXNzLmlkLCAxLCBhZGRyZXNzLm5hbWUsIGFkZHJlc3MucGhvbmUsIGFkZHJlc3MuZGV0YWlsLCBhZGRyZXNzLnNob3J0LCBhZGRyZXNzLmlzRGVmYXVsdCwgdHMoaW5kZXgpXSkKfSkKCmNvbnN0IHRocmVhZHMgPSBbLi4uU0VFRF9USFJFQURTLCBTRUVEX1NVUFBPUlRfVEhSRUFEXQp0aHJlYWRzLmZvckVhY2goKHRocmVhZCwgaW5kZXgpID0+IHsKICBpbnNlcnQoJ2NoYXRfdGhyZWFkcycsIFsndXNlcl9pZCcsICdzZWxsZXInLCAnYXZhdGFyJywgJ3ByZXZpZXcnLCAndGltZScsICd1bnJlYWQnLCAnaXRlbV9pbWcnLCAnY3JlYXRlZF9hdCddLAogICAgWzEsIHRocmVhZC5zZWxsZXIsIHRocmVhZC5hdmF0YXIsIHRocmVhZC5wcmV2aWV3LCB0aHJlYWQudGltZSwgdGhyZWFkLnVucmVhZCwgdGhyZWFkLml0ZW1JbWcsIHRzKGluZGV4KV0pCn0pCgpsZXQgbWVzc2FnZUluZGV4ID0gMApmb3IgKGNvbnN0IFtzZWxsZXIsIG1lc3NhZ2VzXSBvZiBPYmplY3QuZW50cmllcyhTRUVEX0NIQVRTKSkgewogIG1lc3NhZ2VzLmZvckVhY2goKG1lc3NhZ2UsIGluZGV4KSA9PiB7CiAgICBpbnNlcnQoJ2NoYXRfbWVzc2FnZXMnLCBbJ2lkJywgJ3VzZXJfaWQnLCAnc2VsbGVyJywgJ2Zyb21fcm9sZScsICd0ZXh0JywgJ3RpbWUnLCAnY3JlYXRlZF9hdCddLAogICAgICBbYCR7c2VsbGVyfS0ke2luZGV4fWAsIDEsIHNlbGxlciwgbWVzc2FnZS5mcm9tLCBtZXNzYWdlLnRleHQsIG1lc3NhZ2UudGltZSwgdHMobWVzc2FnZUluZGV4KyspXSkKICB9KQp9Cgpjb25zdCBub3cgPSBEYXRlLm5vdygpClNFRURfU0VBUkNIX0hJU1RPUlkuZm9yRWFjaCgoa2V5d29yZCwgaW5kZXgpID0+IHsKICBpbnNlcnQoJ3NlYXJjaF9oaXN0b3J5JywgWyd1c2VyX2lkJywgJ2tleXdvcmQnLCAnY3JlYXRlZF9hdCddLCBbMSwga2V5d29yZCwgbm93IC0gaW5kZXggKiAxMDAwXSkKfSkKClNFRURfQlJPV1NFX0hJU1RPUlkuZm9yRWFjaCgoaXRlbUlkLCBpbmRleCkgPT4gewogIGluc2VydCgnYnJvd3NlX2hpc3RvcnknLCBbJ3VzZXJfaWQnLCAnaXRlbV9pZCcsICd2aWV3ZWRfYXQnXSwgWzEsIGl0ZW1JZCwgbm93IC0gaW5kZXggKiAxMDAwXSkKfSkKClNFRURfUE9TVFMuZm9yRWFjaCgocG9zdCkgPT4gewogIGluc2VydCgncG9zdHMnLCBbJ3VzZXJfaWQnLCAndGV4dCcsICdpbWFnZXMnLCAndGltZScsICdsaWtlcycsICdjb21tZW50cycsICdsaWtlZCddLAogICAgWzEsIHBvc3QudGV4dCwgcG9zdC5pbWFnZXMsIHBvc3QudGltZSwgcG9zdC5saWtlcywgcG9zdC5jb21tZW50cywgcG9zdC5saWtlZF0pCn0pCgpTRUVEX1JFVklFV1MuZm9yRWFjaCgocmV2aWV3KSA9PiB7CiAgaW5zZXJ0KCdyZXZpZXdzJywgWyd1c2VyX2lkJywgJ3JhdGluZycsICd0ZXh0JywgJ3RpbWUnLCAnaXRlbSddLAogICAgWzEsIHJldmlldy5yYXRpbmcsIHJldmlldy50ZXh0LCByZXZpZXcudGltZSwgcmV2aWV3Lml0ZW1dKQp9KQoKZm9yIChjb25zdCBbdGFibGUsIGNvbHVtbl0gb2YgWwogIFsndXNlcnMnLCAnaWQnXSwKICBbJ2l0ZW1zJywgJ2lkJ10sCiAgWydzb2xkX2l0ZW1zJywgJ2lkJ10sCiAgWydzZWFyY2hfaGlzdG9yeScsICdpZCddLAogIFsncG9zdHMnLCAnaWQnXSwKICBbJ3Jldmlld3MnLCAnaWQnXSwKXSkgewogIGxpbmVzLnB1c2goYHNlbGVjdCBzZXR2YWwocGdfZ2V0X3NlcmlhbF9zZXF1ZW5jZSgncHVibGljLiR7dGFibGV9JywgJyR7Y29sdW1ufScpLCBjb2FsZXNjZSgoc2VsZWN0IG1heCgke2NvbHVtbn0pIGZyb20gcHVibGljLiR7dGFibGV9KSwgMSkpO2ApCn0KCmxpbmVzLnB1c2goJ2NvbW1pdDsnKQoKY29uc29sZS5sb2cobGluZXMuam9pbignXG4nKSkK
+/**
+ * 从 src/seed-data.js 生成 Supabase 可执行的 seed SQL。
+ *
+ *   node scripts/export-seed-sql.js > supabase/seed.sql
+ *
+ * 用途：不依赖数据库连接即可把演示数据导入 Supabase（通过 MCP / SQL Editor）。
+ */
+import {
+  DEMO_USER,
+  SEED_ADDRESSES,
+  SEED_ARCHIVE_CARDS,
+  SEED_BROWSE_HISTORY,
+  SEED_CHATS,
+  SEED_ITEMS,
+  SEED_ORDERS,
+  SEED_POSTS,
+  SEED_REVIEWS,
+  SEED_SEARCH_HISTORY,
+  SEED_SOLD_ITEMS,
+  SEED_SUPPORT_THREAD,
+  SEED_THREADS,
+} from '../src/seed-data.js'
+
+class Raw {
+  constructor(sql) {
+    this.sql = sql
+  }
+}
+
+const raw = sql => new Raw(sql)
+const ts = n => raw(`now() - interval '${n} seconds'`)
+
+function q(value) {
+  if (value instanceof Raw) {
+    return value.sql
+  }
+  if (value === null || value === undefined) {
+    return 'null'
+  }
+  if (typeof value === 'number') {
+    return String(value)
+  }
+  if (typeof value === 'boolean') {
+    return value ? 'true' : 'false'
+  }
+  if (Array.isArray(value)) {
+    return `'${JSON.stringify(value).replaceAll('\'', '\'\'')}'::jsonb`
+  }
+  return `'${String(value).replaceAll('\'', '\'\'')}'`
+}
+
+const lines = []
+function insert(table, columns, values) {
+  lines.push(`insert into public.${table} (${columns.join(', ')}) values (${values.map(q).join(', ')});`)
+}
+
+lines.push('-- 由 scripts/export-seed-sql.js 生成，请勿手改')
+lines.push('begin;')
+lines.push(`truncate table
+  public.reviews, public.posts, public.browse_history, public.search_history,
+  public.chat_messages, public.chat_threads, public.addresses, public.orders,
+  public.archive_cards, public.sold_items, public.items, public.sessions, public.users
+  restart identity cascade;`)
+
+insert('users', ['id', 'username', 'password', 'name', 'bio', 'avatar', 'phone', 'email'],
+  [1, DEMO_USER.username, DEMO_USER.password, DEMO_USER.name, DEMO_USER.bio, DEMO_USER.avatar, DEMO_USER.phone, DEMO_USER.email])
+
+SEED_ITEMS.forEach((item, index) => {
+  insert('items',
+    ['id', 'owner_id', 'title', 'cat', 'price', 'swap', 'shipping', 'seller', 'img', 'wanted', 'mine', 'status', 'created_at'],
+    [item.id, 1, item.title, item.cat, item.price, item.swap, item.shipping, item.seller, item.img, item.wanted, item.mine, 'onsale', ts(index)])
+})
+
+SEED_SOLD_ITEMS.forEach((sold, index) => {
+  insert('sold_items', ['owner_id', 'title', 'cat', 'price', 'seller', 'img', 'created_at'],
+    [1, sold.title, sold.cat, sold.price, sold.seller, sold.img, ts(index)])
+})
+
+SEED_ARCHIVE_CARDS.forEach((card, index) => {
+  insert('archive_cards', ['id', 'owner_id', 'name', 'member', 'album', 'meta', 'img', 'state', 'created_at'],
+    [card.id, 1, card.name, card.member, card.album, card.meta, card.img, card.state, ts(index)])
+})
+
+SEED_ORDERS.forEach((order, index) => {
+  insert('orders', ['id', 'buyer_id', 'title', 'price', 'status', 'seller', 'img', 'action', 'created_at'],
+    [order.id, 1, order.title, order.price, order.status, order.seller, order.img, order.action, ts(index)])
+})
+
+SEED_ADDRESSES.forEach((address, index) => {
+  insert('addresses', ['id', 'user_id', 'name', 'phone', 'detail', 'short', 'is_default', 'created_at'],
+    [address.id, 1, address.name, address.phone, address.detail, address.short, address.isDefault, ts(index)])
+})
+
+const threads = [...SEED_THREADS, SEED_SUPPORT_THREAD]
+threads.forEach((thread, index) => {
+  insert('chat_threads', ['user_id', 'seller', 'avatar', 'preview', 'time', 'unread', 'item_img', 'created_at'],
+    [1, thread.seller, thread.avatar, thread.preview, thread.time, thread.unread, thread.itemImg, ts(index)])
+})
+
+let messageIndex = 0
+for (const [seller, messages] of Object.entries(SEED_CHATS)) {
+  messages.forEach((message, index) => {
+    insert('chat_messages', ['id', 'user_id', 'seller', 'from_role', 'text', 'time', 'created_at'],
+      [`${seller}-${index}`, 1, seller, message.from, message.text, message.time, ts(messageIndex++)])
+  })
+}
+
+const now = Date.now()
+SEED_SEARCH_HISTORY.forEach((keyword, index) => {
+  insert('search_history', ['user_id', 'keyword', 'created_at'], [1, keyword, now - index * 1000])
+})
+
+SEED_BROWSE_HISTORY.forEach((itemId, index) => {
+  insert('browse_history', ['user_id', 'item_id', 'viewed_at'], [1, itemId, now - index * 1000])
+})
+
+SEED_POSTS.forEach((post) => {
+  insert('posts', ['user_id', 'text', 'images', 'time', 'likes', 'comments', 'liked'],
+    [1, post.text, post.images, post.time, post.likes, post.comments, post.liked])
+})
+
+SEED_REVIEWS.forEach((review) => {
+  insert('reviews', ['user_id', 'rating', 'text', 'time', 'item'],
+    [1, review.rating, review.text, review.time, review.item])
+})
+
+for (const [table, column] of [
+  ['users', 'id'],
+  ['items', 'id'],
+  ['sold_items', 'id'],
+  ['search_history', 'id'],
+  ['posts', 'id'],
+  ['reviews', 'id'],
+]) {
+  lines.push(`select setval(pg_get_serial_sequence('public.${table}', '${column}'), coalesce((select max(${column}) from public.${table}), 1));`)
+}
+
+lines.push('commit;')
+
+console.log(lines.join('\n'))
