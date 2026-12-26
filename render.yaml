@@ -1,1 +1,26 @@
-IyBSZW5kZXIg5YWN6LS5IFdlYiBTZXJ2aWNlIOmDqOe9sumFjee9ru+8iEwtRkFNSUxZIEFQSe+8iQojIOaVsOaNruW6k+mAmui/hyBTVVBBQkFTRV9EQl9VUkwg6L+e5o6lIFN1cGFiYXNlIFBvc3RncmVz77yM6YG/5YWN5YWN6LS55a6e5L6L5pys5Zyw56OB55uY6YeN5ZCv5Lii5pWw5o2u44CCCnNlcnZpY2VzOgogIC0gdHlwZTogd2ViCiAgICBuYW1lOiBsLWZhbWlseS1hcGkKICAgIHJ1bnRpbWU6IG5vZGUKICAgIHJlZ2lvbjogc2luZ2Fwb3JlCiAgICBwbGFuOiBmcmVlCiAgICBidWlsZENvbW1hbmQ6IG5wbSBpbnN0YWxsCiAgICBzdGFydENvbW1hbmQ6IG5wbSBzdGFydAogICAgaGVhbHRoQ2hlY2tQYXRoOiAvYXBpL2hlYWx0aAogICAgZW52VmFyczoKICAgICAgLSBrZXk6IE5PREVfVkVSU0lPTgogICAgICAgIHZhbHVlOiAyMi4xOC4wCiAgICAgIC0ga2V5OiBTVVBBQkFTRV9EQl9VUkwKICAgICAgICBzeW5jOiBmYWxzZQogICAgICAtIGtleTogU01UUF9IT1NUCiAgICAgICAgdmFsdWU6IHNtdHAucXEuY29tCiAgICAgIC0ga2V5OiBTTVRQX1BPUlQKICAgICAgICB2YWx1ZTogIjQ2NSIKICAgICAgLSBrZXk6IFNNVFBfU0VDVVJFCiAgICAgICAgdmFsdWU6ICJ0cnVlIgogICAgICAtIGtleTogU01UUF9VU0VSCiAgICAgICAgdmFsdWU6IDI5Njk3Njg3NTNAcXEuY29tCiAgICAgIC0ga2V5OiBTTVRQX1BBU1MKICAgICAgICBzeW5jOiBmYWxzZQogICAgICAtIGtleTogU01UUF9GUk9NCiAgICAgICAgdmFsdWU6IDI5Njk3Njg3NTNAcXEuY29tCg==
+# Render 免费 Web Service 部署配置（L-FAMILY API）
+# 数据库通过 SUPABASE_DB_URL 连接 Supabase Postgres，避免免费实例本地磁盘重启丢数据。
+services:
+  - type: web
+    name: l-family-api
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: SUPABASE_DB_URL
+        sync: false
+      - key: SMTP_HOST
+        value: smtp.qq.com
+      - key: SMTP_PORT
+        value: "465"
+      - key: SMTP_SECURE
+        value: "true"
+      - key: SMTP_USER
+        value: 2969768753@qq.com
+      - key: SMTP_PASS
+        sync: false
+      - key: SMTP_FROM
+        value: 2969768753@qq.com
